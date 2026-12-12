@@ -1,0 +1,1286 @@
+{
+  "gradeId": "prep-3",
+  "gradeName": "Grade 3 Preparatory (Grade 9)",
+  "subject": "ICT - Information and Communication Technology (First Term 2026/2027)",
+  "models": [
+    {
+      "modelId": 1,
+      "title": "Model Exam 1",
+      "subtitle": "Comprehensive ICT, Python & AI — Set A",
+      "questions": [
+        {
+          "id": 1,
+          "question": "[Multiple Choice] When creating specific and logically ordered steps to reach a solution to a problem, we are performing the process of:",
+          "code": "",
+          "options": {
+            "a": "Algorithm design",
+            "b": "Abstraction",
+            "c": "Identifying inputs",
+            "d": "Converting the solution into code"
+          },
+          "answer": "a",
+          "explanation": "Algorithm design means creating specific, ordered steps to solve a problem."
+        },
+        {
+          "id": 2,
+          "question": "[True / False] True or False: When identifying the inputs and outputs of a problem, we use the abstraction skill.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. Identifying inputs and outputs is a problem-solving step, while abstraction focuses on important information and ignores unnecessary details."
+        },
+        {
+          "id": 3,
+          "question": "[Complete the Sentence] Complete the sentence: Computational thinking is an organised way of solving problems that simulates how a ________ works.",
+          "code": "",
+          "options": {
+            "a": "computer",
+            "b": "calculator",
+            "c": "printer",
+            "d": "browser"
+          },
+          "answer": "a",
+          "explanation": "Computational thinking is an organised way of solving problems that simulates how a computer works."
+        },
+        {
+          "id": 4,
+          "question": "[Scientific Term] Which term matches this description? 'An algorithm that arranges data in a specific order, such as ascending or descending.'",
+          "code": "",
+          "options": {
+            "a": "Sorting Algorithm",
+            "b": "Search Algorithm",
+            "c": "Deepfake",
+            "d": "Bias"
+          },
+          "answer": "a",
+          "explanation": "Sorting algorithms organise data in a specific order (ascending or descending), whereas search algorithms locate a specific item."
+        },
+        {
+          "id": 5,
+          "question": "[Code Tracing] What is the correct output of the following Python code?",
+          "code": "num = 4\nif num % 2 == 0:\n    print(\"Even\")\nelse:\n    print(\"Odd\")",
+          "options": {
+            "a": "Odd",
+            "b": "Even",
+            "c": "Program error",
+            "d": "It prints nothing"
+          },
+          "answer": "b",
+          "explanation": "4 % 2 equals 0, so the condition is True and the program prints Even."
+        },
+        {
+          "id": 6,
+          "question": "[Multiple Choice] In the code sum += i, what does this operation mean programmatically?",
+          "code": "",
+          "options": {
+            "a": "sum = sum - i",
+            "b": "sum = sum + i",
+            "c": "sum = i + 1",
+            "d": "sum = i"
+          },
+          "answer": "b",
+          "explanation": "sum += i adds i to the current value of sum (sum = sum + i)."
+        },
+        {
+          "id": 7,
+          "question": "[True / False] True or False: Deep learning uses neural networks to imitate how the human brain works.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. Deep learning is an advanced type of Machine Learning that uses multi-layer neural networks inspired by the human brain."
+        },
+        {
+          "id": 8,
+          "question": "[Code Tracing] What is the output of the following Python code?",
+          "code": "text = \"Hello\"\nprint(len(text))",
+          "options": {
+            "a": "4",
+            "b": "5",
+            "c": "6",
+            "d": "Program Error"
+          },
+          "answer": "b",
+          "explanation": "\"Hello\" has 5 characters, so len(text) returns 5."
+        },
+        {
+          "id": 9,
+          "question": "[True / False] True or False: Strings are mutable after creation.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. Strings in Python are immutable (cannot be changed after creation); lists are mutable."
+        },
+        {
+          "id": 10,
+          "question": "[Code Tracing] What is the output of the following Python code?",
+          "code": "names = [\"Ahmed\", \"Ali\", \"Sara\"]\nnames.remove(\"Ali\")\nprint(names)",
+          "options": {
+            "a": "['Ahmed', 'Ali', 'Sara']",
+            "b": "['Ahmed', 'Sara']",
+            "c": "['Ali', 'Sara']",
+            "d": "Error"
+          },
+          "answer": "b",
+          "explanation": "remove(\"Ali\") removes \"Ali\" from the list, leaving ['Ahmed', 'Sara']."
+        },
+        {
+          "id": 11,
+          "question": "[Multiple Choice] Which keyword is used to define a function in Python?",
+          "code": "",
+          "options": {
+            "a": "function",
+            "b": "define",
+            "c": "def",
+            "d": "func"
+          },
+          "answer": "c",
+          "explanation": "In Python, functions are defined using the def keyword."
+        },
+        {
+          "id": 12,
+          "question": "[Multiple Choice] In the function call add_numbers(3, 5), what are the values 3 and 5 called?",
+          "code": "",
+          "options": {
+            "a": "Parameters",
+            "b": "Arguments",
+            "c": "Variables",
+            "d": "Constants"
+          },
+          "answer": "b",
+          "explanation": "Actual values passed when calling a function are Arguments; names inside the function definition are Parameters."
+        },
+        {
+          "id": 13,
+          "question": "[True / False] True or False: When the user enters non-numeric text in int(input()), a ValueError occurs.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. Converting non-numeric text such as \"abc\" with int() raises a ValueError."
+        },
+        {
+          "id": 14,
+          "question": "[Code Tracing] What is the expected output of the following code if the user enters 0?",
+          "code": "try:\n    num = int(input(\"Enter: \"))\n    result = 100 / num\n    print(result)\nexcept ValueError:\n    print(\"Enter numbers only!\")\nexcept ZeroDivisionError:\n    print(\"Cannot divide by zero!\")",
+          "options": {
+            "a": "100",
+            "b": "Enter numbers only!",
+            "c": "Cannot divide by zero!",
+            "d": "0"
+          },
+          "answer": "c",
+          "explanation": "Dividing 100 by 0 raises a ZeroDivisionError, which prints \"Cannot divide by zero!\"."
+        },
+        {
+          "id": 15,
+          "question": "[Multiple Choice] What is the value of b (the bias / constant value) in the equation y = 10x + 40?",
+          "code": "",
+          "options": {
+            "a": "10",
+            "b": "x",
+            "c": "40",
+            "d": "y"
+          },
+          "answer": "c",
+          "explanation": "In y = w*x + b, b is the bias (constant value when x = 0), which is 40 here."
+        },
+        {
+          "id": 16,
+          "question": "[Multiple Choice] Which of the following examples represents previous data that can be used for prediction?",
+          "code": "",
+          "options": {
+            "a": "The weather forecast for next week.",
+            "b": "A student's grades in the past months.",
+            "c": "The names of new students.",
+            "d": "The colors of pens in the classroom."
+          },
+          "answer": "b",
+          "explanation": "Past grades over previous months represent historical data from which a pattern can be learned."
+        },
+        {
+          "id": 17,
+          "question": "[Multiple Choice] Which of the following pieces of information should you avoid sharing with artificial intelligence applications?",
+          "code": "",
+          "options": {
+            "a": "An idea for a school project.",
+            "b": "Your full name and home address.",
+            "c": "A general question about mathematics.",
+            "d": "A short story you have written."
+          },
+          "answer": "b",
+          "explanation": "Never share personal/private details such as your full name, home address, phone number, passwords, or private photos."
+        },
+        {
+          "id": 18,
+          "question": "[Multiple Choice] What is meant by psychological tricks (Dark Patterns) in video games?",
+          "code": "",
+          "options": {
+            "a": "Innovative teaching methods.",
+            "b": "Hidden techniques for keeping the child addicted to playing.",
+            "c": "Tools for reducing playing time.",
+            "d": "Means of encouraging cooperation between players."
+          },
+          "answer": "b",
+          "explanation": "Dark Patterns are hidden design tricks used to keep players addicted to playing."
+        },
+        {
+          "id": 19,
+          "question": "[Multiple Choice] What is the role of the Generator in GANs?",
+          "code": "",
+          "options": {
+            "a": "Detecting fake data.",
+            "b": "Creating fake data and trying to make it look real.",
+            "c": "Analyzing videos.",
+            "d": "Deleting suspicious files."
+          },
+          "answer": "b",
+          "explanation": "In GANs (Generative Adversarial Networks), the Generator creates synthetic/fake data and tries to make it look real, while the Discriminator judges whether it is real or fake."
+        },
+        {
+          "id": 20,
+          "question": "[Multiple Choice] Which of the following tools is used to detect Deepfakes?",
+          "code": "",
+          "options": {
+            "a": "Microsoft Word",
+            "b": "Deepware Scanner",
+            "c": "Google Maps",
+            "d": "Calculator"
+          },
+          "answer": "b",
+          "explanation": "Deepware Scanner (along with Sensity AI and Microsoft Video Authenticator) is an AI tool used to detect Deepfakes."
+        }
+      ]
+    },
+    {
+      "modelId": 2,
+      "title": "Model Exam 2",
+      "subtitle": "Comprehensive ICT, Python & AI — Set B",
+      "questions": [
+        {
+          "id": 1,
+          "question": "[True / False] True or False: Pattern Recognition helps us identify similarities between different problems to make solving them easier.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. Pattern Recognition is spotting similarities and repeated patterns across problems or data."
+        },
+        {
+          "id": 2,
+          "question": "[Complete the Sentence] Complete the sentence: Dividing a problem into smaller parts is called problem ________.",
+          "code": "",
+          "options": {
+            "a": "decomposition",
+            "b": "abstraction",
+            "c": "prediction",
+            "d": "compilation"
+          },
+          "answer": "a",
+          "explanation": "Problem decomposition breaks a big problem down into smaller, more manageable parts."
+        },
+        {
+          "id": 3,
+          "question": "[Multiple Choice] In the programming statement if num % 2 == 0, what does the % symbol mathematically represent?",
+          "code": "",
+          "options": {
+            "a": "Percentage",
+            "b": "Long division",
+            "c": "Remainder of division",
+            "d": "Repeated multiplication"
+          },
+          "answer": "c",
+          "explanation": "The % (modulo) operator returns the remainder of division."
+        },
+        {
+          "id": 4,
+          "question": "[True / False] True or False: The oval shape in a flowchart represents input and output operations.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. The oval represents Start/End, whereas a parallelogram represents Input/Output."
+        },
+        {
+          "id": 5,
+          "question": "[Multiple Choice] What is the fundamental difference between traditional programming and machine learning?",
+          "code": "",
+          "options": {
+            "a": "Traditional programming is faster to execute.",
+            "b": "Machine learning requires writing more commands.",
+            "c": "Traditional programming relies on fixed commands, whereas machine learning learns from data.",
+            "d": "Machine learning does not need data."
+          },
+          "answer": "c",
+          "explanation": "Traditional programming follows fixed rules/commands written by the programmer, while machine learning learns patterns from data."
+        },
+        {
+          "id": 6,
+          "question": "[Code Tracing] What is the output of the following Python code?",
+          "code": "print(\"h\" in \"hello\")",
+          "options": {
+            "a": "True",
+            "b": "False",
+            "c": "h",
+            "d": "Program Error"
+          },
+          "answer": "a",
+          "explanation": "\"h\" is inside \"hello\", so the membership expression evaluates to True."
+        },
+        {
+          "id": 7,
+          "question": "[Complete the Sentence] Complete the sentence: The positive index of the first character in a String is ________.",
+          "code": "",
+          "options": {
+            "a": "0",
+            "b": "1",
+            "c": "-1",
+            "d": "len"
+          },
+          "answer": "a",
+          "explanation": "Python indexing always starts at 0 for the first character."
+        },
+        {
+          "id": 8,
+          "question": "[Code Tracing] What is the output of the following Python code?",
+          "code": "numbers = [10, 20, 30, 40]\nprint(numbers[2])",
+          "options": {
+            "a": "10",
+            "b": "20",
+            "c": "30",
+            "d": "40"
+          },
+          "answer": "c",
+          "explanation": "Index 0 is 10, index 1 is 20, and index 2 is 30."
+        },
+        {
+          "id": 9,
+          "question": "[Multiple Choice] Which function is used to add an element to the end of a list?",
+          "code": "",
+          "options": {
+            "a": "add()",
+            "b": "append()",
+            "c": "insert()",
+            "d": "push()"
+          },
+          "answer": "b",
+          "explanation": "list.append(item) adds a new element to the end of a list."
+        },
+        {
+          "id": 10,
+          "question": "[Multiple Choice] What is the difference between print and return inside a function?",
+          "code": "",
+          "options": {
+            "a": "print only displays the value on the screen, while return returns the value so that it can be used or stored in a variable.",
+            "b": "print is faster than return.",
+            "c": "There is no difference between them.",
+            "d": "return only displays the value on the screen."
+          },
+          "answer": "a",
+          "explanation": "return sends a value back to the caller so it can be stored or reused, whereas print only displays output on screen."
+        },
+        {
+          "id": 11,
+          "question": "[True / False] True or False: A function that only uses print() to display its result returns that result so it can be stored in a variable.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. A function without return sends back None rather than returning a value to store in a variable."
+        },
+        {
+          "id": 12,
+          "question": "[Multiple Choice] What is the main purpose of using try and except?",
+          "code": "",
+          "options": {
+            "a": "To speed up program execution.",
+            "b": "To prevent the program from stopping when an error occurs and display an appropriate message.",
+            "c": "To create new variables.",
+            "d": "To repeat the code several times."
+          },
+          "answer": "b",
+          "explanation": "try and except catch runtime errors and display safe messages instead of crashing/stopping the program."
+        },
+        {
+          "id": 13,
+          "question": "[Code Tracing] What is the expected output of the following code?",
+          "code": "try:\n    num = int(\"50\")\n    print(num * 2)\nexcept ValueError:\n    print(\"Wrong input!\")",
+          "options": {
+            "a": "Wrong input!",
+            "b": "50",
+            "c": "100",
+            "d": "An error occurs and the program stops."
+          },
+          "answer": "c",
+          "explanation": "\"50\" is converted to the integer 50 without error, and 50 * 2 prints 100."
+        },
+        {
+          "id": 14,
+          "question": "[Multiple Choice] In the equation y = w × x + b, what does the symbol y represent?",
+          "code": "",
+          "options": {
+            "a": "The number of study hours.",
+            "b": "The predicted grade (the output).",
+            "c": "The constant value.",
+            "d": "The size of the effect."
+          },
+          "answer": "b",
+          "explanation": "y is the predicted output (e.g., predicted grade), x is the input, w is weight, and b is bias."
+        },
+        {
+          "id": 15,
+          "question": "[Multiple Choice] What does the value w = 10 mean in the linear model y = 10x + 40?",
+          "code": "",
+          "options": {
+            "a": "The student starts with 10 marks.",
+            "b": "Every hour of study increases the grade by 10 marks.",
+            "c": "The student studies for 10 hours.",
+            "d": "The maximum grade is 10."
+          },
+          "answer": "b",
+          "explanation": "The weight w = 10 represents the effect of each extra input unit (10 marks per study hour)."
+        },
+        {
+          "id": 16,
+          "question": "[Multiple Choice] What is meant by the three sources rule when using artificial intelligence?",
+          "code": "",
+          "options": {
+            "a": "Relying only on artificial intelligence as the main source.",
+            "b": "Verifying the information through three different sources (AI, a search engine, a book/expert).",
+            "c": "Sharing personal data with three different applications.",
+            "d": "Using three different passwords for each application."
+          },
+          "answer": "b",
+          "explanation": "The three-sources rule checks information across three sources: AI, a search engine, and a book or expert."
+        },
+        {
+          "id": 17,
+          "question": "[Multiple Choice] What is the purpose of stating that you used artificial intelligence in your research or writing?",
+          "code": "",
+          "options": {
+            "a": "To avoid plagiarism and academic theft.",
+            "b": "To show that you rely entirely on artificial intelligence.",
+            "c": "To obtain higher marks in the examination.",
+            "d": "Because artificial intelligence always demands it."
+          },
+          "answer": "a",
+          "explanation": "Citing AI assistance in footnotes or references avoids plagiarism and maintains academic honesty."
+        },
+        {
+          "id": 18,
+          "question": "[Multiple Choice] Which of the following is a benefit of strategy games?",
+          "code": "",
+          "options": {
+            "a": "Increasing social isolation.",
+            "b": "Teaching the child to think and to devise alternative plans.",
+            "c": "Merely wasting time.",
+            "d": "Inciting violence."
+          },
+          "answer": "b",
+          "explanation": "Strategy games help players think and develop alternative plans."
+        },
+        {
+          "id": 19,
+          "question": "[True / False] True or False: The Discriminator in GANs tries to detect whether the data is real or fake.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. The Discriminator evaluates samples to judge whether they are real or fake."
+        },
+        {
+          "id": 20,
+          "question": "[Multiple Choice] Which of the following signs may indicate a fake video?",
+          "code": "",
+          "options": {
+            "a": "Natural eye movement and blinking.",
+            "b": "Perfected/consistent lighting everywhere.",
+            "c": "The people do not blink naturally, or blink very slowly.",
+            "d": "Clear sound that matches the picture."
+          },
+          "answer": "c",
+          "explanation": "Unnatural or very slow blinking (and lip-sync mismatches) can be signs of fake/manipulated video."
+        }
+      ]
+    },
+    {
+      "modelId": 3,
+      "title": "Model Exam 3",
+      "subtitle": "Comprehensive ICT, Python & AI — Set C",
+      "questions": [
+        {
+          "id": 1,
+          "question": "[Multiple Choice] What is the scientific term for focusing on important information and excluding unnecessary details?",
+          "code": "",
+          "options": {
+            "a": "Algorithm",
+            "b": "Problem analysis",
+            "c": "Pattern recognition",
+            "d": "Abstraction"
+          },
+          "answer": "d",
+          "explanation": "Abstraction keeps what matters and ignores irrelevant details."
+        },
+        {
+          "id": 2,
+          "question": "[True / False] True or False: Computational thinking is a skill limited to computer programmers and cannot be used in daily life.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. Computational thinking is useful both in programming and in everyday life."
+        },
+        {
+          "id": 3,
+          "question": "[True / False] True or False: In a flowchart, the rectangle represents arithmetic operations or fixed steps.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. The rectangle represents a process (such as a calculation or fixed step)."
+        },
+        {
+          "id": 4,
+          "question": "[True / False] True or False: An algorithm that relies on examining list elements to locate a specific element is a sorting algorithm.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. Locating a specific item is a search algorithm; sorting arranges items in order."
+        },
+        {
+          "id": 5,
+          "question": "[True / False] True or False: Reinforcement learning is one of the types of learning in artificial intelligence.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. Reinforcement learning is one of the learning approaches in AI (learning through rewards and penalties)."
+        },
+        {
+          "id": 6,
+          "question": "[Code Tracing] What is the output of the following Python code?",
+          "code": "txt = \"Python\"\nprint(txt[1])",
+          "options": {
+            "a": "P",
+            "b": "y",
+            "c": "Python",
+            "d": "N"
+          },
+          "answer": "b",
+          "explanation": "In \"Python\", index 0 is 'P' and index 1 is 'y'."
+        },
+        {
+          "id": 7,
+          "question": "[Complete the Sentence] Complete the sentence: The negative index used to access the last character in a String is ________.",
+          "code": "",
+          "options": {
+            "a": "-1",
+            "b": "0",
+            "c": "1",
+            "d": "-2"
+          },
+          "answer": "a",
+          "explanation": "Index -1 always accesses the last character of a sequence in Python."
+        },
+        {
+          "id": 8,
+          "question": "[Multiple Choice] Which of the following statements correctly creates a list in Python?",
+          "code": "",
+          "options": {
+            "a": "names = (\"Ahmed\", \"Ali\")",
+            "b": "names = [\"Ahmed\", \"Ali\"]",
+            "c": "names = {\"Ahmed\", \"Ali\"}",
+            "d": "names = <\"Ahmed\", \"Ali\">"
+          },
+          "answer": "b",
+          "explanation": "Lists in Python are created using square brackets [ ]."
+        },
+        {
+          "id": 9,
+          "question": "[Complete the Sentence] Complete the sentence: A Python List is ________, which means its elements can be added, removed, or changed.",
+          "code": "",
+          "options": {
+            "a": "mutable",
+            "b": "immutable",
+            "c": "constant",
+            "d": "hidden"
+          },
+          "answer": "a",
+          "explanation": "A list is mutable because its elements can be modified after creation."
+        },
+        {
+          "id": 10,
+          "question": "[Multiple Choice] Which of the following statements represents the main benefit of using functions with parameters?",
+          "code": "",
+          "options": {
+            "a": "Making the program contain more lines of code.",
+            "b": "Creating only global variables.",
+            "c": "Avoiding code repetition, organizing the program, and making it reusable.",
+            "d": "Eliminating the need to use variables."
+          },
+          "answer": "c",
+          "explanation": "Functions organize code, avoid repetition, and make logic reusable."
+        },
+        {
+          "id": 11,
+          "question": "[Complete the Sentence] Complete the sentence: The keyword used to define a new function in Python is ________.",
+          "code": "",
+          "options": {
+            "a": "def",
+            "b": "return",
+            "c": "try",
+            "d": "for"
+          },
+          "answer": "a",
+          "explanation": "The def keyword defines a function in Python."
+        },
+        {
+          "id": 12,
+          "question": "[Code Tracing] What is the expected output of the following code?",
+          "code": "try:\n    result = 10 / 0\n    print(result)\nexcept:\n    print(\"Cannot divide!\")",
+          "options": {
+            "a": "Cannot divide!",
+            "b": "0",
+            "c": "result = 10",
+            "d": "An error occurs and the program stops."
+          },
+          "answer": "a",
+          "explanation": "10 / 0 triggers an exception, so control jumps to except and prints \"Cannot divide!\"."
+        },
+        {
+          "id": 13,
+          "question": "[Multiple Choice] What does break do in code that combines while and try?",
+          "code": "",
+          "options": {
+            "a": "Stops the entire program.",
+            "b": "Moves to except.",
+            "c": "Exits the while loop when the input is successful.",
+            "d": "Repeats the loop."
+          },
+          "answer": "c",
+          "explanation": "break exits the while loop immediately once valid input is processed."
+        },
+        {
+          "id": 14,
+          "question": "[Multiple Choice] What is a Pattern in the context of Artificial Intelligence?",
+          "code": "",
+          "options": {
+            "a": "An attractive program design.",
+            "b": "A rule or recurring relationship within data.",
+            "c": "A new programming language.",
+            "d": "A type of file."
+          },
+          "answer": "b",
+          "explanation": "A pattern is a recurring relationship or rule within data."
+        },
+        {
+          "id": 15,
+          "question": "[Multiple Choice] In the equation y = 10x + 40, what is the predicted grade when x = 0?",
+          "code": "",
+          "options": {
+            "a": "0",
+            "b": "10",
+            "c": "40",
+            "d": "50"
+          },
+          "answer": "c",
+          "explanation": "When x = 0, y = 10(0) + 40 = 40."
+        },
+        {
+          "id": 16,
+          "question": "[Multiple Choice] What is the principal danger of sharing personal photographs with untrusted artificial intelligence applications?",
+          "code": "",
+          "options": {
+            "a": "A loss of image quality.",
+            "b": "The possibility of their being misused or published without your permission.",
+            "c": "Being unable to edit them later.",
+            "d": "Increased storage space on the device."
+          },
+          "answer": "b",
+          "explanation": "Sharing personal photos with untrusted AI apps risks misuse or unauthorized publication."
+        },
+        {
+          "id": 17,
+          "question": "[Multiple Choice] What is the role of parental-control tools such as Family Link and Screen Time?",
+          "code": "",
+          "options": {
+            "a": "Increasing playing time.",
+            "b": "Switching the game off when the set time runs out.",
+            "c": "Allowing play without restrictions.",
+            "d": "Sharing passwords with friends."
+          },
+          "answer": "b",
+          "explanation": "Parental-control tools like Family Link and Screen Time limit/switch off play when time runs out."
+        },
+        {
+          "id": 18,
+          "question": "[Multiple Choice] Which of the following is a benefit of non-violent multiplayer games?",
+          "code": "",
+          "options": {
+            "a": "Fostering cooperation and communication between players.",
+            "b": "Increasing social isolation.",
+            "c": "Inciting violence.",
+            "d": "Merely wasting time."
+          },
+          "answer": "a",
+          "explanation": "Cooperative/non-violent multiplayer games foster cooperation and communication."
+        },
+        {
+          "id": 19,
+          "question": "[Multiple Choice] What is a Deepfake?",
+          "code": "",
+          "options": {
+            "a": "A technology for storing data securely.",
+            "b": "The use of artificial intelligence to create fake images, videos or voices that look very real.",
+            "c": "An anti-virus program.",
+            "d": "A technology for speeding up the Internet."
+          },
+          "answer": "b",
+          "explanation": "A Deepfake uses AI to generate realistic synthetic photos, videos, or audio."
+        },
+        {
+          "id": 20,
+          "question": "[Multiple Choice] Which of the following signs may indicate a fake video?",
+          "code": "",
+          "options": {
+            "a": "The sound matching the lip movements.",
+            "b": "The sound not matching the lip movements.",
+            "c": "Natural eye movement.",
+            "d": "Consistent lighting."
+          },
+          "answer": "b",
+          "explanation": "Mismatch between audio/speech and lip movements is a common sign of manipulated video."
+        }
+      ]
+    },
+    {
+      "modelId": 4,
+      "title": "Model Exam 4",
+      "subtitle": "Comprehensive ICT, Python & AI — Set D",
+      "questions": [
+        {
+          "id": 1,
+          "question": "[True / False] True or False: Testing the solution is the final step in the problem-solving process.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. The five problem-solving steps end with testing the solution."
+        },
+        {
+          "id": 2,
+          "question": "[Complete the Sentence] Complete the sentence: Focusing on important information and excluding unnecessary details is called ________.",
+          "code": "",
+          "options": {
+            "a": "abstraction",
+            "b": "iteration",
+            "c": "sorting",
+            "d": "debugging"
+          },
+          "answer": "a",
+          "explanation": "Abstraction keeps essential details and ignores irrelevant ones."
+        },
+        {
+          "id": 3,
+          "question": "[Multiple Choice] When solving the problem of determining whether a student passed or not based on three grades, what is the first logical step in designing the algorithm?",
+          "code": "",
+          "options": {
+            "a": "Calculate the sum immediately.",
+            "b": "Compare with the passing grade.",
+            "c": "Enter the three grades.",
+            "d": "Print the result."
+          },
+          "answer": "c",
+          "explanation": "First enter/input the three grades before calculating or comparing."
+        },
+        {
+          "id": 4,
+          "question": "[True / False] True or False: In Python, the == operator is used to test equality between two values in conditional statements.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. == compares two values for equality."
+        },
+        {
+          "id": 5,
+          "question": "[True / False] True or False: Artificial intelligence algorithms depend on fixed, predefined steps.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. Traditional algorithms follow fixed steps; AI algorithms learn patterns from data."
+        },
+        {
+          "id": 6,
+          "question": "[Code Tracing] What is the output of the following Python code?",
+          "code": "print(len([1, 6, 3, 0]))",
+          "options": {
+            "a": "10",
+            "b": "4",
+            "c": "1630",
+            "d": "3"
+          },
+          "answer": "b",
+          "explanation": "The list contains 4 elements, so len() returns 4."
+        },
+        {
+          "id": 7,
+          "question": "[Complete the Sentence] Complete the sentence: The len() function is used to count the number of ________ in a String.",
+          "code": "",
+          "options": {
+            "a": "characters",
+            "b": "functions",
+            "c": "loops",
+            "d": "errors"
+          },
+          "answer": "a",
+          "explanation": "len() returns the number of characters in a string."
+        },
+        {
+          "id": 8,
+          "question": "[Scientific Term] Which term matches this description? 'A sequence of characters, numbers, or symbols enclosed in quotation marks in Python.'",
+          "code": "",
+          "options": {
+            "a": "String",
+            "b": "List",
+            "c": "Algorithm",
+            "d": "Parameter"
+          },
+          "answer": "a",
+          "explanation": "A String is a sequence of characters enclosed in single or double quotation marks."
+        },
+        {
+          "id": 9,
+          "question": "[Complete the Sentence] Complete the sentence: The append() function is used to add a new element to the ________ of a List.",
+          "code": "",
+          "options": {
+            "a": "end",
+            "b": "beginning",
+            "c": "middle",
+            "d": "index -1"
+          },
+          "answer": "a",
+          "explanation": "append() adds an element to the end of a list."
+        },
+        {
+          "id": 10,
+          "question": "[True / False] True or False: Parameters are values returned by a function after it is executed.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. Parameters are named placeholders inside the function definition."
+        },
+        {
+          "id": 11,
+          "question": "[True / False] True or False: The keyword return is used to return a value from a function to the place where it was called.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. return sends a value back to the caller."
+        },
+        {
+          "id": 12,
+          "question": "[Multiple Choice] Which two keywords are used for error handling in Python?",
+          "code": "",
+          "options": {
+            "a": "if and else",
+            "b": "for and while",
+            "c": "try and except",
+            "d": "def and return"
+          },
+          "answer": "c",
+          "explanation": "try and except are used in Python to handle errors."
+        },
+        {
+          "id": 13,
+          "question": "[Code Tracing] What is the expected output of the following code?",
+          "code": "try:\n    num1 = int(\"10\")\n    num2 = int(\"2\")\n    print(num1 / num2)\nexcept:\n    print(\"Error\")",
+          "options": {
+            "a": "Error",
+            "b": "5.0",
+            "c": "10/2",
+            "d": "20"
+          },
+          "answer": "b",
+          "explanation": "10 / 2 in Python produces the float 5.0."
+        },
+        {
+          "id": 14,
+          "question": "[Multiple Choice] Which of the following examples represents traditional (Rule-Based) programming?",
+          "code": "",
+          "options": {
+            "a": "A program that learns from pictures of cats and dogs.",
+            "b": "A calculator that adds two numbers according to fixed commands.",
+            "c": "A system that predicts stock prices.",
+            "d": "A program that recognizes handwriting."
+          },
+          "answer": "b",
+          "explanation": "A calculator operating on fixed rules/commands is an example of traditional programming."
+        },
+        {
+          "id": 15,
+          "question": "[Multiple Choice] In the equation y = 10x + 40, what is the value of w (the weight / the effect)?",
+          "code": "",
+          "options": {
+            "a": "40",
+            "b": "10",
+            "c": "x",
+            "d": "y"
+          },
+          "answer": "b",
+          "explanation": "In y = 10x + 40, the weight w is 10."
+        },
+        {
+          "id": 16,
+          "question": "[Multiple Choice] What is meant by the right to deletion in the terms of service of artificial intelligence applications?",
+          "code": "",
+          "options": {
+            "a": "Deleting the application from the phone.",
+            "b": "Deleting the chat history permanently from the application's servers.",
+            "c": "Deleting your password.",
+            "d": "Deleting the photographs from the phone's gallery."
+          },
+          "answer": "b",
+          "explanation": "The right to deletion refers to permanently deleting chat history from the application's servers."
+        },
+        {
+          "id": 17,
+          "question": "[Multiple Choice] What is the best way to protect a child from the negative impact of video games?",
+          "code": "",
+          "options": {
+            "a": "Banning them from playing altogether.",
+            "b": "Family and community awareness, and managing playing time.",
+            "c": "Leaving them to play alone.",
+            "d": "Buying them every new game."
+          },
+          "answer": "b",
+          "explanation": "Family and community awareness along with managing playing time is the best protection."
+        },
+        {
+          "id": 18,
+          "question": "[True / False] True or False: Loot Boxes in electronic games are educational tools.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. Loot boxes are paid, chance-based rewards (similar to gambling) in games."
+        },
+        {
+          "id": 19,
+          "question": "[True / False] True or False: GANs stands for Generative Adversarial Networks.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. GANs stands for Generative Adversarial Networks."
+        },
+        {
+          "id": 20,
+          "question": "[True / False] True or False: Deepfake detection tools do not use artificial intelligence in their work.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. Deepfake detection tools use AI to spot unnatural changes."
+        }
+      ]
+    },
+    {
+      "modelId": 5,
+      "title": "Model Exam 5",
+      "subtitle": "Comprehensive ICT, Python & AI — Set E",
+      "questions": [
+        {
+          "id": 1,
+          "question": "[True / False] True or False: Designing an algorithm means creating specific and ordered steps to solve a problem.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. Algorithm design creates ordered steps to solve a problem."
+        },
+        {
+          "id": 2,
+          "question": "[Complete the Sentence] Complete the sentence: A set of logically ordered steps used to solve a specific problem is called an ________.",
+          "code": "",
+          "options": {
+            "a": "algorithm",
+            "b": "array",
+            "c": "attribute",
+            "d": "argument"
+          },
+          "answer": "a",
+          "explanation": "An algorithm is a set of ordered and logical steps to solve a specific problem."
+        },
+        {
+          "id": 3,
+          "question": "[Code Tracing] What is the correct output of the following Python code?",
+          "code": "num = 50\nif num % 2 == 0:\n    print(\"Even\")\nelse:\n    print(\"Odd\")",
+          "options": {
+            "a": "Odd",
+            "b": "Even",
+            "c": "Program error",
+            "d": "Prints nothing"
+          },
+          "answer": "b",
+          "explanation": "50 is divisible by 2 with remainder 0, so it prints Even."
+        },
+        {
+          "id": 4,
+          "question": "[True / False] True or False: To repeat the execution of a block of code a specific number of times, the for loop is used.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. A for loop repeats statements a set number of times or over a sequence."
+        },
+        {
+          "id": 5,
+          "question": "[Scientific Term] Which term matches this description? 'A type of Artificial Intelligence that enables computers to learn from data.'",
+          "code": "",
+          "options": {
+            "a": "Machine Learning",
+            "b": "Sorting Algorithm",
+            "c": "Index",
+            "d": "List"
+          },
+          "answer": "a",
+          "explanation": "Machine Learning enables computers to learn patterns from data."
+        },
+        {
+          "id": 6,
+          "question": "[Multiple Choice] Which of the following is a String?",
+          "code": "",
+          "options": {
+            "a": "[1, 2, 3]",
+            "b": "\"Hello\"",
+            "c": "{1, 2, 3}",
+            "d": "(1, 2, 3)"
+          },
+          "answer": "b",
+          "explanation": "\"Hello\" enclosed in quotation marks is a String."
+        },
+        {
+          "id": 7,
+          "question": "[True / False] True or False: Negative numbers can be used to access characters from the end of a string.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. Negative indexing accesses elements starting from the end (-1 is the last character)."
+        },
+        {
+          "id": 8,
+          "question": "[Code Tracing] What is the output of the following Python code?",
+          "code": "print(len([1, 2, 3, 4]))",
+          "options": {
+            "a": "3",
+            "b": "4",
+            "c": "5",
+            "d": "Error"
+          },
+          "answer": "b",
+          "explanation": "The list has 4 elements, so len() returns 4."
+        },
+        {
+          "id": 9,
+          "question": "[Scientific Term] Which term matches this description? 'A mutable data structure whose elements can be added, removed, or changed.'",
+          "code": "",
+          "options": {
+            "a": "List",
+            "b": "String",
+            "c": "Condition",
+            "d": "Comment"
+          },
+          "answer": "a",
+          "explanation": "A List in Python is mutable and ordered."
+        },
+        {
+          "id": 10,
+          "question": "[Complete the Sentence] Complete the sentence: The keywords try and except are used to handle errors and prevent the program from ________ when an error occurs.",
+          "code": "",
+          "options": {
+            "a": "stopping",
+            "b": "printing",
+            "c": "saving",
+            "d": "indexing"
+          },
+          "answer": "a",
+          "explanation": "try and except handle runtime errors so the program does not crash or stop abruptly."
+        },
+        {
+          "id": 11,
+          "question": "[True / False] True or False: Division by zero in Python produces a ZeroDivisionError.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. Dividing by zero raises ZeroDivisionError."
+        },
+        {
+          "id": 12,
+          "question": "[Code Tracing] In the following code, what message appears if the user enters \"abc\"?",
+          "code": "try:\n    age = int(input(\"Enter age: \"))\n    print(\"Next year: \", age + 1)\nexcept ValueError:\n    print(\"Please enter a valid number!\")\nexcept:\n    print(\"Unknown error!\")",
+          "options": {
+            "a": "Next year: abc1",
+            "b": "Unknown error!",
+            "c": "Please enter a valid number!",
+            "d": "The program stops without a message."
+          },
+          "answer": "c",
+          "explanation": "int(\"abc\") raises ValueError, which matches except ValueError: and prints \"Please enter a valid number!\"."
+        },
+        {
+          "id": 13,
+          "question": "[Multiple Choice] What is the correct definition of an Artificial Intelligence (Machine Learning) model?",
+          "code": "",
+          "options": {
+            "a": "A program that always gives the same result.",
+            "b": "A set of fixed commands.",
+            "c": "A system that learns from data and uses what it has learned to predict new results.",
+            "d": "An electronic calculator."
+          },
+          "answer": "c",
+          "explanation": "An ML/AI model learns from data and uses what it learned to predict new outcomes."
+        },
+        {
+          "id": 14,
+          "question": "[Multiple Choice] Which of the following examples represents an Artificial Intelligence model?",
+          "code": "",
+          "options": {
+            "a": "A program that prints Hello World.",
+            "b": "A simple calculator.",
+            "c": "A system that predicts a student's grades based on study hours.",
+            "d": "A program that adds two matrices."
+          },
+          "answer": "c",
+          "explanation": "Predicting grades from study hours based on data is an AI prediction example."
+        },
+        {
+          "id": 15,
+          "question": "[Multiple Choice] If we want to modify the model so that every hour of study is worth 8 marks and the base grade is 20, what is the correct equation?",
+          "code": "",
+          "options": {
+            "a": "y = 20x + 8",
+            "b": "y = 8 + 20x",
+            "c": "y = 8x + 20",
+            "d": "y = 28x"
+          },
+          "answer": "c",
+          "explanation": "With w = 8 and b = 20 in y = w*x + b, the equation is y = 8x + 20."
+        },
+        {
+          "id": 16,
+          "question": "[Complete the Sentence] Complete the sentence: AI prediction estimates an unknown value using previous data and identifying a ________.",
+          "code": "",
+          "options": {
+            "a": "pattern",
+            "b": "password",
+            "c": "bracket",
+            "d": "syntax"
+          },
+          "answer": "a",
+          "explanation": "AI prediction estimates an unknown value from past data and a recurring pattern."
+        },
+        {
+          "id": 17,
+          "question": "[True / False] True or False: You can share your full name and home address with artificial intelligence applications without concern.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. Personal data such as full name and home address should not be shared with AI apps."
+        },
+        {
+          "id": 18,
+          "question": "[True / False] True or False: Parental-control tools such as Family Link and Screen Time are used to increase playing time.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. Parental-control tools help limit/control playing time, not increase it."
+        },
+        {
+          "id": 19,
+          "question": "[True / False] True or False: GANs consist of only one part: the Generator.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. GANs consist of two competing parts: the Generator and the Discriminator."
+        },
+        {
+          "id": 20,
+          "question": "[True / False] True or False: The Generator in GANs tries to detect whether the data is real or fake.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. The Generator creates fake data, while the Discriminator judges whether it is real or fake."
+        }
+      ]
+    }
+  ]
+}
