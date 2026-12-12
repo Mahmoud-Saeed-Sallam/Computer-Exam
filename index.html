@@ -943,7 +943,7 @@
       }
 
       function safeParseJson(rawText) {
-        const cleaned = rawText.replace(/^﻿/, "").trim();
+        const cleaned = rawText.replace(/^\uFEFF/, "").trim();
         try {
           return { parsed: JSON.parse(cleaned), error: null };
         } catch (firstErr) {
@@ -957,7 +957,7 @@
               escaped = false;
               continue;
             }
-            if (ch === "\") {
+            if (ch === "\\") {
               repaired += ch;
               escaped = true;
               continue;
@@ -974,7 +974,7 @@
                   inString = false;
                   repaired += ch;
                 } else {
-                  repaired += '\"';
+                  repaired += '\\"';
                 }
               }
             } else {
@@ -989,6 +989,49 @@
         }
       }
 
+      function normalizeGradeToken(rawVal) {
+        return String(rawVal || "")
+          .toLowerCase()
+          .trim()
+          .replace(/[\s_-]+/g, "");
+      }
+
+      function getGradeCandidates(gradeId) {
+        const lower = gradeId.toLowerCase().trim();
+        const upper = gradeId.toUpperCase().trim();
+        const compactLower = lower.replace(/-/g, "");
+        const compactUpper = upper.replace(/-/g, "");
+        const camelUpper = lower
+          .split("-")
+          .map((part, idx) => (idx === 0 ? part.charAt(0).toUpperCase() + part.slice(1) : part))
+          .join("-");
+        const pascalUpper = lower
+          .split("-")
+          .map((part) => part.charAt(0).toUpperCase() + part.slice(1))
+          .join("-");
+
+        const bases = Array.from(new Set([
+          lower,
+          upper,
+          compactLower,
+          compactUpper,
+          camelUpper,
+          pascalUpper
+        ]));
+
+        const exts = [".txt", ".json", ".TXT", ".JSON"];
+        const paths = [];
+        bases.forEach((b) => {
+          exts.forEach((ext) => {
+            const candidate = `./${b}${ext}`;
+            if (!paths.includes(candidate)) {
+              paths.push(candidate);
+            }
+          });
+        });
+        return paths;
+      }
+
       function parseAndValidateBank(rawText, expectedGradeId, sourceLabel) {
         const { parsed, error } = safeParseJson(rawText);
         if (!parsed) {
@@ -997,10 +1040,10 @@
         if (!parsed || typeof parsed !== "object" || !Array.isArray(parsed.models)) {
           return { ok: false, message: `Missing "models" array in "${sourceLabel}".` };
         }
-        if (!parsed.gradeId || String(parsed.gradeId).toLowerCase() !== String(expectedGradeId).toLowerCase()) {
+        if (parsed.gradeId && normalizeGradeToken(parsed.gradeId) !== normalizeGradeToken(expectedGradeId)) {
           return {
             ok: false,
-            message: `File grade mismatch in "${sourceLabel}". Expected "${expectedGradeId}", found "${parsed.gradeId || "none"}".`
+            message: `File grade mismatch in "${sourceLabel}". Expected "${expectedGradeId}", found "${parsed.gradeId}".`
           };
         }
 
@@ -1111,10 +1154,18 @@
         }
 
         const path = candidates[idx];
-        fetch(path, { cache: "no-store" })
+        const cacheBusterUrl = `${path}${path.includes("?") ? "&" : "?"}v=${Date.now()}`;
+        fetch(cacheBusterUrl, { cache: "no-store" })
           .then((res) => {
             if (!res.ok) throw new Error("NOT_FOUND");
-            return res.text();
+            const contentType = (res.headers.get("content-type") || "").toLowerCase();
+            return res.text().then((text) => {
+              const trimmed = text.trim();
+              if (contentType.includes("text/html") || trimmed.startsWith("<!DOCTYPE html") || trimmed.startsWith("<html")) {
+                throw new Error("HTML_FALLBACK_NOT_FOUND");
+              }
+              return text;
+            });
           })
           .then((text) => {
             const result = parseAndValidateBank(text, gradeId, path.replace("./", ""));
@@ -1138,9 +1189,8 @@
       function autoFetchGradeFile(gradeId) {
         hideAlert();
         const lower = gradeId.toLowerCase();
-        const upper = gradeId.toUpperCase();
-        const candidates = [`./${lower}.txt`, `./${upper}.txt`, `./${lower}.json`, `./${upper}.json`];
-        $("#sourceStatusText").html(`<i class="bi bi-arrow-repeat text-info me-1"></i> Checking <code class="text-info">./${lower}.txt</code>...`);
+        const candidates = getGradeCandidates(gradeId);
+        $("#sourceStatusText").html(`<i class="bi bi-arrow-repeat text-info me-1"></i> Checking <code class="text-info">./${lower}.txt</code> &amp; <code class="text-info">.json</code>...`);
         tryFetchCandidates(candidates, gradeId, 0);
       }
 
