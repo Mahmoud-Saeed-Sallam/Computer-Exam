@@ -1,0 +1,809 @@
+{
+  "gradeId": "sec-1",
+  "gradeName": "Secondary 1",
+  "subject": "Programming and AI (TOFAS - JavaScript)",
+  "defaultDurationMinutes": 30,
+  "models": [
+    {
+      "modelId": 1,
+      "title": "Model Exam 1",
+      "subtitle": "TOFAS - JavaScript Programming",
+      "questions": [
+        {
+          "id": 1,
+          "question": "Select the program that outputs:\nEXPECTED OUTPUT:\nGood evening",
+          "code": "",
+          "options": {
+            "a": "log.console(\"Good evening\");",
+            "b": "console.log(\"Good evening\");",
+            "c": "console.log(Good evening);",
+            "d": "consolelog(\"Good evening\");"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) Output: Good evening.\na) Wrong order: it must be console.log.\nc) The text is missing quotation marks.\nd) Missing the dot between console and log."
+        },
+        {
+          "id": 2,
+          "question": "Select the program that outputs:\nEXPECTED OUTPUT:\nTotal apples: 30",
+          "code": "",
+          "options": {
+            "a": "console.log(\"Total apples: \" + 12 + 18);",
+            "b": "console.log(\"Total apples: (12 + 18)\");",
+            "c": "console.log(\"Total apples: \" - (12 + 18));",
+            "d": "console.log(\"Total apples: \" + (12 + 18));"
+          },
+          "answer": "d",
+          "explanation": "Answer: d) Output: Total apples: 30.\na) Without parentheses it joins the numbers as text: 1218.\nb) The calculation is inside quotes, so it prints as text.\nc) Minus between text and a number gives NaN."
+        },
+        {
+          "id": 3,
+          "question": "What will be the output when the following program is executed?",
+          "code": "let battery = 40;\nbattery = battery + 25;\nbattery = battery - 10;\nconsole.log(\"Battery: \" + battery);",
+          "options": {
+            "a": "Battery: 55",
+            "b": "Battery: 40",
+            "c": "Battery: 65",
+            "d": "Battery: 75"
+          },
+          "answer": "a",
+          "explanation": "Answer: a) 40 + 25 = 65, then 65 - 10 = 55.\nb) That is the old value; the variable was updated.\nc) The subtraction of 10 was forgotten.\nd) 10 was added instead of subtracted."
+        },
+        {
+          "id": 4,
+          "question": "Select the program that outputs:\nEXPECTED OUTPUT:\n20",
+          "code": "",
+          "options": {
+            "a": "let coins = 5;\ncoins + 7;\ncoins + 8;\nconsole.log(coins);",
+            "b": "let coins 5;\ncoins = coins + 7;\ncoins = coins + 8;\nconsole.log(coins);",
+            "c": "let coins = 5;\ncoins = coins + 7;\ncoins = coins + 8;\nconsole.log(coins);",
+            "d": "let coins = 5;\ncoins = coins + 7;\ncoins = coins + 8;\nconsole.log(\"coins\");"
+          },
+          "answer": "c",
+          "explanation": "Answer: c) Output: 20.\na) The results are never stored back into coins, so it prints 5.\nb) Missing = in the declaration.\nd) Prints the word coins, not its value."
+        },
+        {
+          "id": 5,
+          "question": "What will be the output when the following program is executed?",
+          "code": "let a = 4;\n// a = a + 10;\nconsole.log(\"a is \" + a);",
+          "options": {
+            "a": "a is 4",
+            "b": "a is 14",
+            "c": "a is 10",
+            "d": "No output is produced"
+          },
+          "answer": "a",
+          "explanation": "Answer: a) The second line is a comment, so a stays 4.\nb) The // line is a comment, so 10 is never added.\nc) Nothing in the program adds 6 to a; it stays 4.\nd) console.log is not part of the comment."
+        },
+        {
+          "id": 6,
+          "question": "What will be the output when the following program is executed?",
+          "code": "let score = 45;\nif (score >= 50) {\n  console.log(\"Pass\");\n}\nconsole.log(\"Score checked\");",
+          "options": {
+            "a": "Pass",
+            "b": "Pass / Score checked",
+            "c": "No output is produced",
+            "d": "Score checked"
+          },
+          "answer": "d",
+          "explanation": "Answer: d) The condition is false, but the last console.log is outside the if block.\na) 45 >= 50 is false, so Pass is skipped; Score checked is still printed.\nb) The if condition is false, so Pass is not printed.\nc) The last line is outside the if block, so it always runs."
+        },
+        {
+          "id": 7,
+          "question": "Select the program that outputs:\nEXPECTED OUTPUT:\nTake an umbrella",
+          "code": "",
+          "options": {
+            "a": "let rain = 80;\nif (rain < 50) {\n  console.log(\"Take an umbrella\");\n} else {\n  console.log(\"Enjoy the sun\");\n}",
+            "b": "let rain = 80;\n(rain > 50) {\n  console.log(\"Take an umbrella\");\n} else {\n  console.log(\"Enjoy the sun\");\n}",
+            "c": "let rain = 80;\nif (rain > 50) {\n  console.log(\"Take an umbrella\");\n} else {\n  console.log(\"Enjoy the sun\");\n}",
+            "d": "let rain = 80;\nif (rain > 50) {\n  console.log(\"Take an umbrella\");\n} else (rain <= 50) {\n  console.log(\"Enjoy the sun\");\n}"
+          },
+          "answer": "c",
+          "explanation": "Answer: c) Output: Take an umbrella.\na) Wrong comparison direction: it prints Enjoy the sun.\nb) The keyword if is missing.\nd) else cannot have a condition (use else if)."
+        },
+        {
+          "id": 8,
+          "question": "Select the program that outputs:\nEXPECTED OUTPUT:\nMedium",
+          "code": "",
+          "options": {
+            "a": "let size = 38;\nif (size < 30) {\n  console.log(\"Small\");\n} else if (size >= 40) {\n  console.log(\"Medium\");\n} else {\n  console.log(\"Large\");\n}",
+            "b": "let size = 38;\nif (size < 30) {\n  console.log(\"Small\");\n} else if (size <= 40) {\n  console.log(\"Medium\");\n} else {\n  console.log(\"Large\");\n}",
+            "c": "let size = 38;\nif (size < 30) {\n  console.log(\"Small\");\n} else (size <= 40) {\n  console.log(\"Medium\");\n} else {\n  console.log(\"Large\");\n}",
+            "d": "let size = 38;\nif (size < 30) {\n  console.log(\"Small\");\n} else {\n  console.log(\"Large\");\n} else if (size <= 40) {\n  console.log(\"Medium\");\n}"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) Output: Medium.\na) Wrong comparison: 38 >= 40 is false, so it prints Large.\nc) else (condition) is not valid; it must be else if.\nd) else if cannot come after the final else."
+        },
+        {
+          "id": 9,
+          "question": "What will be the output when the following program is executed?",
+          "code": "let temp = 36;\nif (temp > 30) {\n  console.log(\"Hot\");\n} else if (temp > 20) {\n  console.log(\"Warm\");\n} else {\n  console.log(\"Cold\");\n}",
+          "options": {
+            "a": "Hot",
+            "b": "Hot / Warm",
+            "c": "Warm",
+            "d": "Cold"
+          },
+          "answer": "a",
+          "explanation": "Answer: a) 36 > 30 is true, so only Hot is printed; the other branches are skipped.\nb) Only the first true branch runs, so Warm is not printed.\nc) The first condition (36 > 30) is already true, so Hot is printed.\nd) else runs only if all conditions are false."
+        },
+        {
+          "id": 10,
+          "question": "Select the program that outputs:\nEXPECTED OUTPUT:\nTicket accepted",
+          "code": "",
+          "options": {
+            "a": "let age = 15;\nlet hasTicket = true;\nif (age < 12 && hasTicket == true) {\n  console.log(\"Ticket accepted\");\n} else {\n  console.log(\"No entry\");\n}",
+            "b": "let age = 15;\nlet hasTicket = true;\nif (age >= 12 && hasTicket != true) {\n  console.log(\"Ticket accepted\");\n} else {\n  console.log(\"No entry\");\n}",
+            "c": "let age = 15;\nlet hasTicket = true;\nif (age >= 12 and hasTicket == true) {\n  console.log(\"Ticket accepted\");\n} else {\n  console.log(\"No entry\");\n}",
+            "d": "let age = 15;\nlet hasTicket = true;\nif (age >= 12 && hasTicket == true) {\n  console.log(\"Ticket accepted\");\n} else {\n  console.log(\"No entry\");\n}"
+          },
+          "answer": "d",
+          "explanation": "Answer: d) Output: Ticket accepted.\na) Wrong comparison direction: prints No entry.\nb) != makes the second condition false: prints No entry.\nc) 'and' is not a JavaScript operator; use &&."
+        },
+        {
+          "id": 11,
+          "question": "What will be the output when the following program is executed?",
+          "code": "let day = \"Sunday\";\nlet rain = false;\nif (day == \"Saturday\" || day == \"Sunday\") {\n  console.log(\"Weekend\");\n}\nif (rain == false) {\n  console.log(\"Go outside\");\n}",
+          "options": {
+            "a": "Weekend",
+            "b": "Go outside",
+            "c": "Weekend / Go outside",
+            "d": "No output is produced"
+          },
+          "answer": "c",
+          "explanation": "Answer: c) day is Sunday, so the first condition is true; rain == false is also true, so the second if runs too.\na) The second if is also true (rain == false), so Go outside is printed too.\nb) The first condition is also true (OR).\nd) Both conditions are true."
+        },
+        {
+          "id": 12,
+          "question": "Select the program that outputs:\nEXPECTED OUTPUT:\nGoal!\nGoal!\nGoal!",
+          "code": "",
+          "options": {
+            "a": "for (let i = 0; i <= 3; i++) {\n  console.log(\"Goal!\");\n}",
+            "b": "for (let i = 0; i < 3; i++) {\n  console.log(\"Goal!\");\n}",
+            "c": "for (let i = 0; i < 3;) {\n  console.log(\"Goal!\");\n}",
+            "d": "for (let i = 1; i < 3; i++) {\n  console.log(\"Goal!\");\n}"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) Output: Goal! / Goal! / Goal!\na) <= makes the loop run 4 times.\nc) The update part (i++) is missing.\nd) Starting at 1 gives only 2 repetitions."
+        },
+        {
+          "id": 13,
+          "question": "Select the program that outputs:\nEXPECTED OUTPUT:\n10",
+          "code": "",
+          "options": {
+            "a": "let total = 0;\nfor (let i = 1; i < 4; i++) {\n  total = total + i;\n}\nconsole.log(total);",
+            "b": "let total = 0;\nfor (let i = 1; i <= 4; i++) {\n  total = i;\n}\nconsole.log(total);",
+            "c": "let total = 0;\nfor (let i = 1; i <= 4; i++) {\n  total + i;\n}\nconsole.log(total);",
+            "d": "let total = 0;\nfor (let i = 1; i <= 4; i++) {\n  total = total + i;\n}\nconsole.log(total);"
+          },
+          "answer": "d",
+          "explanation": "Answer: d) Output: 10.\na) i < 4 stops early: 1 + 2 + 3 = 6.\nb) total is replaced, not accumulated: prints 4.\nc) The result is never stored: prints 0."
+        },
+        {
+          "id": 14,
+          "question": "Select the program that outputs the sum of the array values:\nEXPECTED OUTPUT:\n22",
+          "code": "",
+          "options": {
+            "a": "let scores = [8, 5, 9];\nlet sum = 0;\nfor (let i = 0; i < scores.length; i++) {\n  sum = sum + scores[i];\n}\nconsole.log(sum);",
+            "b": "let scores = [8, 5, 9];\nlet sum = 0;\nfor (let i = 0; i < scores.length; i++) {\n  sum = sum + i;\n}\nconsole.log(sum);",
+            "c": "let scores = [8, 5, 9];\nlet sum = 0;\nfor (let i = 0; i < scores; i++) {\n  sum = sum + scores[i];\n}\nconsole.log(sum);",
+            "d": "let scores = [8, 5, 9];\nlet sum = 0;\nfor (let i = 0; i < scores.length; i++) {\n  sum = scores[i];\n}\nconsole.log(sum);"
+          },
+          "answer": "a",
+          "explanation": "Answer: a) Output: 22.\nb) Adds the index i instead of scores[i]: prints 3.\nc) i < scores should be i < scores.length: the loop never runs.\nd) sum is replaced each time instead of accumulated: prints 9."
+        },
+        {
+          "id": 15,
+          "question": "Select the program that outputs:\nEXPECTED OUTPUT:\n27",
+          "code": "",
+          "options": {
+            "a": "function triple(n) {\n  let result = n * 3;\n}\nconsole.log(triple(9));",
+            "b": "function (n) triple {\n  return n * 3;\n}\nconsole.log(triple(9));",
+            "c": "function triple(n) {\n  return n * 3;\n}\nconsole.log(triple(9));",
+            "d": "function triple(n) {\n  return n + 3;\n}\nconsole.log(triple(9));"
+          },
+          "answer": "c",
+          "explanation": "Answer: c) Output: 27.\na) No return statement: prints undefined.\nb) Wrong order: the name must come right after function.\nd) Wrong operator: + gives 12."
+        },
+        {
+          "id": 16,
+          "question": "What will be the output when the following program is executed?",
+          "code": "console.log(Math.max(12, 45, 30));\nconsole.log(Math.floor(9.9));",
+          "options": {
+            "a": "45 / 9",
+            "b": "45 / 10",
+            "c": "12 / 9",
+            "d": "30 / 10"
+          },
+          "answer": "a",
+          "explanation": "Answer: a) Math.max gives 45 and Math.floor(9.9) gives 9.\nb) Math.floor rounds down, not to the nearest: 9.\nc) Math.max returns the largest value, not the first.\nd) Wrong for both lines."
+        },
+        {
+          "id": 17,
+          "question": "Select the program that rounds 7.8 down and outputs:\nEXPECTED OUTPUT:\n7",
+          "code": "",
+          "options": {
+            "a": "console.log(Math.round(7.8));",
+            "b": "console.log(Math.floor(7.8));",
+            "c": "console.log(Math.roundoff(7.8));",
+            "d": "console.log(floor.Math(7.8));"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) Output: 7.\na) Math.round rounds to the nearest: 8.\nc) Math.roundoff does not exist.\nd) Wrong order: it must be Math.floor."
+        },
+        {
+          "id": 18,
+          "question": "Select the program that outputs:\nEXPECTED OUTPUT:\nstring",
+          "code": "",
+          "options": {
+            "a": "console.log(typeof 100);",
+            "b": "console.log(type \"100\");",
+            "c": "console.log(\"typeof 100\");",
+            "d": "console.log(typeof \"100\");"
+          },
+          "answer": "d",
+          "explanation": "Answer: d) Output: string.\na) 100 without quotes is a number.\nb) The operator is typeof, not type.\nc) Everything is inside quotes, so it prints as text."
+        },
+        {
+          "id": 19,
+          "question": "What will be the output when the following program is executed?",
+          "code": "console.log(5 == \"5\");\nconsole.log(5 === \"5\");",
+          "options": {
+            "a": "true / true",
+            "b": "false / false",
+            "c": "true / false",
+            "d": "false / true"
+          },
+          "answer": "c",
+          "explanation": "Answer: c) == compares values only (true); === also compares types (false).\na) === also compares the type, so the second is false.\nb) == compares only values, so the first is true.\nd) The results are reversed."
+        },
+        {
+          "id": 20,
+          "question": "Select the program that outputs:\nEXPECTED OUTPUT:\nmango",
+          "code": "",
+          "options": {
+            "a": "let fruits = [\"apple\", \"mango\", \"lemon\"];\nconsole.log(fruits[2]);",
+            "b": "let fruits = [\"apple\", \"mango\", \"lemon\"];\nconsole.log(fruits[1]);",
+            "c": "let fruits = [\"apple\", \"mango\", \"lemon\"];\nconsole.log(fruits(1));",
+            "d": "let fruits = [\"apple\", \"mango\", \"lemon\"];\nconsole.log(fruits[mango]);"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) Output: mango.\na) Index 2 is lemon; indexes start at 0.\nc) Array elements are read with [], not ().\nd) mango without quotes is treated as a variable name."
+        }
+      ]
+    },
+    {
+      "modelId": 2,
+      "title": "Model Exam 2",
+      "subtitle": "TOFAS - JavaScript Programming",
+      "questions": [
+        {
+          "id": 1,
+          "question": "Select the program that outputs:\nEXPECTED OUTPUT:\nWelcome to school",
+          "code": "",
+          "options": {
+            "a": "console.log(\"Welcome to school\";",
+            "b": "console.log = \"Welcome to school\";",
+            "c": "console.log(\"Welcome to school\");",
+            "d": "Console.log(\"Welcome to school\");"
+          },
+          "answer": "c",
+          "explanation": "Answer: c) Output: Welcome to school.\na) Missing the closing parenthesis.\nb) = is used instead of (): nothing is printed.\nd) console must start with a small c."
+        },
+        {
+          "id": 2,
+          "question": "Select the program that outputs:\nEXPECTED OUTPUT:\nChange: 50",
+          "code": "",
+          "options": {
+            "a": "console.log(\"Change: \" + (200 - 150));",
+            "b": "console.log(\"Change: \" + 200 - 150);",
+            "c": "console.log(\"Change: (200 - 150)\");",
+            "d": "console.log(\"Change: \" + (200 + 150));"
+          },
+          "answer": "a",
+          "explanation": "Answer: a) Output: Change: 50.\nb) Text minus a number gives NaN; the calculation needs parentheses.\nc) The calculation is inside quotes, so it prints as text.\nd) Wrong operator: + gives 350."
+        },
+        {
+          "id": 3,
+          "question": "What will be the output when the following program is executed?",
+          "code": "let seats = 30;\nseats = seats - 12;\nseats = seats + 5;\nconsole.log(\"Seats left: \" + seats);",
+          "options": {
+            "a": "Seats left: 18",
+            "b": "Seats left: 23",
+            "c": "Seats left: 30",
+            "d": "Seats left: 47"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) 30 - 12 = 18, then 18 + 5 = 23.\na) The + 5 was not applied.\nc) The old value; seats was updated twice.\nd) 12 was added instead of subtracted."
+        },
+        {
+          "id": 4,
+          "question": "Select the program that outputs:\nEXPECTED OUTPUT:\n36",
+          "code": "",
+          "options": {
+            "a": "let price = 12;\nprice * 3;\nconsole.log(price);",
+            "b": "let price > 12;\nprice = price * 3;\nconsole.log(price);",
+            "c": "let price = 12;\nprice = price + 3;\nconsole.log(price);",
+            "d": "let price = 12;\nprice = price * 3;\nconsole.log(price);"
+          },
+          "answer": "d",
+          "explanation": "Answer: d) Output: 36.\na) The result is not stored back in price: prints 12.\nb) > is used instead of = in the declaration.\nc) Wrong operator: + gives 15."
+        },
+        {
+          "id": 5,
+          "question": "What will be the output when the following program is executed?",
+          "code": "let tickets = 6;\n// tickets = tickets + 4;\nconsole.log(\"Tickets: \" + tickets);",
+          "options": {
+            "a": "Tickets: 10",
+            "b": "Tickets: 6",
+            "c": "Tickets: 4",
+            "d": "No output is produced"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) The second line is a comment, so tickets stays 6.\na) The // line is a comment, so 4 is never added.\nc) Nothing in the program subtracts 2; tickets stays 6.\nd) console.log is not part of the comment."
+        },
+        {
+          "id": 6,
+          "question": "Select the program that outputs:\nEXPECTED OUTPUT:\nFree shipping",
+          "code": "",
+          "options": {
+            "a": "let total = 70;\nif (total < 50) {\n  console.log(\"Free shipping\");\n}",
+            "b": "let total = 70;\nif { total >= 50 } (\"Free shipping\")",
+            "c": "let total = 70;\nif (total >= 50) {\n  console.log(\"Free shipping\");\n}",
+            "d": "let total = 70;\nif (total == 50) {\n  console.log(\"Free shipping\");\n}"
+          },
+          "answer": "c",
+          "explanation": "Answer: c) Output: Free shipping.\na) Wrong comparison direction: nothing is printed.\nb) The condition goes in () and the action in { }.\nd) == tests equality: 70 is not equal to 50."
+        },
+        {
+          "id": 7,
+          "question": "What will be the output when the following program is executed?",
+          "code": "let age = 12;\nif (age >= 18) {\n  console.log(\"Adult\");\n} else {\n  console.log(\"Child\");\n}\nconsole.log(\"Done\");",
+          "options": {
+            "a": "Child / Done",
+            "b": "Child",
+            "c": "Adult / Done",
+            "d": "Done"
+          },
+          "answer": "a",
+          "explanation": "Answer: a) 12 >= 18 is false, so Child is printed, then Done always runs.\nb) The last line is outside the if/else, so Done is also printed.\nc) 12 >= 18 is false, so else runs.\nd) The else branch runs too, so Child is also printed."
+        },
+        {
+          "id": 8,
+          "question": "Select the program that outputs:\nEXPECTED OUTPUT:\nGrade B",
+          "code": "",
+          "options": {
+            "a": "let score = 78;\nif (score >= 90) {\n  console.log(\"Grade A\");\n} else if (score >= 50) {\n  console.log(\"Grade C\");\n} else if (score >= 75) {\n  console.log(\"Grade B\");\n} else {\n  console.log(\"Fail\");\n}",
+            "b": "let score = 78;\nif (score >= 90) {\n  console.log(\"Grade A\");\n} else (score >= 75) {\n  console.log(\"Grade B\");\n} else if (score >= 50) {\n  console.log(\"Grade C\");\n} else {\n  console.log(\"Fail\");\n}",
+            "c": "let score = 78;\nif (score >= 90) {\n  console.log(\"Grade A\");\n} else if (score <= 75) {\n  console.log(\"Grade B\");\n} else if (score >= 50) {\n  console.log(\"Grade C\");\n} else {\n  console.log(\"Fail\");\n}",
+            "d": "let score = 78;\nif (score >= 90) {\n  console.log(\"Grade A\");\n} else if (score >= 75) {\n  console.log(\"Grade B\");\n} else if (score >= 50) {\n  console.log(\"Grade C\");\n} else {\n  console.log(\"Fail\");\n}"
+          },
+          "answer": "d",
+          "explanation": "Answer: d) Output: Grade B.\na) Wrong order: score >= 50 is true first, so it prints Grade C.\nb) else (condition) must be else if.\nc) Wrong comparison direction: it prints Grade C."
+        },
+        {
+          "id": 9,
+          "question": "Select the program that outputs:\nEXPECTED OUTPUT:\nHigh fever",
+          "code": "",
+          "options": {
+            "a": "let temp = 41;\nif (temp >= 37 && temp <= 39) {\n  console.log(\"Fever\");\n} else if (temp < 39) {\n  console.log(\"High fever\");\n} else {\n  console.log(\"Normal\");\n}",
+            "b": "let temp = 41;\nif (temp >= 37 || temp <= 39) {\n  console.log(\"Fever\");\n} else if (temp > 39) {\n  console.log(\"High fever\");\n} else {\n  console.log(\"Normal\");\n}",
+            "c": "let temp = 41;\nif (temp >= 37 && temp <= 39) {\n  console.log(\"Fever\");\n} else (temp > 39) {\n  console.log(\"High fever\");\n} else {\n  console.log(\"Normal\");\n}",
+            "d": "let temp = 41;\nif (temp >= 37 && temp <= 39) {\n  console.log(\"Fever\");\n} else if (temp > 39) {\n  console.log(\"High fever\");\n} else {\n  console.log(\"Normal\");\n}"
+          },
+          "answer": "d",
+          "explanation": "Answer: d) Output: High fever.\na) Wrong comparison direction: prints Normal.\nb) || makes the first condition true for 41: prints Fever.\nc) else (condition) must be else if."
+        },
+        {
+          "id": 10,
+          "question": "Select the program that outputs:\nEXPECTED OUTPUT:\nWeekend",
+          "code": "",
+          "options": {
+            "a": "let day = \"Saturday\";\nif (day == \"Friday\" && day == \"Saturday\") {\n  console.log(\"Weekend\");\n} else {\n  console.log(\"School day\");\n}",
+            "b": "let day = \"Saturday\";\nif (day == \"Friday\" || day == \"Saturday\") {\n  console.log(\"Weekend\");\n} else {\n  console.log(\"School day\");\n}",
+            "c": "let day = \"Saturday\";\nif (day = \"Friday\" || day = \"Saturday\") {\n  console.log(\"Weekend\");\n} else {\n  console.log(\"School day\");\n}",
+            "d": "let day = \"Saturday\";\nif (day == Friday || day == Saturday) {\n  console.log(\"Weekend\");\n} else {\n  console.log(\"School day\");\n}"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) Output: Weekend.\na) && needs both to be true, which is impossible: prints School day.\nc) = is assignment; comparison needs ==.\nd) Friday and Saturday need quotation marks."
+        },
+        {
+          "id": 11,
+          "question": "What will be the output when the following program is executed?",
+          "code": "for (let i = 1; i <= 3; i++) {\n  console.log(\"Lap \" + i);\n}",
+          "options": {
+            "a": "Lap 1 / Lap 2 / Lap 3",
+            "b": "Lap 0 / Lap 1 / Lap 2",
+            "c": "Lap 1 / Lap 2",
+            "d": "Lap 1 / Lap 2 / Lap 3 / Lap 4"
+          },
+          "answer": "a",
+          "explanation": "Answer: a) i takes the values 1, 2 and 3.\nb) The loop starts at 1, not 0.\nc) i <= 3 includes 3.\nd) The loop stops when i becomes 4."
+        },
+        {
+          "id": 12,
+          "question": "Select the program that outputs:\nEXPECTED OUTPUT:\nKick\nKick\nKick\nKick\nKick",
+          "code": "",
+          "options": {
+            "a": "for (let i = 0; i <= 5; i++) {\n  console.log(\"Kick\");\n}",
+            "b": "for (let i = 1; i < 5; i++) {\n  console.log(\"Kick\");\n}",
+            "c": "for (let i = 0; i < 5; i++) {\n  console.log(\"Kick\");\n}",
+            "d": "if (let i = 0; i < 5; i++) {\n  console.log(\"Kick\");\n}"
+          },
+          "answer": "c",
+          "explanation": "Answer: c) Output: Kick / Kick / Kick / Kick / Kick.\na) <= makes the loop run 6 times.\nb) Starting at 1 gives only 4 repetitions.\nd) if is used instead of for."
+        },
+        {
+          "id": 13,
+          "question": "Select the program that outputs the number of marks greater than 50:\nEXPECTED OUTPUT:\n3",
+          "code": "",
+          "options": {
+            "a": "let marks = [40, 70, 55, 90, 20];\nlet count = 0;\nfor (let i = 0; i < marks.length; i++) {\n  if (marks[i] < 50) {\n    count = count + 1;\n  }\n}\nconsole.log(count);",
+            "b": "let marks = [40, 70, 55, 90, 20];\nlet count = 0;\nfor (let i = 0; i < marks.length; i++) {\n  if (marks[i] > 50) {\n    count = count + marks[i];\n  }\n}\nconsole.log(count);",
+            "c": "let marks = [40, 70, 55, 90, 20];\nlet count = 0;\nfor (let i = 0; i < marks.length; i++) {\n  if (marks[i] > 50) {\n    count = count + 1;\n  }\n}\nconsole.log(count);",
+            "d": "let marks = [40, 70, 55, 90, 20];\nlet count = 0;\nfor (let i = 0; i < marks.length; i++) {\n  if (marks > 50) {\n    count = count + 1;\n  }\n}\nconsole.log(count);"
+          },
+          "answer": "c",
+          "explanation": "Answer: c) Output: 3.\na) Wrong comparison direction: counts marks below 50 (2).\nb) Adds the marks instead of counting: prints 215.\nd) marks > 50 should be marks[i] > 50: prints 0."
+        },
+        {
+          "id": 14,
+          "question": "Select the program that outputs:\nEXPECTED OUTPUT:\n24",
+          "code": "",
+          "options": {
+            "a": "function area(w, h) {\n  return w + h;\n}\nconsole.log(area(4, 6));",
+            "b": "function area(w, h) {\n  let result = w * h;\n}\nconsole.log(area(4, 6));",
+            "c": "function area(w, h)\n  return w * h;\nconsole.log(area(4, 6));",
+            "d": "function area(w, h) {\n  return w * h;\n}\nconsole.log(area(4, 6));"
+          },
+          "answer": "d",
+          "explanation": "Answer: d) Output: 24.\na) Wrong operator: + gives 10.\nb) No return statement: prints undefined.\nc) The function body must be inside { }."
+        },
+        {
+          "id": 15,
+          "question": "What will be the output when the following program is executed?",
+          "code": "function addTax(price) {\n  return price + 10;\n}\nlet a = addTax(50);\nconsole.log(a);\nconsole.log(addTax(a));",
+          "options": {
+            "a": "60 / 70",
+            "b": "60 / 60",
+            "c": "50 / 60",
+            "d": "70 / 80"
+          },
+          "answer": "a",
+          "explanation": "Answer: a) addTax(50) = 60, then addTax(60) = 70.\nb) The second call uses a (60), so it returns 70.\nc) The function returns price + 10, so the first is 60.\nd) The first call gives 60, not 70."
+        },
+        {
+          "id": 16,
+          "question": "Select the program that outputs the largest value:\nEXPECTED OUTPUT:\n90",
+          "code": "",
+          "options": {
+            "a": "console.log(Math.min(45, 90, 12));",
+            "b": "console.log(Math.max(45, 90, 12));",
+            "c": "console.log(Math.Max(45, 90, 12));",
+            "d": "console.log(max(45, 90, 12));"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) Output: 90.\na) Math.min returns the smallest value: 12.\nc) Math.Max does not exist; the name is max.\nd) max must be written as Math.max."
+        },
+        {
+          "id": 17,
+          "question": "Select the program that rounds 8.6 to the nearest whole number:\nEXPECTED OUTPUT:\n9",
+          "code": "",
+          "options": {
+            "a": "console.log(Math.round(8.6));",
+            "b": "console.log(Math.floor(8.6));",
+            "c": "console.log(Math.round(8.4));",
+            "d": "console.log(round.Math(8.6));"
+          },
+          "answer": "a",
+          "explanation": "Answer: a) Output: 9.\nb) Math.floor rounds down: 8.\nc) Wrong value: 8.4 rounds to 8.\nd) Wrong order: it must be Math.round."
+        },
+        {
+          "id": 18,
+          "question": "What will be the output when the following program is executed?",
+          "code": "console.log(Number(\"25\") + 5);\nconsole.log(\"25\" + 5);",
+          "options": {
+            "a": "30 / 30",
+            "b": "255 / 30",
+            "c": "25 / 255",
+            "d": "30 / 255"
+          },
+          "answer": "d",
+          "explanation": "Answer: d) Number turns text into a number (30); text + number joins them (255).\na) \"25\" + 5 joins text: 255.\nb) The results are reversed.\nc) Number(\"25\") + 5 is 30."
+        },
+        {
+          "id": 19,
+          "question": "Select the program that outputs the last value of the array:\nEXPECTED OUTPUT:\n40",
+          "code": "",
+          "options": {
+            "a": "let nums = [10, 20, 30, 40];\nconsole.log(nums[4]);",
+            "b": "let nums = [10, 20, 30, 40];\nconsole.log(nums[3]);",
+            "c": "let nums = [10, 20, 30, 40];\nconsole.log(nums.length);",
+            "d": "let nums = [10, 20, 30, 40];\nconsole.log(nums[2]);"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) Output: 40.\na) Index 4 does not exist: undefined.\nc) .length is the number of values (4), not a value.\nd) Index 2 is the third value: 30."
+        },
+        {
+          "id": 20,
+          "question": "What will be the output when the following program is executed?",
+          "code": "let prices = [5, 10, 15];\nlet sum = 0;\nfor (let i = 0; i < prices.length; i++) {\n  sum = sum + prices[i];\n}\nconsole.log(\"Sum: \" + sum);",
+          "options": {
+            "a": "Sum: 3",
+            "b": "Sum: 15",
+            "c": "Sum: 30",
+            "d": "Sum: 25"
+          },
+          "answer": "c",
+          "explanation": "Answer: c) 5 + 10 + 15 = 30.\na) That is the length, not the sum.\nb) Only the last value.\nd) 5 + 10 + 15 is 30, not 25."
+        }
+      ]
+    },
+    {
+      "modelId": 3,
+      "title": "Model Exam 3",
+      "subtitle": "TOFAS - JavaScript Programming",
+      "questions": [
+        {
+          "id": 1,
+          "question": "Select the program that calculates 20 - 12 and outputs the result:\nEXPECTED OUTPUT:\n8",
+          "code": "",
+          "options": {
+            "a": "console.log(\"20 - 12\");",
+            "b": "20 - 12;",
+            "c": "console.log(20 + 12);",
+            "d": "console.log(20 - 12);"
+          },
+          "answer": "d",
+          "explanation": "Answer: d) Output: 8.\na) Inside quotes it prints as text.\nb) No console.log: nothing is printed.\nc) Wrong operator: + gives 32."
+        },
+        {
+          "id": 2,
+          "question": "Select the program that outputs:\nEXPECTED OUTPUT:\nYou scored 18 points.",
+          "code": "",
+          "options": {
+            "a": "console.log(\"You scored \" + 10 + 8 + \" points.\");",
+            "b": "console.log(\"You scored \" + (10 + 8) + \" points.\");",
+            "c": "console.log(\"You scored (10 + 8) points.\");",
+            "d": "console.log(\"You scored \" + (10 + 8) \" points.\");"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) Output: You scored 18 points.\na) Without parentheses the numbers are joined as text: 108.\nc) The calculation is inside quotes, so it prints as text.\nd) Missing + before the last text."
+        },
+        {
+          "id": 3,
+          "question": "What will be the output when the following program is executed?",
+          "code": "let cups = 3;\ncups = cups * 4;\ncups = cups - 5;\nconsole.log(cups);",
+          "options": {
+            "a": "12",
+            "b": "-3",
+            "c": "7",
+            "d": "2"
+          },
+          "answer": "c",
+          "explanation": "Answer: c) 3 * 4 = 12, then 12 - 5 = 7.\na) The subtraction of 5 was not applied.\nb) It calculates 3 * (4 - 5), but the steps must be done one after the other.\nd) Wrong calculation."
+        },
+        {
+          "id": 4,
+          "question": "Select the program that outputs:\nEXPECTED OUTPUT:\nTotal: 75",
+          "code": "",
+          "options": {
+            "a": "let a = 25;\nlet b = 50;\nlet total = a + b;\nconsole.log(\"Total: \" + total);",
+            "b": "let a = 25;\nlet b = 50;\nconsole.log(\"Total: \" + a + b);",
+            "c": "let a = 25;\nlet b = 50;\nlet total > a + b;\nconsole.log(\"Total: \" + total);",
+            "d": "let a = 25;\nlet b = 50;\nlet total = a + b;\nconsole.log(\"Total: \" + \"total\");"
+          },
+          "answer": "a",
+          "explanation": "Answer: a) Output: Total: 75.\nb) Joins the numbers as text: Total: 2550.\nc) > is used instead of = in the declaration.\nd) total in quotes prints the word, not the value."
+        },
+        {
+          "id": 5,
+          "question": "What will be the output when the following program is executed?",
+          "code": "let stock = 0;\nif (stock > 0) {\n  console.log(\"Available\");\n} else {\n  console.log(\"Sold out\");\n}\nconsole.log(\"Thank you\");",
+          "options": {
+            "a": "Sold out",
+            "b": "Available / Thank you",
+            "c": "Thank you",
+            "d": "Sold out / Thank you"
+          },
+          "answer": "d",
+          "explanation": "Answer: d) 0 > 0 is false, so Sold out is printed, then Thank you always runs.\na) The last line is outside the if/else and always runs.\nb) 0 > 0 is false, so else runs.\nc) The else branch runs too, so Sold out is also printed."
+        },
+        {
+          "id": 6,
+          "question": "Select the program that outputs:\nEXPECTED OUTPUT:\nBattery low",
+          "code": "",
+          "options": {
+            "a": "let battery = 15;\nif (battery < 20) {\n  console.log(\"Battery low\");\n} else {\n  console.log(\"Battery OK\");\n}",
+            "b": "let battery = 15;\nif (battery > 20) {\n  console.log(\"Battery low\");\n} else {\n  console.log(\"Battery OK\");\n}",
+            "c": "let battery = 15;\nif (battery < 20) {\n  console.log(\"Battery low\");\n} else if {\n  console.log(\"Battery OK\");\n}",
+            "d": "let battery = 15;\nif battery < 20 {\n  console.log(\"Battery low\");\n} else {\n  console.log(\"Battery OK\");\n}"
+          },
+          "answer": "a",
+          "explanation": "Answer: a) Output: Battery low.\nb) Wrong comparison direction: prints Battery OK.\nc) else if needs a condition.\nd) The condition must be inside parentheses."
+        },
+        {
+          "id": 7,
+          "question": "Select the program that outputs:\nEXPECTED OUTPUT:\nSilver",
+          "code": "",
+          "options": {
+            "a": "let points = 85;\nif (points >= 90) {\n  console.log(\"Gold\");\n} else if (points <= 80) {\n  console.log(\"Silver\");\n} else {\n  console.log(\"Bronze\");\n}",
+            "b": "let points = 85;\nif (points >= 90) {\n  console.log(\"Gold\");\n} else (points >= 80) {\n  console.log(\"Silver\");\n} else {\n  console.log(\"Bronze\");\n}",
+            "c": "let points = 85;\nif (points >= 90) {\n  console.log(\"Gold\");\n} else if (points >= 80) {\n  console.log(\"Silver\");\n} else {\n  console.log(\"Bronze\");\n}",
+            "d": "let points = 85;\nif (points >= 90) {\n  console.log(\"Gold\");\n} else if (points >= 80) {\n  console.log(\"Silver\");\n} else if {\n  console.log(\"Bronze\");\n}"
+          },
+          "answer": "c",
+          "explanation": "Answer: c) Output: Silver.\na) Wrong comparison direction: prints Bronze.\nb) else (condition) must be else if.\nd) else if needs a condition."
+        },
+        {
+          "id": 8,
+          "question": "What will be the output when the following program is executed?",
+          "code": "let mark = 85;\nif (mark >= 50) {\n  console.log(\"Pass\");\n} else if (mark >= 80) {\n  console.log(\"Excellent\");\n} else {\n  console.log(\"Fail\");\n}",
+          "options": {
+            "a": "Excellent",
+            "b": "Pass",
+            "c": "Pass / Excellent",
+            "d": "Fail"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) 85 >= 50 is true, so Pass is printed and the rest is skipped.\na) The first true condition (mark >= 50) runs and the chain stops.\nc) Only one branch of an else-if chain runs.\nd) else runs only when all conditions are false."
+        },
+        {
+          "id": 9,
+          "question": "Select the program that outputs:\nEXPECTED OUTPUT:\nNot qualified",
+          "code": "",
+          "options": {
+            "a": "let score = 75;\nlet attendance = 60;\nif (score >= 50 || attendance >= 80) {\n  console.log(\"Qualified\");\n} else {\n  console.log(\"Not qualified\");\n}",
+            "b": "let score = 75;\nlet attendance = 60;\nif (score >= 50 && attendance <= 80) {\n  console.log(\"Qualified\");\n} else {\n  console.log(\"Not qualified\");\n}",
+            "c": "let score = 75;\nlet attendance = 60;\nif (score >= 50 && attendance >= 80) {\n  console.log(\"Qualified\");\n} else {\n  console.log(\"Not qualified\");\n}",
+            "d": "let score = 75;\nlet attendance = 60;\nif (score >= 50 and attendance >= 80) {\n  console.log(\"Qualified\");\n} else {\n  console.log(\"Not qualified\");\n}"
+          },
+          "answer": "c",
+          "explanation": "Answer: c) Output: Not qualified.\na) || needs only one true condition: prints Qualified.\nb) Wrong comparison direction: prints Qualified.\nd) 'and' is not a JavaScript operator; use &&."
+        },
+        {
+          "id": 10,
+          "question": "What will be the output when the following program is executed?",
+          "code": "let a = 5;\nlet b = 12;\nconsole.log(a > 3 && b < 10);\nconsole.log(a > 3 || b < 10);\nconsole.log(a < 3 || b < 10);",
+          "options": {
+            "a": "false / true / false",
+            "b": "true / true / false",
+            "c": "false / false / true",
+            "d": "true / false / true"
+          },
+          "answer": "a",
+          "explanation": "Answer: a) && needs both true (false); || needs one true (true); a < 3 and b < 10 are both false, so the last is false.\nb) a > 3 && b < 10 needs both true, but b < 10 is false.\nc) The second line is true (a > 3 is true), and the third is false.\nd) The first line is false (b < 10 is false)."
+        },
+        {
+          "id": 11,
+          "question": "Select the program that outputs:\nEXPECTED OUTPUT:\n1\n2\n3\n4\n5",
+          "code": "",
+          "options": {
+            "a": "for (let i = 1; i < 5; i++) {\n  console.log(i);\n}",
+            "b": "for (let i = 1; i <= 5; i++) {\n  console.log(i);\n}",
+            "c": "for (let i = 0; i < 5; i++) {\n  console.log(i);\n}",
+            "d": "for (let i = 1, i <= 5, i++) {\n  console.log(i);\n}"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) Output: 1 / 2 / 3 / 4 / 5.\na) i < 5 stops at 4.\nc) Starts at 0: prints 0 to 4.\nd) The parts of a for loop are separated by semicolons."
+        },
+        {
+          "id": 12,
+          "question": "What will be the output when the following program is executed?",
+          "code": "let n = 0;\nfor (let i = 0; i < 4; i++) {\n  n = n + 2;\n}\nconsole.log(n);",
+          "options": {
+            "a": "6",
+            "b": "10",
+            "c": "4",
+            "d": "8"
+          },
+          "answer": "d",
+          "explanation": "Answer: d) The loop runs 4 times, adding 2 each time: 8.\na) The loop runs 4 times (i = 0, 1, 2, 3), not 3.\nb) The loop runs 4 times, not 5.\nc) 2 is added each time, not 1."
+        },
+        {
+          "id": 13,
+          "question": "Select the program that outputs:\nEXPECTED OUTPUT:\nAli\nSara\nOmar",
+          "code": "",
+          "options": {
+            "a": "let names = [\"Ali\", \"Sara\", \"Omar\"];\nfor (let i = 0; i <= names.length; i++) {\n  console.log(names[i]);\n}",
+            "b": "let names = [\"Ali\", \"Sara\", \"Omar\"];\nfor (let i = 0; i < names.length; i++) {\n  console.log(i);\n}",
+            "c": "let names = [\"Ali\", \"Sara\", \"Omar\"];\nfor (let i = 0; i < names.length; i++) {\n  console.log(names[1]);\n}",
+            "d": "let names = [\"Ali\", \"Sara\", \"Omar\"];\nfor (let i = 0; i < names.length; i++) {\n  console.log(names[i]);\n}"
+          },
+          "answer": "d",
+          "explanation": "Answer: d) Output: Ali / Sara / Omar.\na) <= goes one step too far and also prints undefined.\nb) Prints the index numbers, not the names.\nc) names[1] always prints Sara."
+        },
+        {
+          "id": 14,
+          "question": "Select the program that outputs the highest mark:\nEXPECTED OUTPUT:\nHighest: 92",
+          "code": "",
+          "options": {
+            "a": "let marks = [71, 92, 64];\nlet max = marks[0];\nfor (let i = 1; i < marks.length; i++) {\n  if (marks[i] < max) {\n    max = marks[i];\n  }\n}\nconsole.log(\"Highest: \" + max);",
+            "b": "let marks = [71, 92, 64];\nlet max = marks[0];\nfor (let i = 1; i < marks.length; i++) {\n  if (marks[i] > max) {\n    max = i;\n  }\n}\nconsole.log(\"Highest: \" + max);",
+            "c": "let marks = [71, 92, 64];\nlet max = marks[0];\nfor (let i = 1; i < marks.length; i++) {\n  if (marks[i] > max) {\n    max = marks[i];\n  }\n}\nconsole.log(\"Highest: \" + max);",
+            "d": "let marks = [71, 92, 64];\nlet max = 0;\nfor (let i = 1; i < marks.length; i++) {\n  if (marks[i] < max) {\n    max = marks[i];\n  }\n}\nconsole.log(\"Highest: \" + max);"
+          },
+          "answer": "c",
+          "explanation": "Answer: c) Output: Highest: 92.\na) Wrong comparison direction: finds the lowest (64).\nb) Stores the index i instead of the value marks[i].\nd) Wrong comparison direction: max stays 0."
+        },
+        {
+          "id": 15,
+          "question": "Select the program that outputs:\nEXPECTED OUTPUT:\nHello, Sara",
+          "code": "",
+          "options": {
+            "a": "function greet(name) {\n  return \"Hello, \" + name;\n}\nconsole.log(greet(\"Sara\"));",
+            "b": "function greet(name) {\n  let msg = \"Hello, \" + name;\n}\nconsole.log(greet(\"Sara\"));",
+            "c": "function greet(name) {\n  return \"Hello, \" - name;\n}\nconsole.log(greet(\"Sara\"));",
+            "d": "function greet(name) {\n  return \"Hello, \" + name;\n}\nconsole.log(greet(\"name\"));"
+          },
+          "answer": "a",
+          "explanation": "Answer: a) Output: Hello, Sara.\nb) No return statement: prints undefined.\nc) Minus between text and text gives NaN.\nd) \"name\" in quotes passes the word name, not Sara."
+        },
+        {
+          "id": 16,
+          "question": "What will be the output when the following program is executed?",
+          "code": "function bigger(a, b) {\n  if (a > b) {\n    return a;\n  } else {\n    return b;\n  }\n}\nconsole.log(bigger(14, 9));\nconsole.log(bigger(3, 8));",
+          "options": {
+            "a": "9 / 3",
+            "b": "14 / 8",
+            "c": "14 / 3",
+            "d": "9 / 8"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) bigger returns the larger number: 14, then 8.\na) The function returns the larger value, not the smaller.\nc) bigger(3, 8) returns 8.\nd) bigger(14, 9) returns 14."
+        },
+        {
+          "id": 17,
+          "question": "Select the program that outputs a random whole number from 0 to 9:\nEXPECTED OUTPUT:\nA random whole number from 0 to 9",
+          "code": "",
+          "options": {
+            "a": "console.log(Math.random() * 10);",
+            "b": "console.log(Math.floor(Math.random()));",
+            "c": "console.log(Math.random(Math.floor() * 10));",
+            "d": "console.log(Math.floor(Math.random() * 10));"
+          },
+          "answer": "d",
+          "explanation": "Answer: d) Output: A random whole number from 0 to 9.\na) No rounding: the result has decimals.\nb) Without * 10 the result is always 0.\nc) Math.random ignores what is inside (), so it prints a decimal with no rounding."
+        },
+        {
+          "id": 18,
+          "question": "Select the program that outputs:\nEXPECTED OUTPUT:\nnumber",
+          "code": "",
+          "options": {
+            "a": "console.log(typeof 250);",
+            "b": "console.log(typeof \"250\");",
+            "c": "console.log(\"typeof 250\");",
+            "d": "console.log(typeOf 250);"
+          },
+          "answer": "a",
+          "explanation": "Answer: a) Output: number.\nb) \"250\" in quotes is a string.\nc) Everything is inside quotes, so it prints as text.\nd) typeof must be written in small letters."
+        },
+        {
+          "id": 19,
+          "question": "What will be the output when the following program is executed?",
+          "code": "console.log(String(50) + 1);\nconsole.log(Number(\"50\") + 1);",
+          "options": {
+            "a": "51 / 51",
+            "b": "501 / 501",
+            "c": "501 / 51",
+            "d": "51 / 501"
+          },
+          "answer": "c",
+          "explanation": "Answer: c) String(50) + 1 joins text (501); Number(\"50\") + 1 adds numbers (51).\na) String(50) is text, so + 1 joins them: 501.\nb) Number(\"50\") + 1 adds as numbers: 51.\nd) The results are reversed."
+        },
+        {
+          "id": 20,
+          "question": "What will be the output when the following program is executed?",
+          "code": "let temps = [30, 35, 28, 33];\nconsole.log(temps[0] + temps[2]);\nconsole.log(temps.length);",
+          "options": {
+            "a": "65 / 4",
+            "b": "58 / 4",
+            "c": "58 / 3",
+            "d": "63 / 4"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) temps[0] + temps[2] = 30 + 28 = 58; the array has 4 values.\na) temps[2] is 28 (indexes start at 0), so 30 + 28 = 58.\nc) temps.length is the number of values: 4.\nd) temps[0] + temps[3] would be 63."
+        }
+      ]
+    }
+  ]
+}

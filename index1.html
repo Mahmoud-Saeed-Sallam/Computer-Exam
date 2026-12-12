@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TOFAS & Smart Assessment Hub | Eng. Mahmoud Saeed</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-deep: #070b14;
+      --bg-surface: #0e1626;
+      --bg-card: #131e33;
+      --bg-card-elevated: #182640;
+      --text-primary: #f1f5f9;
+      --text-secondary: #94a3b8;
+      --accent-primary: #38bdf8;
+      --accent-secondary: #818cf8;
+      --accent-glow: rgba(56, 189, 248, 0.25);
+      --success-bg: rgba(16, 185, 129, 0.14);
+      --success-border: #10b981;
+      --success-text: #34d399;
+      --danger-bg: rgba(244, 63, 94, 0.14);
+      --danger-border: #f43f5e;
+      --danger-text: #fb7185;
+      --border-subtle: rgba(148, 163, 184, 0.14);
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --shadow-card: 0 18px 40px -15px rgba(0, 0, 0, 0.65);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-deep);
+      background-image:
+        radial-gradient(circle at 12% 15%, rgba(56, 189, 248, 0.11), transparent 36%),
+        radial-gradient(circle at 88% 12%, rgba(129, 140, 248, 0.12), transparent 38%),
+        radial-gradient(circle at 50% 95%, rgba(16, 185, 129, 0.06), transparent 42%);
+      color: var(--text-primary);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    code, pre, .font-mono { font-family: 'JetBrains Mono', monospace; }
+
+    .top-navbar {
+      background: rgba(10, 16, 29, 0.82);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border-subtle);
+      position: sticky;
+      top: 0;
+      z-index: 1040;
+    }
+
+    .brand-mark {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
+      display: grid;
+      place-items: center;
+      color: #061021;
+      font-weight: 800;
+      font-size: 1.2rem;
+      box-shadow: 0 8px 24px var(--accent-glow);
+    }
+
+    .brand-title { font-weight: 800; font-size: 1.1rem; letter-spacing: -0.02em; margin: 0; line-height: 1.2; }
+    .brand-sub { font-size: 0.78rem; color: var(--text-secondary); font-weight: 500; }
+
+    .control-panel {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 1.35rem 1.5rem;
+      box-shadow: var(--shadow-card);
+    }
+
+    .form-label-custom {
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-weight: 700;
+      color: var(--accent-primary);
+      margin-bottom: 0.45rem;
+      display: block;
+    }
+
+    .form-select-dark, .form-control-dark {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      border-radius: 12px;
+      padding: 0.62rem 0.9rem;
+      font-weight: 500;
+    }
+
+    .form-select-dark:focus, .form-control-dark:focus {
+      background-color: var(--bg-card-elevated);
+      border-color: var(--accent-primary);
+      color: var(--text-primary);
+      box-shadow: 0 0 0 3px var(--accent-glow);
+    }
+
+    .duration-pill-group .btn {
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 0.45rem 0.75rem;
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      background: var(--bg-card);
+      transition: all 0.2s ease;
+    }
+
+    .duration-pill-group .btn.active, .duration-pill-group .btn:hover {
+      background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
+      color: #050b16;
+      border-color: transparent;
+      font-weight: 700;
+    }
+
+    .section-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .section-title { font-size: 1.35rem; font-weight: 800; letter-spacing: -0.02em; margin: 0; display: flex; align-items: center; gap: 0.6rem; }
+
+    .section-badge {
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 0.35rem 0.8rem;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.12);
+      color: var(--accent-primary);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+    }
+
+    .models-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 1.35rem;
+      perspective: 1200px;
+    }
+
+    .model-card-3d {
+      position: relative;
+      background: linear-gradient(160deg, var(--bg-card-elevated) 0%, var(--bg-card) 100%);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 1.5rem;
+      transform-style: preserve-3d;
+      will-change: transform, box-shadow;
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+                  box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 0.28s ease;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+    }
+
+    .model-card-3d::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(600px circle at var(--mouse-x, 50%) var(--mouse-y, 0%), rgba(56, 189, 248, 0.14), transparent 45%);
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.25s ease;
+    }
+
+    .model-card-3d:hover {
+      border-color: rgba(56, 189, 248, 0.45);
+      box-shadow: 0 26px 50px -14px rgba(0, 0, 0, 0.8), 0 0 28px -6px var(--accent-glow);
+    }
+
+    .model-card-3d:hover::before { opacity: 1; }
+    .model-card-3d.active-model { border-color: var(--accent-primary); box-shadow: 0 24px 48px -12px rgba(0, 0, 0, 0.78), 0 0 0 1px var(--accent-primary); }
+
+    .model-index-tag {
+      width: 46px; height: 46px; border-radius: 13px;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      color: var(--accent-primary); font-weight: 800; font-size: 1.15rem;
+      display: grid; place-items: center; transform: translateZ(18px);
+    }
+
+    .model-title { font-size: 1.2rem; font-weight: 800; margin: 0.95rem 0 0.25rem; transform: translateZ(14px); }
+    .model-subtitle { font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 1.15rem; transform: translateZ(10px); }
+    .model-meta { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.35rem; transform: translateZ(12px); }
+
+    .meta-chip {
+      font-size: 0.78rem; font-weight: 600; padding: 0.32rem 0.68rem; border-radius: 8px;
+      background: rgba(15, 23, 42, 0.75); border: 1px solid var(--border-subtle); color: #cbd5e1;
+      display: inline-flex; align-items: center; gap: 0.35rem;
+    }
+
+    .btn-start-exam {
+      background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
+      border: none; color: #040a14; font-weight: 800; border-radius: 12px;
+      padding: 0.72rem 1.1rem; width: 100%; display: inline-flex; align-items: center; justify-content: center; gap: 0.45rem;
+      transform: translateZ(16px); transition: transform 0.2s ease, filter 0.2s ease;
+    }
+
+    .btn-start-exam:hover { filter: brightness(1.08); transform: translateZ(22px) translateY(-1px); color: #040a14; }
+
+    .empty-state-box {
+      background: var(--bg-surface); border: 1px dashed rgba(148, 163, 184, 0.28);
+      border-radius: var(--radius-lg); padding: 3rem 1.5rem; text-align: center;
+    }
+
+    .quiz-arena {
+      background: var(--bg-surface); border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg); padding: 1.75rem; box-shadow: var(--shadow-card); margin-top: 2rem;
+    }
+
+    .quiz-topbar {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem;
+      padding-bottom: 1.1rem; border-bottom: 1px solid var(--border-subtle); margin-bottom: 1.25rem;
+    }
+
+    .timer-badge {
+      font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 1rem;
+      padding: 0.45rem 0.95rem; border-radius: 999px;
+      background: rgba(56, 189, 248, 0.14); border: 1px solid rgba(56, 189, 248, 0.35); color: var(--accent-primary);
+      display: inline-flex; align-items: center; gap: 0.45rem;
+    }
+
+    .timer-badge.warning { background: rgba(245, 158, 11, 0.16); border-color: #f59e0b; color: #fbbf24; }
+    .timer-badge.danger { background: var(--danger-bg); border-color: var(--danger-border); color: var(--danger-text); }
+
+    .progress { height: 9px; background-color: var(--bg-card); border-radius: 999px; overflow: hidden; margin-bottom: 1.5rem; }
+    .progress-bar { background: linear-gradient(90deg, var(--accent-primary), var(--accent-secondary)); transition: width 0.35s ease; }
+
+    .question-text { font-size: 1.15rem; font-weight: 700; color: var(--text-primary); white-space: pre-line; margin-bottom: 1rem; }
+
+    .code-snippet-box { background: #090e1a; border: 1px solid rgba(148, 163, 184, 0.2); border-radius: var(--radius-md); margin-bottom: 1.35rem; overflow: hidden; }
+    .code-snippet-header { background: rgba(30, 41, 59, 0.65); padding: 0.45rem 0.9rem; font-size: 0.76rem; font-weight: 600; color: #94a3b8; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid rgba(148, 163, 184, 0.14); }
+    .code-snippet-box pre { margin: 0; padding: 1rem 1.15rem; font-size: 0.9rem; line-height: 1.55; background: transparent !important; }
+
+    .options-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 0.95rem; }
+
+    .option-tile {
+      text-align: left; background: var(--bg-card); border: 2px solid var(--border-subtle);
+      border-radius: var(--radius-md); padding: 0.95rem 1.05rem; color: var(--text-primary);
+      transition: transform 0.16s ease, border-color 0.2s ease, background-color 0.2s ease;
+      display: flex; align-items: flex-start; gap: 0.8rem; width: 100%;
+    }
+
+    .option-tile:hover:not(:disabled) { border-color: var(--accent-primary); background: var(--bg-card-elevated); transform: translateY(-2px); }
+    .option-tile:disabled { cursor: default; }
+
+    .option-key {
+      width: 30px; height: 30px; min-width: 30px; border-radius: 8px;
+      background: rgba(148, 163, 184, 0.14); color: var(--text-primary);
+      font-weight: 800; font-size: 0.85rem; text-transform: uppercase; display: grid; place-items: center;
+    }
+
+    .option-content { font-family: 'JetBrains Mono', monospace; font-size: 0.83rem; white-space: pre-wrap; word-break: break-word; color: #e2e8f0; flex: 1; }
+
+    .option-tile.is-correct { background: var(--success-bg) !important; border: 2.5px solid var(--success-border) !important; box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.25) !important; }
+    .option-tile.is-correct .option-key { background: var(--success-border); color: #032216; }
+    .option-tile.is-wrong { background: var(--danger-bg) !important; border: 2px solid var(--danger-border) !important; }
+    .option-tile.is-wrong .option-key { background: var(--danger-border); color: #ffffff; }
+
+    .feedback-banner { margin-top: 1.35rem; border-radius: var(--radius-md); padding: 1.15rem 1.25rem; display: none; }
+    .feedback-banner.correct-mode { display: block; background: var(--success-bg); border: 1.5px solid var(--success-border); }
+    .feedback-banner.wrong-mode { display: block; background: var(--danger-bg); border: 1.5px solid var(--danger-border); }
+
+    .feedback-status { font-size: 1.05rem; font-weight: 800; display: flex; align-items: center; gap: 0.5rem; }
+    .feedback-status.correct-text { color: var(--success-text); }
+    .feedback-status.wrong-text { color: var(--danger-text); }
+
+    .explanation-box {
+      margin-top: 0.75rem; padding: 0.85rem 1rem; border-radius: 10px;
+      background: rgba(7, 11, 20, 0.65); border-left: 3px solid var(--accent-primary);
+      font-size: 0.88rem; color: #e2e8f0; white-space: pre-line;
+    }
+
+    .result-card { background: linear-gradient(155deg, var(--bg-card-elevated), var(--bg-card)); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: var(--radius-lg); padding: 2rem; text-align: center; }
+    .score-circle { width: 132px; height: 132px; border-radius: 50%; margin: 0 auto 1.25rem; display: grid; place-items: center; background: radial-gradient(circle, rgba(56, 189, 248, 0.18), rgba(129, 140, 248, 0.08)); border: 3px solid var(--accent-primary); }
+
+    .site-footer { border-top: 1px solid var(--border-subtle); background: rgba(8, 13, 24, 0.9); color: var(--text-secondary); padding: 1.5rem 0; margin-top: 3.5rem; font-size: 0.88rem; }
+    .creator-highlight { color: var(--accent-primary); font-weight: 700; }
+  </style>
+</head>
+<body>
+
+  <nav class="top-navbar py-3">
+    <div class="container d-flex flex-wrap align-items-center justify-content-between gap-3">
+      <div class="d-flex align-items-center gap-3">
+        <div class="brand-mark"><i class="bi bi-cpu-fill"></i></div>
+        <div>
+          <h1 class="brand-title">ICT, Programming &amp; AI Assessment Hub</h1>
+          <div class="brand-sub">Interactive Exam Engine &bull; Grade 1 Primary to Grade 2 Secondary</div>
+        </div>
+      </div>
+      <span class="badge rounded-pill text-bg-dark border border-secondary px-3 py-2 font-mono" id="activeGradePill">
+        <i class="bi bi-mortarboard-fill text-info me-1"></i> Grade 1 Secondary
+      </span>
+    </div>
+  </nav>
+
+  <main class="container py-4">
+
+    <section class="control-panel mb-4" aria-label="Exam Configuration">
+      <div class="row g-3 align-items-end">
+        <div class="col-lg-4 col-md-6">
+          <label for="gradeSelect" class="form-label-custom">
+            <i class="bi bi-collection-fill me-1"></i> Select Grade
+          </label>
+          <select id="gradeSelect" class="form-select form-select-dark">
+            <option value="pri-1">Grade 1 Primary</option>
+            <option value="pri-2">Grade 2 Primary</option>
+            <option value="pri-3">Grade 3 Primary</option>
+            <option value="pri-4">Grade 4 Primary</option>
+            <option value="pri-5">Grade 5 Primary</option>
+            <option value="pri-6">Grade 6 Primary</option>
+            <option value="prep-1">Grade 1 Preparatory</option>
+            <option value="prep-2">Grade 2 Preparatory</option>
+            <option value="prep-3">Grade 3 Preparatory</option>
+            <option value="sec-1" selected>Grade 1 Secondary</option>
+            <option value="sec-2">Grade 2 Secondary</option>
+          </select>
+        </div>
+
+        <div class="col-lg-5 col-md-6">
+          <label class="form-label-custom">
+            <i class="bi bi-hourglass-split me-1"></i> Exam Duration (Minutes)
+          </label>
+          <div class="d-flex flex-wrap align-items-center gap-2">
+            <div class="btn-group duration-pill-group" role="group" aria-label="Preset Durations">
+              <button type="button" class="btn preset-duration active" data-mins="30">30m</button>
+              <button type="button" class="btn preset-duration" data-mins="40">40m</button>
+              <button type="button" class="btn preset-duration" data-mins="60">60m</button>
+            </div>
+            <div class="input-group" style="width: 132px;">
+              <input type="number" id="customDurationInput" class="form-control form-control-dark text-center font-mono" min="1" max="240" value="30" />
+              <span class="input-group-text bg-dark text-secondary border-secondary small">min</span>
+            </div>
+            <span class="small text-secondary font-mono" id="perQuestionPace">~1.50m / Q</span>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-12">
+          <label class="form-label-custom">
+            <i class="bi bi-file-earmark-code-fill me-1"></i> Question File (.txt / .json)
+          </label>
+          <div class="d-flex gap-2">
+            <label for="manualFileInput" class="btn btn-outline-info w-100 rounded-3 fw-semibold d-flex align-items-center justify-content-center gap-2 mb-0">
+              <i class="bi bi-upload"></i> Load File
+            </label>
+            <input type="file" id="manualFileInput" accept=".txt,.json,text/plain,application/json" class="d-none" />
+            <button type="button" id="reloadGradeBtn" class="btn btn-outline-secondary rounded-3 px-3" title="Auto-fetch from same directory">
+              <i class="bi bi-arrow-clockwise"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-3 pt-3 border-top border-secondary border-opacity-25 d-flex flex-wrap align-items-center justify-content-between gap-2 small">
+        <div id="sourceStatusText" class="text-secondary">
+          <i class="bi bi-info-circle text-info me-1"></i> Auto-fetching from current directory...
+        </div>
+        <div class="text-secondary">
+          Max Models: <strong class="text-light">6</strong> &bull; Max Questions/Model: <strong class="text-light">20</strong>
+        </div>
+      </div>
+    </section>
+
+    <div id="alertBox" class="alert alert-warning d-none align-items-center justify-content-between rounded-4 mb-4" role="alert">
+      <div class="d-flex align-items-center gap-2">
+        <i class="bi bi-exclamation-triangle-fill fs-5"></i>
+        <span id="alertMessage"></span>
+      </div>
+      <button type="button" class="btn-close btn-close-white" id="closeAlertBtn" aria-label="Close"></button>
+    </div>
+
+    <section id="modelsSection" aria-label="Available Model Exams">
+      <div class="section-header">
+        <h2 class="section-title">
+          <i class="bi bi-grid-3x3-gap-fill text-info"></i>
+          <span id="modelsHeadingTitle">Model Exams</span>
+        </h2>
+        <span class="section-badge" id="modelsCountBadge">0 Models Loaded</span>
+      </div>
+      <div id="modelsContainer"></div>
+    </section>
+
+    <section id="quizArena" class="quiz-arena d-none" aria-label="Interactive Exam Arena">
+      <div class="quiz-topbar">
+        <div>
+          <span class="badge bg-info bg-opacity-15 text-info border border-info border-opacity-25 mb-1" id="quizModelBadge">Model Exam 1</span>
+          <h3 class="h5 fw-bold mb-0" id="quizQuestionCounter">Question 1 of 20</h3>
+        </div>
+        <div class="d-flex flex-wrap align-items-center gap-2">
+          <span class="badge bg-dark border border-secondary px-3 py-2 font-mono" id="quizScoreBadge">Score: 0</span>
+          <div class="timer-badge" id="quizTimer">
+            <i class="bi bi-stopwatch-fill"></i>
+            <span id="timerDisplay">30:00</span>
+          </div>
+          <button type="button" id="exitExamBtn" class="btn btn-sm btn-outline-danger rounded-3 px-3">
+            <i class="bi bi-x-lg me-1"></i> Exit
+          </button>
+        </div>
+      </div>
+
+      <div class="progress">
+        <div class="progress-bar" id="quizProgressBar" style="width: 5%;"></div>
+      </div>
+
+      <div id="questionStage">
+        <div class="question-text" id="questionPrompt"></div>
+
+        <div class="code-snippet-box d-none" id="questionCodeBox">
+          <div class="code-snippet-header">
+            <span><i class="bi bi-code-slash text-info me-1"></i> JavaScript Code</span>
+            <span class="font-mono text-secondary">READ CAREFULLY</span>
+          </div>
+          <pre><code class="language-javascript" id="questionCodeContent"></code></pre>
+        </div>
+
+        <div class="options-grid" id="optionsContainer"></div>
+
+        <div class="feedback-banner" id="feedbackBanner">
+          <div class="d-flex flex-wrap align-items-center justify-content-between gap-2">
+            <div class="feedback-status" id="feedbackTitle"></div>
+            <button type="button" id="nextQuestionBtn" class="btn btn-primary fw-bold px-4 py-2 rounded-3">
+              Next Question <i class="bi bi-arrow-right ms-1"></i>
+            </button>
+          </div>
+          <div class="explanation-box" id="feedbackExplanation"></div>
+        </div>
+      </div>
+
+      <div id="resultStage" class="d-none">
+        <div class="result-card">
+          <div class="score-circle">
+            <div>
+              <div class="fs-2 fw-bold text-info font-mono" id="finalPercent">0%</div>
+              <div class="small text-secondary fw-semibold">Accuracy</div>
+            </div>
+          </div>
+          <h3 class="h3 fw-bold mb-2" id="resultHeadline">Exam Completed!</h3>
+          <p class="text-secondary mb-4" id="resultSummaryText"></p>
+          <div class="d-flex flex-wrap justify-content-center gap-3">
+            <button type="button" id="retakeExamBtn" class="btn btn-info fw-bold px-4 py-2 rounded-3 text-dark">
+              <i class="bi bi-arrow-repeat me-1"></i> Retake Model
+            </button>
+            <button type="button" id="backToModelsBtn" class="btn btn-outline-light fw-semibold px-4 py-2 rounded-3">
+              <i class="bi bi-grid me-1"></i> Choose Another Model
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container d-flex flex-wrap align-items-center justify-content-between gap-2">
+      <div>
+        Created by <span class="creator-highlight">Eng. Mahmoud Saeed</span> &bull; ICT, Programming &amp; AI Learning Platform
+      </div>
+      <div class="small text-secondary font-mono">
+        Auto-sync ready for GitHub Pages (.txt JSON Question Banks)
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/prism.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-javascript.min.js"></script>
+
+  <script>
+    $(function () {
+      const GRADE_LABELS = {
+        "pri-1": "Grade 1 Primary",
+        "pri-2": "Grade 2 Primary",
+        "pri-3": "Grade 3 Primary",
+        "pri-4": "Grade 4 Primary",
+        "pri-5": "Grade 5 Primary",
+        "pri-6": "Grade 6 Primary",
+        "prep-1": "Grade 1 Preparatory",
+        "prep-2": "Grade 2 Preparatory",
+        "prep-3": "Grade 3 Preparatory",
+        "sec-1": "Grade 1 Secondary",
+        "sec-2": "Grade 2 Secondary"
+      };
+
+      let state = {
+        gradeId: "sec-1",
+        durationMinutes: 30,
+        models: [],
+        activeModel: null,
+        currentQuestionIdx: 0,
+        score: 0,
+        answeredCurrent: false,
+        secondsRemaining: 30 * 60,
+        timerInterval: null,
+        autoAdvanceTimeout: null
+      };
+
+      const urlParams = new URLSearchParams(window.location.search);
+      const initialParamGrade = urlParams.get("grade");
+      if (initialParamGrade && GRADE_LABELS[initialParamGrade]) {
+        state.gradeId = initialParamGrade;
+        $("#gradeSelect").val(initialParamGrade);
+      }
+
+      function showAlert(msg, type = "warning") {
+        const $box = $("#alertBox");
+        $box.removeClass("d-none alert-warning alert-danger alert-success alert-info").addClass(`d-flex alert-${type}`);
+        $("#alertMessage").text(msg);
+      }
+
+      function hideAlert() {
+        $("#alertBox").addClass("d-none").removeClass("d-flex");
+      }
+
+      function updatePaceDisplay(questionCount = 20) {
+        const pace = (state.durationMinutes / Math.max(questionCount, 1)).toFixed(2);
+        $("#perQuestionPace").text(`~${pace}m / Q`);
+      }
+
+      function syncDuration(mins) {
+        const parsed = parseInt(mins, 10);
+        if (isNaN(parsed) || parsed < 1) return;
+        state.durationMinutes = Math.min(parsed, 240);
+        $("#customDurationInput").val(state.durationMinutes);
+        $(".preset-duration").removeClass("active");
+        $(`.preset-duration[data-mins="${state.durationMinutes}"]`).addClass("active");
+        const qCount = state.activeModel ? state.activeModel.questions.length : 20;
+        updatePaceDisplay(qCount);
+        if (!state.timerInterval && state.activeModel) {
+          state.secondsRemaining = state.durationMinutes * 60;
+          renderTimer();
+        }
+      }
+
+      function formatSeconds(totalSec) {
+        const safe = Math.max(0, totalSec);
+        return `${String(Math.floor(safe / 60)).padStart(2, "0")}:${String(safe % 60).padStart(2, "0")}`;
+      }
+
+      function renderTimer() {
+        $("#timerDisplay").text(formatSeconds(state.secondsRemaining));
+        const $badge = $("#quizTimer");
+        $badge.removeClass("warning danger");
+        const total = state.durationMinutes * 60;
+        if (state.secondsRemaining <= 60) $badge.addClass("danger");
+        else if (state.secondsRemaining <= total * 0.2) $badge.addClass("warning");
+      }
+
+      function startTimer() {
+        clearInterval(state.timerInterval);
+        state.secondsRemaining = state.durationMinutes * 60;
+        renderTimer();
+        state.timerInterval = setInterval(() => {
+          state.secondsRemaining -= 1;
+          renderTimer();
+          if (state.secondsRemaining <= 0) {
+            clearInterval(state.timerInterval);
+            finishExam(true);
+          }
+        }, 1000);
+      }
+
+      function stopTimers() {
+        clearInterval(state.timerInterval);
+        clearTimeout(state.autoAdvanceTimeout);
+        state.timerInterval = null;
+        state.autoAdvanceTimeout = null;
+      }
+
+      // Smart JSON parser that repairs accidental unescaped quotes inside string values
+      function safeParseJson(rawText) {
+        const cleanedBom = rawText.replace(/^\uFEFF/, "").trim();
+        try {
+          return { parsed: JSON.parse(cleanedBom), error: null };
+        } catch (firstErr) {
+          // Attempt repair of unescaped " inside JSON string values
+          let repaired = "";
+          let inString = false;
+          let escaped = false;
+
+          for (let i = 0; i < cleanedBom.length; i++) {
+            const ch = cleanedBom[i];
+            if (escaped) {
+              repaired += ch;
+              escaped = false;
+              continue;
+            }
+            if (ch === "\\") {
+              repaired += ch;
+              escaped = true;
+              continue;
+            }
+            if (ch === '"') {
+              if (!inString) {
+                inString = true;
+                repaired += ch;
+              } else {
+                // Look ahead ignoring whitespace to see if this quote ends a JSON value
+                let j = i + 1;
+                while (j < cleanedBom.length && /\s/.test(cleanedBom[j])) j++;
+                const nextChar = cleanedBom[j];
+                if (nextChar === ":" || nextChar === "," || nextChar === "}" || nextChar === "]" || j >= cleanedBom.length) {
+                  inString = false;
+                  repaired += ch;
+                } else {
+                  repaired += '\\"';
+                }
+              }
+            } else {
+              repaired += ch;
+            }
+          }
+
+          try {
+            return { parsed: JSON.parse(repaired), error: null };
+          } catch (secondErr) {
+            return { parsed: null, error: firstErr.message };
+          }
+        }
+      }
+
+      function parseAndValidateBank(rawText, expectedGradeId, sourceLabel) {
+        const { parsed, error } = safeParseJson(rawText);
+        if (!parsed) {
+          return {
+            ok: false,
+            message: `Invalid file format in "${sourceLabel}" (${error}). Please provide a valid JSON-formatted .txt or .json question file.`
+          };
+        }
+
+        if (!parsed || typeof parsed !== "object" || !Array.isArray(parsed.models)) {
+          return {
+            ok: false,
+            message: `Wrong question file structure in "${sourceLabel}". Missing "models" array.`
+          };
+        }
+
+        if (!parsed.gradeId || String(parsed.gradeId).toLowerCase() !== String(expectedGradeId).toLowerCase()) {
+          const foundGrade = parsed.gradeId ? `"${parsed.gradeId}"` : "missing";
+          return {
+            ok: false,
+            message: `Wrong file for ${GRADE_LABELS[expectedGradeId]}! Expected gradeId "${expectedGradeId}", but found ${foundGrade} in "${sourceLabel}".`
+          };
+        }
+
+        const normalizedModels = parsed.models.slice(0, 6).map((m, idx) => {
+          const rawQuestions = Array.isArray(m.questions) ? m.questions.slice(0, 20) : [];
+          const cleanQuestions = rawQuestions.map((q, qIdx) => ({
+            id: q.id || qIdx + 1,
+            question: String(q.question || "").trim(),
+            code: String(q.code || "").trim(),
+            options: q.options || {},
+            answer: String(q.answer || "").trim().toLowerCase(),
+            explanation: String(q.explanation || "No explanation provided.").trim()
+          }));
+
+          return {
+            modelId: m.modelId || idx + 1,
+            title: m.title || `Model Exam ${idx + 1}`,
+            subtitle: m.subtitle || parsed.subject || "ICT, Programming & AI",
+            questions: cleanQuestions
+          };
+        }).filter(m => m.questions.length > 0);
+
+        if (normalizedModels.length === 0) {
+          return { ok: false, message: `The file "${sourceLabel}" contains no valid questions.` };
+        }
+
+        return { ok: true, models: normalizedModels, defaultDuration: parsed.defaultDurationMinutes };
+      }
+
+      function renderModelsGrid() {
+        const gradeName = GRADE_LABELS[state.gradeId];
+        $("#activeGradePill").html(`<i class="bi bi-mortarboard-fill text-info me-1"></i> ${gradeName}`);
+        $("#modelsHeadingTitle").text(`${gradeName} — Model Exams`);
+
+        if (!state.models.length) {
+          $("#modelsCountBadge").text("0 Models");
+          $("#modelsContainer").html(`
+            <div class="empty-state-box">
+              <i class="bi bi-folder-x display-4 text-secondary d-block mb-3"></i>
+              <h3 class="h5 fw-bold text-light mb-2">No exam available for this grade yet.</h3>
+              <p class="text-secondary mb-0">Model exams will be uploaded soon. You can also load a valid <code class="text-info">${state.gradeId}.txt</code> file manually above.</p>
+            </div>
+          `);
+          return;
+        }
+
+        $("#modelsCountBadge").text(`${state.models.length} of 6 Models Ready`);
+
+        let cardsHtml = '<div class="models-grid">';
+        state.models.forEach((model, index) => {
+          const isSelected = state.activeModel && state.activeModel.modelId === model.modelId;
+          cardsHtml += `
+            <article class="model-card-3d ${isSelected ? "active-model" : ""}" data-model-index="${index}">
+              <div>
+                <div class="d-flex align-items-center justify-content-between">
+                  <div class="model-index-tag font-mono">0${index + 1}</div>
+                  <span class="badge rounded-pill bg-dark border border-secondary text-info font-mono">${state.durationMinutes} MIN</span>
+                </div>
+                <h3 class="model-title">${escapeHtml(model.title)}</h3>
+                <p class="model-subtitle">${escapeHtml(model.subtitle)}</p>
+                <div class="model-meta">
+                  <span class="meta-chip"><i class="bi bi-list-check text-info"></i> ${model.questions.length} Questions</span>
+                  <span class="meta-chip"><i class="bi bi-lightning-charge-fill text-warning"></i> Instant Feedback</span>
+                </div>
+              </div>
+              <button type="button" class="btn btn-start-exam launch-model-btn" data-model-index="${index}">
+                <i class="bi bi-play-fill fs-5"></i> Start ${escapeHtml(model.title)}
+              </button>
+            </article>
+          `;
+        });
+        cardsHtml += "</div>";
+        $("#modelsContainer").html(cardsHtml);
+        attach3DTiltEffect();
+      }
+
+      function attach3DTiltEffect() {
+        $(".model-card-3d").on("mousemove", function (e) {
+          const rect = this.getBoundingClientRect();
+          const x = e.clientX - rect.left;
+          const y = e.clientY - rect.top;
+          const rotateX = ((y - rect.height / 2) / (rect.height / 2)) * -8;
+          const rotateY = ((x - rect.width / 2) / (rect.width / 2)) * 8;
+          this.style.setProperty("--mouse-x", `${x}px`);
+          this.style.setProperty("--mouse-y", `${y}px`);
+          this.style.transform = `rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) translateY(-4px)`;
+        });
+
+        $(".model-card-3d").on("mouseleave", function () {
+          this.style.transform = "rotateX(0deg) rotateY(0deg) translateY(0px)";
+        });
+      }
+
+      // Try lowercase & uppercase .txt / .json in current folder automatically
+      function tryFetchCandidates(candidates, gradeId, idx = 0) {
+        if (idx >= candidates.length) {
+          state.models = [];
+          renderModelsGrid();
+          $("#sourceStatusText").html(
+            `<i class="bi bi-slash-circle text-secondary me-1"></i> No <code class="text-secondary">./${gradeId}.txt</code> found in current path.`
+          );
+          return;
+        }
+
+        const path = candidates[idx];
+        fetch(path, { cache: "no-store" })
+          .then((res) => {
+            if (!res.ok) throw new Error("NOT_FOUND");
+            return res.text();
+          })
+          .then((text) => {
+            const result = parseAndValidateBank(text, gradeId, path.replace("./", ""));
+            if (!result.ok) {
+              state.models = [];
+              renderModelsGrid();
+              $("#sourceStatusText").html(
+                `<i class="bi bi-exclamation-circle text-warning me-1"></i> Error in <code class="text-warning">${path}</code>`
+              );
+              showAlert(result.message, "danger");
+              return;
+            }
+
+            state.models = result.models;
+            if (result.defaultDuration && !$("#customDurationInput").data("userEdited")) {
+              syncDuration(result.defaultDuration);
+            }
+            $("#sourceStatusText").html(
+              `<i class="bi bi-check-circle-fill text-success me-1"></i> Loaded automatically from <code class="text-success">${path}</code>`
+            );
+            renderModelsGrid();
+          })
+          .catch(() => {
+            tryFetchCandidates(candidates, gradeId, idx + 1);
+          });
+      }
+
+      function autoFetchGradeFile(gradeId) {
+        hideAlert();
+        const lower = gradeId.toLowerCase();
+        const upper = gradeId.toUpperCase();
+        const candidates = [
+          `./${lower}.txt`,
+          `./${upper}.txt`,
+          `./${lower}.json`,
+          `./${upper}.json`
+        ];
+        $("#sourceStatusText").html(
+          `<i class="bi bi-arrow-repeat text-info me-1"></i> Checking <code class="text-info">./${lower}.txt</code> automatically...`
+        );
+        tryFetchCandidates(candidates, gradeId, 0);
+      }
+
+      function startModelExam(modelIndex) {
+        const model = state.models[modelIndex];
+        if (!model || !model.questions.length) return;
+        stopTimers();
+        state.activeModel = model;
+        state.currentQuestionIdx = 0;
+        state.score = 0;
+        state.answeredCurrent = false;
+        updatePaceDisplay(model.questions.length);
+        renderModelsGrid();
+        $("#resultStage").addClass("d-none");
+        $("#questionStage").removeClass("d-none");
+        $("#quizArena").removeClass("d-none");
+        startTimer();
+        renderQuestion();
+        $("html, body").animate({ scrollTop: $("#quizArena").offset().top - 85 }, 320);
+      }
+
+      function renderQuestion() {
+        const model = state.activeModel;
+        const totalQ = model.questions.length;
+        const q = model.questions[state.currentQuestionIdx];
+        state.answeredCurrent = false;
+
+        $("#quizModelBadge").text(`${model.title} • ${GRADE_LABELS[state.gradeId]}`);
+        $("#quizQuestionCounter").text(`Question ${state.currentQuestionIdx + 1} of ${totalQ}`);
+        $("#quizScoreBadge").text(`Score: ${state.score} / ${totalQ}`);
+        $("#quizProgressBar").css("width", `${Math.round(((state.currentQuestionIdx + 1) / totalQ) * 100)}%`);
+        $("#questionPrompt").text(`${q.id || state.currentQuestionIdx + 1}. ${q.question}`);
+
+        if (q.code && q.code.length > 0) {
+          $("#questionCodeBox").removeClass("d-none");
+          $("#questionCodeContent").text(q.code);
+          Prism.highlightElement(document.getElementById("questionCodeContent"));
+        } else {
+          $("#questionCodeBox").addClass("d-none");
+          $("#questionCodeContent").text("");
+        }
+
+        const keys = ["a", "b", "c", "d"];
+        let optsHtml = "";
+        keys.forEach((k) => {
+          if (Object.prototype.hasOwnProperty.call(q.options, k)) {
+            optsHtml += `
+              <button type="button" class="option-tile" data-option="${k}">
+                <span class="option-key">${k}</span>
+                <span class="option-content">${escapeHtml(String(q.options[k]))}</span>
+              </button>
+            `;
+          }
+        });
+        $("#optionsContainer").html(optsHtml);
+        $("#feedbackBanner").removeClass("correct-mode wrong-mode").hide();
+      }
+
+      $(document).on("click", ".option-tile", function () {
+        if (state.answeredCurrent) return;
+        state.answeredCurrent = true;
+
+        const chosenKey = $(this).data("option");
+        const q = state.activeModel.questions[state.currentQuestionIdx];
+        const correctKey = q.answer;
+        const isCorrect = chosenKey === correctKey;
+
+        $(".option-tile").prop("disabled", true);
+
+        const $banner = $("#feedbackBanner");
+        const $title = $("#feedbackTitle");
+        const $exp = $("#feedbackExplanation");
+        const $nextBtn = $("#nextQuestionBtn");
+
+        const isLast = state.currentQuestionIdx === state.activeModel.questions.length - 1;
+        $nextBtn.html(isLast ? 'Finish Exam <i class="bi bi-check2-circle ms-1"></i>' : 'Next Question <i class="bi bi-arrow-right ms-1"></i>');
+        $exp.text(q.explanation);
+
+        if (isCorrect) {
+          state.score += 1;
+          $("#quizScoreBadge").text(`Score: ${state.score} / ${state.activeModel.questions.length}`);
+          $(this).addClass("is-correct");
+          $banner.removeClass("wrong-mode").addClass("correct-mode");
+          $title.removeClass("wrong-text").addClass("correct-text").html('<i class="bi bi-check-circle-fill"></i> Correct Answer!');
+          state.autoAdvanceTimeout = setTimeout(() => goToNextQuestion(), 1150);
+        } else {
+          $(this).addClass("is-wrong");
+          $(`.option-tile[data-option="${correctKey}"]`).addClass("is-correct");
+          $banner.removeClass("correct-mode").addClass("wrong-mode");
+          $title.removeClass("correct-text").addClass("wrong-text").html(`<i class="bi bi-x-circle-fill"></i> Wrong Answer! Correct answer is (${correctKey.toUpperCase()})`);
+        }
+      });
+
+      function goToNextQuestion() {
+        clearTimeout(state.autoAdvanceTimeout);
+        if (!state.activeModel) return;
+        if (state.currentQuestionIdx + 1 < state.activeModel.questions.length) {
+          state.currentQuestionIdx += 1;
+          renderQuestion();
+        } else {
+          finishExam(false);
+        }
+      }
+
+      function finishExam(byTimeout = false) {
+        stopTimers();
+        const totalQ = state.activeModel.questions.length;
+        const percent = Math.round((state.score / totalQ) * 100);
+        $("#questionStage").addClass("d-none");
+        $("#resultStage").removeClass("d-none");
+        $("#finalPercent").text(`${percent}%`);
+        $("#resultHeadline").text(byTimeout ? "Time's Up!" : "Exam Completed!");
+        $("#resultSummaryText").text(`You answered ${state.score} out of ${totalQ} questions correctly in ${state.activeModel.title} (${GRADE_LABELS[state.gradeId]}).`);
+      }
+
+      function escapeHtml(str) {
+        return str.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#039;");
+      }
+
+      $("#gradeSelect").on("change", function () {
+        state.gradeId = $(this).val();
+        state.activeModel = null;
+        $("#quizArena").addClass("d-none");
+        stopTimers();
+        autoFetchGradeFile(state.gradeId);
+      });
+
+      $(".preset-duration").on("click", function () {
+        $("#customDurationInput").data("userEdited", true);
+        syncDuration($(this).data("mins"));
+      });
+
+      $("#customDurationInput").on("input change", function () {
+        $(this).data("userEdited", true);
+        syncDuration($(this).val());
+      });
+
+      $("#reloadGradeBtn").on("click", function () {
+        autoFetchGradeFile(state.gradeId);
+      });
+
+      $("#manualFileInput").on("change", function (e) {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = function (evt) {
+          const result = parseAndValidateBank(evt.target.result, state.gradeId, file.name);
+          if (!result.ok) {
+            showAlert(result.message, "danger");
+            $("#manualFileInput").val("");
+            return;
+          }
+          hideAlert();
+          state.models = result.models;
+          state.activeModel = null;
+          $("#quizArena").addClass("d-none");
+          stopTimers();
+          if (result.defaultDuration && !$("#customDurationInput").data("userEdited")) {
+            syncDuration(result.defaultDuration);
+          }
+          $("#sourceStatusText").html(`<i class="bi bi-file-check-fill text-info me-1"></i> Loaded manually from <code class="text-info">${escapeHtml(file.name)}</code>`);
+          renderModelsGrid();
+        };
+        reader.readAsText(file);
+      });
+
+      $(document).on("click", ".launch-model-btn", function () {
+        startModelExam(parseInt($(this).data("model-index"), 10));
+      });
+
+      $("#nextQuestionBtn").on("click", goToNextQuestion);
+
+      $("#exitExamBtn, #backToModelsBtn").on("click", function () {
+        stopTimers();
+        state.activeModel = null;
+        $("#quizArena").addClass("d-none");
+        renderModelsGrid();
+      });
+
+      $("#retakeExamBtn").on("click", function () {
+        if (!state.activeModel) return;
+        const idx = state.models.findIndex(m => m.modelId === state.activeModel.modelId);
+        startModelExam(idx >= 0 ? idx : 0);
+      });
+
+      $("#closeAlertBtn").on("click", hideAlert);
+
+      updatePaceDisplay(20);
+      autoFetchGradeFile(state.gradeId);
+    });
+  </script>
+</body>
+</html>

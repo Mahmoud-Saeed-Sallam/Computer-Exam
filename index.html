@@ -1,314 +1,1727 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ICT Online Final Revision | مستر محمود سعيد</title>
-    
-    <!-- Fonts & Icons -->
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Parmagia Smart Assessment Hub | Eng. Mahmoud Saeed</title>
 
-    <style>
-        :root {
-            --neon-cyan: #00f2ff;
-            --neon-purple: #bc13fe;
-            --neon-blue: #0044ff;
-            --neon-orange: #ff8800;
-            --glass-bg: rgba(255, 255, 255, 0.05);
-            --glass-border: rgba(255, 255, 255, 0.1);
-        }
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;600;700;800&family=Caveat:wght@600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
-        body { background-color: #050505; color: #ffffff; font-family: 'Cairo', sans-serif; overflow-x: hidden; margin: 0; padding: 0; }
-        #bg-canvas { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; background: radial-gradient(circle at center, #0a0a2e 0%, #000000 100%); }
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet" />
 
-        /* Hero Section */
-        .hero { padding: 80px 20px; text-align: center; }
-        .main-title { font-size: 3.5rem; font-weight: 900; color: var(--neon-cyan); text-shadow: 0 0 20px var(--neon-cyan); animation: titleGlow 3s infinite alternate; }
-        @keyframes titleGlow { from { text-shadow: 0 0 20px var(--neon-cyan); } to { text-shadow: 0 0 40px var(--neon-cyan), 0 0 60px var(--neon-blue); } }
-        .subtitle { font-size: 1.5rem; background: linear-gradient(90deg, var(--neon-cyan), var(--neon-purple)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-weight: bold; }
+  <style>
+    :root {
+      --bg-deep: #060a13;
+      --bg-surface: #0d1526;
+      --bg-card: #121d33;
+      --bg-card-elevated: #172540;
+      --text-primary: #f8fafc;
+      --text-secondary: #94a3b8;
+      --accent-primary: #38bdf8;
+      --accent-secondary: #6366f1;
+      --accent-gold: #f59e0b;
+      --accent-glow: rgba(56, 189, 248, 0.25);
+      --success-bg: rgba(16, 185, 129, 0.16);
+      --success-border: #10b981;
+      --success-text: #34d399;
+      --danger-bg: rgba(244, 63, 94, 0.16);
+      --danger-border: #f43f5e;
+      --danger-text: #fb7185;
+      --border-subtle: rgba(148, 163, 184, 0.16);
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --shadow-card: 0 18px 40px -15px rgba(0, 0, 0, 0.72);
+    }
 
-        /* Teacher Card */
-        .teacher-card { background: var(--glass-bg); backdrop-filter: blur(15px); border: 1px solid var(--glass-border); border-radius: 30px; padding: 30px; margin: 40px auto; max-width: 700px; text-align: center; border-bottom: 3px solid var(--neon-cyan); }
-        .profile-img { width: 140px; height: 140px; border-radius: 50%; border: 4px solid var(--neon-cyan); box-shadow: 0 0 20px var(--neon-cyan); margin-bottom: 15px; }
+    * { box-sizing: border-box; }
 
-        /* Stages & Cards */
-        .stage-title { color: var(--neon-orange); font-size: 2.2rem; font-weight: 700; margin: 50px 0 25px; text-align: center; }
-        .glass-card { background: var(--glass-bg); backdrop-filter: blur(10px); border: 1px solid var(--glass-border); border-radius: 20px; padding: 25px; height: 100%; transition: 0.3s; position: relative; }
-        .card-class { color: var(--neon-cyan); font-weight: 800; font-size: 1.2rem; }
-        .status-badge { font-size: 0.8rem; padding: 4px 10px; border-radius: 50px; margin-top: 10px; display: inline-block; }
-        .status-expired { background: rgba(255, 68, 68, 0.2); color: #ff4444; border: 1px solid #ff4444; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-deep);
+      background-image:
+        radial-gradient(circle at 10% 12%, rgba(56, 189, 248, 0.12), transparent 36%),
+        radial-gradient(circle at 90% 10%, rgba(99, 102, 241, 0.14), transparent 38%),
+        radial-gradient(circle at 50% 96%, rgba(245, 158, 11, 0.06), transparent 44%);
+      color: var(--text-primary);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
 
-        /* Buttons & Inactive State */
-        .btn-neon { border-radius: 10px; padding: 12px 20px; font-weight: bold; text-decoration: none; display: inline-block; transition: 0.3s; border: none; }
-        .btn-cyan { background: var(--neon-cyan); color: #000; box-shadow: 0 0 15px var(--neon-cyan); }
-        .btn-inactive { background: #333 !important; color: #777 !important; cursor: not-allowed !important; box-shadow: none !important; transform: none !important; pointer-events: none; }
-        .btn-whatsapp { background: #25d366; color: white; margin: 5px; }
-        .btn-teams { background: #4654a3; color: white; box-shadow: 0 0 10px #4654a3; }
+    code, pre, .font-mono { font-family: 'JetBrains Mono', monospace; }
 
-        /* Modals & Overlays */
-        .custom-overlay { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.85); backdrop-filter: blur(10px); z-index: 2000; justify-content: center; align-items: center; }
-        .custom-modal { background: #0d0d0d; border: 2px solid var(--neon-cyan); border-radius: 25px; padding: 30px; width: 90%; max-width: 500px; position: relative; box-shadow: 0 0 40px rgba(0, 242, 255, 0.2); overflow-y: auto; max-height: 90vh; }
+    /* Top Navigation & Live Percentage Score */
+    .top-navbar {
+      background: rgba(8, 13, 25, 0.88);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border-subtle);
+      position: sticky;
+      top: 0;
+      z-index: 1040;
+    }
 
-        /* Admin Controls */
-        .admin-item { display: flex; justify-content: space-between; align-items: center; padding: 12px 0; border-bottom: 1px solid #222; }
-        .switch { position: relative; display: inline-block; width: 50px; height: 24px; }
-        .switch input { opacity: 0; width: 0; height: 0; }
-        .slider { position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background-color: #444; transition: .4s; border-radius: 24px; }
-        .slider:before { position: absolute; content: ""; height: 18px; width: 18px; left: 4px; bottom: 3px; background-color: white; transition: .4s; border-radius: 50%; }
-        input:checked + .slider { background-color: var(--neon-cyan); }
-        input:checked + .slider:before { transform: translateX(24px); }
+    .logo-frame {
+      width: 50px;
+      height: 50px;
+      border-radius: 14px;
+      background: #ffffff;
+      padding: 4px;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 8px 24px rgba(56, 189, 248, 0.25);
+      border: 2px solid rgba(56, 189, 248, 0.45);
+      overflow: hidden;
+    }
 
-        /* Floating Buttons */
-        .float-btn { position: fixed; z-index: 1000; cursor: pointer; transition: 0.3s; display: flex; align-items: center; justify-content: center; }
-        .help-btn { left: 20px; bottom: 30px; background: var(--neon-purple); border: none; padding: 12px 25px; border-radius: 50px; color: white; font-weight: bold; box-shadow: 0 0 20px var(--neon-purple); }
-        .settings-btn { right: 20px; bottom: 30px; width: 50px; height: 50px; background: #222; border: 1px solid #444; border-radius: 50%; color: #666; font-size: 20px; }
-        .settings-btn:hover { color: var(--neon-cyan); border-color: var(--neon-cyan); transform: rotate(90deg); }
+    .logo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
 
-        footer { padding: 40px; text-align: center; color: #555; }
-    </style>
+    .brand-title {
+      font-weight: 800;
+      font-size: 1.1rem;
+      letter-spacing: -0.02em;
+      margin: 0;
+      line-height: 1.2;
+    }
+
+    .brand-sub {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      font-weight: 500;
+    }
+
+    .top-score-pill {
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.18), rgba(56, 189, 248, 0.14));
+      border: 1px solid rgba(52, 211, 153, 0.45);
+      color: #6ee7b7;
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 0.48rem 0.95rem;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .gear-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      display: grid;
+      place-items: center;
+      transition: all 0.25s ease;
+    }
+
+    .gear-btn:hover {
+      color: var(--accent-primary);
+      border-color: var(--accent-primary);
+      transform: rotate(45deg);
+    }
+
+    /* Control Strip (No file upload button exposed to students) */
+    .control-panel {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 1.35rem 1.5rem;
+      box-shadow: var(--shadow-card);
+    }
+
+    .form-label-custom {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-weight: 700;
+      color: var(--accent-primary);
+      margin-bottom: 0.45rem;
+      display: block;
+    }
+
+    .form-select-dark, .form-control-dark {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      border-radius: 12px;
+      padding: 0.65rem 0.95rem;
+      font-weight: 600;
+    }
+
+    .form-select-dark:focus, .form-control-dark:focus {
+      background-color: var(--bg-card-elevated);
+      border-color: var(--accent-primary);
+      color: var(--text-primary);
+      box-shadow: 0 0 0 3px var(--accent-glow);
+    }
+
+    /* Section Header */
+    .section-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .section-title {
+      font-size: 1.35rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin: 0;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .section-badge {
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.12);
+      color: var(--accent-primary);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+    }
+
+    /* 3D Kinetic Model Cards (Always visible) */
+    .models-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 1.35rem;
+      perspective: 1200px;
+    }
+
+    .model-card-3d {
+      position: relative;
+      background: linear-gradient(160deg, var(--bg-card-elevated) 0%, var(--bg-card) 100%);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 1.5rem;
+      transform-style: preserve-3d;
+      will-change: transform, box-shadow;
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+                  box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 0.28s ease;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+    }
+
+    .model-card-3d::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(600px circle at var(--mouse-x, 50%) var(--mouse-y, 0%), rgba(56, 189, 248, 0.16), transparent 45%);
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.25s ease;
+    }
+
+    .model-card-3d:hover {
+      border-color: rgba(56, 189, 248, 0.5);
+      box-shadow: 0 26px 50px -14px rgba(0, 0, 0, 0.82), 0 0 30px -6px var(--accent-glow);
+    }
+
+    .model-card-3d:hover::before { opacity: 1; }
+    .model-card-3d.active-model { border-color: var(--accent-primary); box-shadow: 0 24px 48px -12px rgba(0, 0, 0, 0.8), 0 0 0 1px var(--accent-primary); }
+
+    .model-index-tag {
+      width: 46px; height: 46px; border-radius: 13px;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      color: var(--accent-primary); font-weight: 800; font-size: 1.15rem;
+      display: grid; place-items: center; transform: translateZ(18px);
+    }
+
+    .model-title { font-size: 1.2rem; font-weight: 800; margin: 0.95rem 0 0.25rem; transform: translateZ(14px); }
+    .model-subtitle { font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 1.15rem; transform: translateZ(10px); }
+    .model-meta { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.35rem; transform: translateZ(12px); }
+
+    .meta-chip {
+      font-size: 0.78rem; font-weight: 600; padding: 0.32rem 0.68rem; border-radius: 8px;
+      background: rgba(15, 23, 42, 0.78); border: 1px solid var(--border-subtle); color: #cbd5e1;
+      display: inline-flex; align-items: center; gap: 0.35rem;
+    }
+
+    .btn-start-exam {
+      background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
+      border: none; color: #040a14; font-weight: 800; border-radius: 12px;
+      padding: 0.72rem 1.1rem; width: 100%; display: inline-flex; align-items: center; justify-content: center; gap: 0.45rem;
+      transform: translateZ(16px); transition: transform 0.2s ease, filter 0.2s ease;
+    }
+
+    .btn-start-exam:hover { filter: brightness(1.08); transform: translateZ(22px) translateY(-1px); color: #040a14; }
+
+    .empty-state-box {
+      background: var(--bg-surface); border: 1px dashed rgba(148, 163, 184, 0.3);
+      border-radius: var(--radius-lg); padding: 3rem 1.5rem; text-align: center;
+    }
+
+    /* Quiz Arena */
+    .quiz-arena {
+      background: var(--bg-surface); border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg); padding: 1.75rem; box-shadow: var(--shadow-card); margin-top: 2rem;
+    }
+
+    .quiz-topbar {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem;
+      padding-bottom: 1.1rem; border-bottom: 1px solid var(--border-subtle); margin-bottom: 1.15rem;
+    }
+
+    .student-badge-inline {
+      background: rgba(99, 102, 241, 0.14);
+      border: 1px solid rgba(99, 102, 241, 0.38);
+      color: #c7d2fe;
+      border-radius: 999px;
+      padding: 0.38rem 0.9rem;
+      font-size: 0.85rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .timer-badge {
+      font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 1rem;
+      padding: 0.45rem 0.95rem; border-radius: 999px;
+      background: rgba(56, 189, 248, 0.14); border: 1px solid rgba(56, 189, 248, 0.35); color: var(--accent-primary);
+      display: inline-flex; align-items: center; gap: 0.45rem;
+    }
+
+    .timer-badge.warning { background: rgba(245, 158, 11, 0.16); border-color: #f59e0b; color: #fbbf24; }
+    .timer-badge.danger { background: var(--danger-bg); border-color: var(--danger-border); color: var(--danger-text); }
+
+    /* Numbered Hollow Question Navigator Dots Above Questions */
+    .question-dots-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.85rem 1rem;
+      background: rgba(9, 15, 29, 0.72);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      margin-bottom: 1.35rem;
+    }
+
+    .q-dot-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: transparent;
+      border: 2px solid rgba(148, 163, 184, 0.45);
+      color: #cbd5e1;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      font-weight: 700;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      padding: 0;
+    }
+
+    .q-dot-btn:hover {
+      border-color: var(--accent-primary);
+      color: var(--accent-primary);
+      transform: translateY(-2px);
+    }
+
+    .q-dot-btn.is-current {
+      box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.35);
+      border-color: var(--accent-primary);
+      transform: scale(1.08);
+    }
+
+    .q-dot-btn.is-correct {
+      background: #10b981;
+      border-color: #10b981;
+      color: #041810;
+    }
+
+    .q-dot-btn.is-wrong {
+      background: #f43f5e;
+      border-color: #f43f5e;
+      color: #ffffff;
+    }
+
+    .question-text { font-size: 1.15rem; font-weight: 700; color: var(--text-primary); white-space: pre-line; margin-bottom: 1rem; }
+
+    .code-snippet-box { background: #090e1a; border: 1px solid rgba(148, 163, 184, 0.2); border-radius: var(--radius-md); margin-bottom: 1.35rem; overflow: hidden; }
+    .code-snippet-header { background: rgba(30, 41, 59, 0.65); padding: 0.45rem 0.9rem; font-size: 0.76rem; font-weight: 600; color: #94a3b8; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid rgba(148, 163, 184, 0.14); }
+    .code-snippet-box pre { margin: 0; padding: 1rem 1.15rem; font-size: 0.9rem; line-height: 1.55; background: transparent !important; }
+
+    .options-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 0.95rem; }
+
+    .option-tile {
+      text-align: left; background: var(--bg-card); border: 2px solid var(--border-subtle);
+      border-radius: var(--radius-md); padding: 0.95rem 1.05rem; color: var(--text-primary);
+      transition: transform 0.16s ease, border-color 0.2s ease, background-color 0.2s ease;
+      display: flex; align-items: flex-start; gap: 0.8rem; width: 100%;
+    }
+
+    .option-tile:hover:not(:disabled) { border-color: var(--accent-primary); background: var(--bg-card-elevated); transform: translateY(-2px); }
+    .option-tile:disabled { cursor: default; }
+
+    .option-key {
+      width: 30px; height: 30px; min-width: 30px; border-radius: 8px;
+      background: rgba(148, 163, 184, 0.14); color: var(--text-primary);
+      font-weight: 800; font-size: 0.85rem; text-transform: uppercase; display: grid; place-items: center;
+    }
+
+    .option-content { font-family: 'JetBrains Mono', monospace; font-size: 0.83rem; white-space: pre-wrap; word-break: break-word; color: #e2e8f0; flex: 1; }
+
+    .option-tile.is-correct { background: var(--success-bg) !important; border: 2.5px solid var(--success-border) !important; box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.25) !important; }
+    .option-tile.is-correct .option-key { background: var(--success-border); color: #032216; }
+    .option-tile.is-wrong { background: var(--danger-bg) !important; border: 2px solid var(--danger-border) !important; }
+    .option-tile.is-wrong .option-key { background: var(--danger-border); color: #ffffff; }
+
+    .feedback-banner { margin-top: 1.35rem; border-radius: var(--radius-md); padding: 1.15rem 1.25rem; display: none; }
+    .feedback-banner.correct-mode { display: block; background: var(--success-bg); border: 1.5px solid var(--success-border); }
+    .feedback-banner.wrong-mode { display: block; background: var(--danger-bg); border: 1.5px solid var(--danger-border); }
+
+    .feedback-status { font-size: 1.05rem; font-weight: 800; display: flex; align-items: center; gap: 0.5rem; }
+    .feedback-status.correct-text { color: var(--success-text); }
+    .feedback-status.wrong-text { color: var(--danger-text); }
+
+    .explanation-box {
+      margin-top: 0.75rem; padding: 0.85rem 1rem; border-radius: 10px;
+      background: rgba(7, 11, 20, 0.68); border-left: 3px solid var(--accent-primary);
+      font-size: 0.88rem; color: #e2e8f0; white-space: pre-line;
+    }
+
+    /* Result & A4 Certificate Preview */
+    .result-card {
+      background: linear-gradient(155deg, var(--bg-card-elevated), var(--bg-card));
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: var(--radius-lg); padding: 2rem; text-align: center;
+    }
+
+    .score-circle {
+      width: 136px; height: 136px; border-radius: 50%; margin: 0 auto 1.25rem;
+      display: grid; place-items: center;
+      background: radial-gradient(circle, rgba(56, 189, 248, 0.2), rgba(99, 102, 241, 0.08));
+      border: 3px solid var(--accent-primary);
+    }
+
+    .certificate-preview-box {
+      margin-top: 2rem;
+      padding: 1.5rem;
+      border-radius: var(--radius-lg);
+      background: rgba(6, 10, 19, 0.85);
+      border: 1px solid rgba(245, 158, 11, 0.4);
+    }
+
+    .certificate-canvas-wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .certificate-canvas-wrap canvas {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Custom Modals */
+    .dark-modal .modal-content {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      border-radius: var(--radius-lg);
+    }
+
+    .dark-modal .modal-header, .dark-modal .modal-footer {
+      border-color: var(--border-subtle);
+    }
+
+    .site-footer {
+      border-top: 1px solid var(--border-subtle);
+      background: rgba(8, 13, 24, 0.92);
+      color: var(--text-secondary);
+      padding: 1.5rem 0;
+      margin-top: 3.5rem;
+      font-size: 0.88rem;
+    }
+
+    .creator-highlight { color: var(--accent-primary); font-weight: 700; }
+  </style>
 </head>
 <body>
 
-    <canvas id="bg-canvas"></canvas>
-
-    <!-- Floating UI -->
-    <button class="float-btn help-btn" onclick="showModal('helpModal')">
-        <i class="fas fa-info-circle me-2"></i> تعليمات الدخول
-    </button>
-
-    <button class="float-btn settings-btn" onclick="askAdminPass()">
-        <i class="fas fa-cog"></i>
-    </button>
-
-    <!-- Help Modal -->
-    <div class="custom-overlay" id="helpModal">
-        <div class="custom-modal">
-            <h4 class="text-center mb-4" style="color:var(--neon-purple)">💡 قواعد وتعليمات المحاضرة</h4>
-            <div class="mb-3">
-                <i class="fas fa-download text-primary me-2"></i>
-                <b style="color:var(--neon-cyan)">تطبيق Teams:</b> يجب تحميل التطبيق أولاً.
-                <a href="https://play.google.com/store/apps/details?id=com.microsoft.teams" target="_blank" class="btn btn-neon btn-teams w-100 mt-2 py-1">
-                    <i class="fab fa-google-play me-1"></i> تحميل تطبيق Teams
-                </a>
-            </div>
-            <div class="mb-3"><i class="fas fa-link text-success me-2"></i><b>طريقة الدخول:</b> اضغط "انضم للمحاضرة" ثم اختر "Join Meeting" وانتظر القبول.</div>
-            <div class="mb-3"><i class="fas fa-user text-info me-2"></i>الدخول بـ <b>الاسم الثلاثي باللغة العربية</b>.</div>
-            <div class="mb-3"><i class="fas fa-microphone-slash text-danger me-2"></i>غلق المايكروفون فور الدخول.</div>
-            <div class="mb-3"><i class="fas fa-clock text-warning me-2"></i>يفضل الدخول قبل الموعد بـ <b>5 دقائق</b>.</div>
-            <button class="btn btn-neon btn-cyan w-100 mt-3" onclick="hideModal('helpModal')">فهمت ذلك</button>
+  <!-- Top Navbar with Parmagia Logo, Live Percentage Score & Admin Gear -->
+  <nav class="top-navbar py-3">
+    <div class="container d-flex flex-wrap align-items-center justify-content-between gap-3">
+      <div class="d-flex align-items-center gap-3">
+        <div class="logo-frame">
+          <img src="./logopr.png" alt="Parmagia Logo" id="navbarBrandLogo" onerror="this.style.display='none';" />
         </div>
+        <div>
+          <h1 class="brand-title">Parmagia Smart Assessment Hub</h1>
+          <div class="brand-sub">ICT, Programming &amp; AI &bull; Grade 1 Primary to Grade 2 Secondary</div>
+        </div>
+      </div>
+
+      <div class="d-flex align-items-center gap-2 flex-wrap">
+        <span class="top-score-pill" id="topScorePercentageBadge" title="Student Score Percentage">
+          <i class="bi bi-award-fill"></i> Score: <span id="topScorePercentValue">0%</span>
+        </span>
+        <span class="badge rounded-pill text-bg-dark border border-secondary px-3 py-2 font-mono d-none d-md-inline-flex" id="activeGradePill">
+          <i class="bi bi-mortarboard-fill text-info me-1"></i> Grade 1 Secondary
+        </span>
+        <button type="button" class="gear-btn" id="openAdminGearBtn" title="Admin Settings">
+          <i class="bi bi-gear-fill fs-5"></i>
+        </button>
+      </div>
     </div>
+  </nav>
 
-    <!-- Admin Panel Modal -->
-    <div class="custom-overlay" id="adminModal">
-        <div class="custom-modal">
-            <h4 class="text-center mb-4" style="color:var(--neon-cyan)">⚙️ لوحة تحكم المحاضرات</h4>
-            <div id="adminList"></div>
-            <button class="btn btn-secondary w-100 mt-4" onclick="hideModal('adminModal')">إغلاق اللوحة</button>
+  <main class="container py-4">
+
+    <!-- Clean Student Grade Bar (File Load Button Removed for Security) -->
+    <section class="control-panel mb-4" aria-label="Grade Selector">
+      <div class="row g-3 align-items-center">
+        <div class="col-lg-5 col-md-6">
+          <label for="gradeSelect" class="form-label-custom">
+            <i class="bi bi-collection-fill me-1"></i> Select Grade
+          </label>
+          <select id="gradeSelect" class="form-select form-select-dark">
+            <option value="pri-1">Grade 1 Primary</option>
+            <option value="pri-2">Grade 2 Primary</option>
+            <option value="pri-3">Grade 3 Primary</option>
+            <option value="pri-4">Grade 4 Primary</option>
+            <option value="pri-5">Grade 5 Primary</option>
+            <option value="pri-6">Grade 6 Primary</option>
+            <option value="prep-1">Grade 1 Preparatory</option>
+            <option value="prep-2">Grade 2 Preparatory</option>
+            <option value="prep-3">Grade 3 Preparatory</option>
+            <option value="sec-1" selected>Grade 1 Secondary</option>
+            <option value="sec-2">Grade 2 Secondary</option>
+          </select>
         </div>
-    </div>
 
-    <!-- Hero -->
-    <header class="hero container">
-        <h1 class="main-title">ICT REVISION</h1>
-        <p class="subtitle">Mr. Mahmoud Saeed | Final Revision 2026</p>
-         <!-- <a href="https://play.google.com/store/apps/details?id=com.microsoft.teams" target="_blank" class="btn btn-neon btn-teams w-100 mt-2 py-1">
-                    <i class="fab fa-google-play me-1"></i> تحميل تطبيق Teams
-                </a> -->
-    </header>
-
-    <!-- Teacher -->
-    <section class="container text-center">
-        <div class="teacher-card">
-            <img src="mahmod-saeed.jpg" alt="محمود سعيد" class="profile-img">
-            <h2 class="fw-bold">مستر محمود سعيد</h2>
-            <p class="opacity-75">خبير الـ ICT والبرمجة بمدارس الخليل للغات</p>
-            <div class="mt-3">
-                <a href="https://wa.me/201020281736" target="_blank" class="btn btn-neon btn-whatsapp"><i class="fab fa-whatsapp me-1"></i> 01020281736</a>
-                <a href="https://wa.me/201151751846" target="_blank" class="btn btn-neon btn-whatsapp"><i class="fab fa-whatsapp me-1"></i> 01151751846</a>
-            </div>
-            <a href="https://play.google.com/store/apps/details?id=com.microsoft.teams" target="_blank" class="btn btn-neon btn-teams w-100 mt-2 py-1">
-                    <i class="fab fa-google-play me-1"></i> تحميل تطبيق Teams
-                </a>
+        <div class="col-lg-7 col-md-6 text-md-end">
+          <div class="small text-secondary mb-1">
+            <i class="bi bi-clock-history text-info me-1"></i>
+            Exam Duration: <strong class="text-light font-mono" id="activeDurationLabel">30 Minutes</strong>
+          </div>
+          <div class="small text-secondary" id="sourceStatusText">
+            <i class="bi bi-arrow-repeat text-info me-1"></i> Auto-fetching exam bank...
+          </div>
         </div>
+      </div>
     </section>
 
-    <!-- Courses -->
-    <main class="container mb-5">
-        <h2 class="stage-title">المرحلة الابتدائية</h2>
-        <div class="row g-4">
-            <div class="col-md-4">
-                <div class="glass-card text-center">
-                    <div class="card-class">Primary 4</div>
-                    <div class="card-date">الأحد 10 مايو - 5:00 PM</div>
-                    <div id="status-link-g4"></div>
-                    <a id="link-g4" href="https://teams.microsoft.com/meet/31161264349456?p=4LdI8UndR6RoZ2dgNj" target="_blank" class="btn btn-neon btn-cyan w-100 mt-3">انضم للمحاضرة</a>
-                </div>
-            </div>
-            <div class="col-md-4">
-                <div class="glass-card text-center">
-                    <div class="card-class">Primary 5</div>
-                    <div class="card-date">الاثنين 11 مايو - 6:30 PM</div>
-                    <div id="status-link-g5"></div>
-                    <a id="link-g5" href="https://teams.microsoft.com/meet/32769944984304?p=jfsTJj6dLPYjtxlJ2s" target="_blank" class="btn btn-neon btn-cyan w-100 mt-3">انضم للمحاضرة</a>
-                </div>
-            </div>
-            <div class="col-md-4">
-                <div class="glass-card text-center">
-                    <div class="card-class">Primary 6</div>
-                    <div class="card-date">الأحد 10 مايو - 6:30 PM</div>
-                    <div id="status-link-g6"></div>
-                    <a id="link-g6" href="https://teams.microsoft.com/meet/32769944984304?p=jfsTJj6dLPYjtxlJ2s" target="_blank" class="btn btn-neon btn-cyan w-100 mt-3">انضم للمحاضرة</a>
-                </div>
-            </div>
+    <!-- Alert Banner -->
+    <div id="alertBox" class="alert alert-warning d-none align-items-center justify-content-between rounded-4 mb-4" role="alert">
+      <div class="d-flex align-items-center gap-2">
+        <i class="bi bi-exclamation-triangle-fill fs-5"></i>
+        <span id="alertMessage"></span>
+      </div>
+      <button type="button" class="btn-close btn-close-white" id="closeAlertBtn" aria-label="Close"></button>
+    </div>
+
+    <!-- Always-Visible Model Exams Grid -->
+    <section id="modelsSection" aria-label="Available Model Exams">
+      <div class="section-header">
+        <h2 class="section-title">
+          <i class="bi bi-grid-3x3-gap-fill text-info"></i>
+          <span id="modelsHeadingTitle">Grade 1 Secondary — Model Exams</span>
+        </h2>
+        <span class="section-badge" id="modelsCountBadge">0 Models Ready</span>
+      </div>
+      <div id="modelsContainer"></div>
+    </section>
+
+    <!-- Interactive Quiz Arena -->
+    <section id="quizArena" class="quiz-arena d-none" aria-label="Interactive Exam Arena">
+      <div class="quiz-topbar">
+        <div>
+          <div class="d-flex flex-wrap align-items-center gap-2 mb-1">
+            <span class="badge bg-info bg-opacity-15 text-info border border-info border-opacity-25" id="quizModelBadge">Model Exam 1</span>
+            <span class="student-badge-inline" id="quizStudentNameBadge">
+              <i class="bi bi-person-check-fill"></i> <span id="quizStudentNameText">Student</span>
+            </span>
+          </div>
+          <h3 class="h5 fw-bold mb-0" id="quizQuestionCounter">Question 1 of 20</h3>
         </div>
 
-        <h2 class="stage-title">المرحلة الإعدادية</h2>
-        <div class="row g-4">
-            <div class="col-md-4">
-                <div class="glass-card text-center">
-                    <div class="card-class">Prep 1</div>
-                    <div class="card-date">الثلاثاء 12 مايو - 6:00 PM</div>
-                    <div id="status-link-p1"></div>
-                    <a id="link-p1" href="https://teams.microsoft.com/meet/34507374067784?p=B8SV6XrdZzfD05TxFx" target="_blank" class="btn btn-neon btn-cyan w-100 mt-3">انضم للمحاضرة</a>
-                </div>
-            </div>
-            <div class="col-md-4">
-                <div class="glass-card text-center">
-                    <div class="card-class">Prep 2</div>
-                    <div class="card-date">الأحد 10 مايو - 8:00 PM</div>
-                    <div id="status-link-p2"></div>
-                    <a id="link-p2" href="https://teams.microsoft.com/meet/39650350947333?p=gO3QEZc2RNmRvUxGLR" target="_blank" class="btn btn-neon btn-cyan w-100 mt-3">انضم للمحاضرة</a>
-                </div>
-            </div>
-            <div class="col-md-4">
-                <div class="glass-card text-center">
-                    <div class="card-class">Prep 3</div>
-                    <div class="card-date">الأربعاء والخميس - 7:30 PM</div>
-                    <div id="status-link-p3"></div>
-                    <a id="link-p3" href="https://teams.microsoft.com/meet/39650350947333?p=gO3QEZc2RNmRvUxGLR" target="_blank" class="btn btn-neon btn-cyan w-100 mt-3">انضم للمحاضرة</a>
-                </div>
-            </div>
+        <div class="d-flex flex-wrap align-items-center gap-2">
+          <span class="badge bg-dark border border-secondary px-3 py-2 font-mono" id="quizPercentBadge">
+            0% (0/20)
+          </span>
+          <div class="timer-badge" id="quizTimer">
+            <i class="bi bi-stopwatch-fill"></i>
+            <span id="timerDisplay">30:00</span>
+          </div>
+          <button type="button" id="exitExamBtn" class="btn btn-sm btn-outline-danger rounded-3 px-3">
+            <i class="bi bi-x-lg me-1"></i> Exit
+          </button>
+        </div>
+      </div>
+
+      <!-- Numbered Hollow Question Navigator Dots Above Questions -->
+      <div class="question-dots-strip" id="questionDotsStrip" aria-label="Question Navigator"></div>
+
+      <div id="questionStage">
+        <div class="question-text" id="questionPrompt"></div>
+
+        <div class="code-snippet-box d-none" id="questionCodeBox">
+          <div class="code-snippet-header">
+            <span><i class="bi bi-code-slash text-info me-1"></i> JavaScript Code</span>
+            <span class="font-mono text-secondary">READ CAREFULLY</span>
+          </div>
+          <pre><code class="language-javascript" id="questionCodeContent"></code></pre>
         </div>
 
-        <h2 class="stage-title">المرحلة الثانوية</h2>
-        <div class="row g-4 justify-content-center">
-            <div class="col-md-6">
-                <div class="glass-card text-center">
-                    <div class="card-class">Secondary 1</div>
-                    <div class="card-date">الاثنين 11 مايو - 8:00 PM</div>
-                    <div id="status-link-s1"></div>
-                    <a id="link-s1" href="https://teams.microsoft.com/meet/31161264349456?p=4LdI8UndR6RoZ2dgNj" target="_blank" class="btn btn-neon btn-cyan w-100 mt-3">انضم للمحاضرة</a>
-                </div>
-            </div>
+        <div class="options-grid" id="optionsContainer"></div>
+
+        <div class="feedback-banner" id="feedbackBanner">
+          <div class="d-flex flex-wrap align-items-center justify-content-between gap-2">
+            <div class="feedback-status" id="feedbackTitle"></div>
+            <button type="button" id="nextQuestionBtn" class="btn btn-primary fw-bold px-4 py-2 rounded-3">
+              Next Question <i class="bi bi-arrow-right ms-1"></i>
+            </button>
+          </div>
+          <div class="explanation-box" id="feedbackExplanation"></div>
         </div>
-    </main>
+      </div>
 
-    <footer>
-        <p>© 2026 ICT Final Revision - Designed by Mr. Mahmoud Saeed</p>
-    </footer>
+      <div id="resultStage" class="d-none">
+        <div class="result-card">
+          <div class="score-circle">
+            <div>
+              <div class="fs-2 fw-bold text-info font-mono" id="finalPercent">0%</div>
+              <div class="small text-secondary fw-semibold">Score</div>
+            </div>
+          </div>
+          <h3 class="h3 fw-bold mb-1" id="resultHeadline">Exam Completed!</h3>
+          <p class="text-info fw-bold mb-2" id="resultStudentLabel"></p>
+          <p class="text-secondary mb-4" id="resultSummaryText"></p>
 
-    <script>
-        // System Config with Expiry Dates (Year, Month[0-11], Day, Hour, Minute)
-        const classConfig = [
-            { id: 'link-g4', name: 'الصف الرابع الابتدائي', expiry: new Date(2026, 4, 10, 19, 0) },
-            { id: 'link-g5', name: 'الصف الخامس الابتدائي', expiry: new Date(2026, 4, 11, 20, 30) },
-            { id: 'link-g6', name: 'الصف السادس الابتدائي', expiry: new Date(2026, 4, 10, 20, 30) },
-            { id: 'link-p1', name: 'الصف الأول الإعدادي', expiry: new Date(2026, 4, 12, 20, 0) },
-            { id: 'link-p2', name: 'الصف الثاني الإعدادي', expiry: new Date(2026, 4, 10, 22, 0) },
-            { id: 'link-p3', name: 'الصف الثالث الإعدادي', expiry: new Date(2026, 4, 14, 21, 30) },
-            { id: 'link-s1', name: 'الصف الأول الثانوي', expiry: new Date(2026, 4, 11, 22, 0) }
-        ];
+          <div class="d-flex flex-wrap justify-content-center gap-3">
+            <button type="button" id="downloadCertBtn" class="btn btn-warning fw-bold px-4 py-2 rounded-3 text-dark d-none">
+              <i class="bi bi-download me-1"></i> Download A4 Certificate (PNG)
+            </button>
+            <button type="button" id="retakeExamBtn" class="btn btn-info fw-bold px-4 py-2 rounded-3 text-dark">
+              <i class="bi bi-arrow-repeat me-1"></i> Retake Model
+            </button>
+            <button type="button" id="backToModelsBtn" class="btn btn-outline-light fw-semibold px-4 py-2 rounded-3">
+              <i class="bi bi-grid me-1"></i> Choose Another Model
+            </button>
+          </div>
+        </div>
 
-        let lectureStates = JSON.parse(localStorage.getItem('ict_lecture_states')) || {};
-        classConfig.forEach(c => { if(lectureStates[c.id] === undefined) lectureStates[c.id] = true; });
+        <!-- A4 Certificate Preview (Shown when score >= 70%) -->
+        <div class="certificate-preview-box d-none" id="certificateSection">
+          <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
+            <h4 class="h6 fw-bold text-warning mb-0">
+              <i class="bi bi-patch-check-fill me-1"></i> Official Parmagia A4 Certificate of Achievement
+            </h4>
+            <span class="badge bg-warning text-dark font-mono">A4 &bull; 300 DPI PNG</span>
+          </div>
+          <div class="certificate-canvas-wrap">
+            <canvas id="certificateCanvas" width="2480" height="3508"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
 
-        function updateUI() {
-            const now = new Date();
-            classConfig.forEach(c => {
-                const btn = document.getElementById(c.id);
-                const statusDiv = document.getElementById('status-' + c.id);
-                const isExpired = now > c.expiry;
+  </main>
 
-                if (isExpired) {
-                    btn.classList.add('btn-inactive');
-                    btn.innerHTML = 'انتهت المحاضرة';
-                    statusDiv.innerHTML = '<span class="status-badge status-expired">انتهت المحاضرة - بالتوفيق لأبنائنا الطلاب</span>';
-                } else if (!lectureStates[c.id]) {
-                    btn.classList.add('btn-inactive');
-                    btn.innerHTML = 'المحاضرة مغلقة حالياً';
-                    statusDiv.innerHTML = '';
+  <!-- Footer with Parmagia Logo & Mr. Mahmoud Saeed -->
+  <footer class="site-footer">
+    <div class="container d-flex flex-wrap align-items-center justify-content-between gap-3">
+      <div class="d-flex align-items-center gap-2">
+        <img src="./logopr.png" alt="Parmagia" style="height: 30px; width: auto; background: #fff; padding: 2px 6px; border-radius: 6px;" onerror="this.style.display='none';" />
+        <span>
+          Powered by <span class="creator-highlight">Parmagia</span> &bull; Designed by <span class="creator-highlight">Mr. Mahmoud Saeed</span>
+        </span>
+      </div>
+      <div class="small text-secondary font-mono">
+        Passing Threshold: 70% &bull; A4 Certificate Export
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal 1: Student Full Name (Three-Part Name) Before Starting Exam -->
+  <div class="modal fade dark-modal" id="studentNameModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold">
+            <i class="bi bi-person-vcard-fill text-info me-2"></i> Student Registration
+          </h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <form id="studentNameForm">
+          <div class="modal-body">
+            <p class="small text-secondary mb-3">
+              Please enter your <strong>three-part full name</strong> (First, Middle, and Last name) to start the exam and print your certificate upon passing (&ge; 70%).
+            </p>
+            <label for="studentFullNameInput" class="form-label-custom">Full Name (3 Names Required)</label>
+            <input type="text" id="studentFullNameInput" class="form-control form-control-dark"
+                   placeholder="e.g., Omar Ahmed Mohamed" required autocomplete="name" />
+            <div class="invalid-feedback d-block small text-danger mt-2 d-none" id="nameValidationError">
+              Please enter at least three names (e.g., First Middle Last).
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-outline-secondary rounded-3" data-bs-dismiss="modal">Cancel</button>
+            <button type="submit" class="btn btn-info fw-bold text-dark rounded-3 px-4">
+              Start Exam <i class="bi bi-play-fill"></i>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 2: Admin Password Prompt -->
+  <div class="modal fade dark-modal" id="adminAuthModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold">
+            <i class="bi bi-shield-lock-fill text-warning me-2"></i> Admin Access
+          </h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <form id="adminAuthForm">
+          <div class="modal-body">
+            <label for="adminPasswordInput" class="form-label-custom">Admin Password</label>
+            <input type="password" id="adminPasswordInput" class="form-control form-control-dark font-mono"
+                   placeholder="Enter admin password" required />
+            <div class="small text-danger mt-2 d-none" id="adminAuthError">
+              Incorrect password. Access denied.
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-outline-secondary rounded-3" data-bs-dismiss="modal">Cancel</button>
+            <button type="submit" class="btn btn-warning fw-bold text-dark rounded-3 px-4">Unlock Settings</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 3: Admin Settings Panel (Duration + Grade Exam Files) -->
+  <div class="modal fade dark-modal" id="adminSettingsModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold">
+            <i class="bi bi-sliders text-info me-2"></i> Admin Exam Settings &amp; Grade Banks
+          </h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <!-- Set Exam Duration -->
+          <div class="mb-4">
+            <label for="adminDurationInput" class="form-label-custom">Exam Duration (Minutes)</label>
+            <div class="d-flex align-items-center gap-2">
+              <input type="number" id="adminDurationInput" class="form-control form-control-dark font-mono"
+                     style="max-width: 160px;" min="1" max="240" value="30" />
+              <span class="small text-secondary">Applies across model exams (Default: 30 minutes).</span>
+            </div>
+          </div>
+
+          <hr class="border-secondary border-opacity-25" />
+
+          <!-- Inject / Assign Exam Files for Any Grade in Dropdown if Not Auto-Fetched -->
+          <div>
+            <h6 class="fw-bold text-info mb-2">
+              <i class="bi bi-folder-plus me-1"></i> Assign Exam File for Any Grade (Fallback when Auto-Fetch is Unavailable)
+            </h6>
+            <p class="small text-secondary mb-3">
+              Select any grade from the menu and upload its <code class="text-info">.txt</code> or <code class="text-info">.json</code> question bank to store it in browser memory for that grade.
+            </p>
+
+            <div class="row g-3 align-items-end mb-3">
+              <div class="col-md-6">
+                <label for="adminTargetGradeSelect" class="form-label-custom">Target Grade</label>
+                <select id="adminTargetGradeSelect" class="form-select form-select-dark">
+                  <option value="pri-1">Grade 1 Primary (pri-1)</option>
+                  <option value="pri-2">Grade 2 Primary (pri-2)</option>
+                  <option value="pri-3">Grade 3 Primary (pri-3)</option>
+                  <option value="pri-4">Grade 4 Primary (pri-4)</option>
+                  <option value="pri-5">Grade 5 Primary (pri-5)</option>
+                  <option value="pri-6">Grade 6 Primary (pri-6)</option>
+                  <option value="prep-1">Grade 1 Preparatory (prep-1)</option>
+                  <option value="prep-2">Grade 2 Preparatory (prep-2)</option>
+                  <option value="prep-3">Grade 3 Preparatory (prep-3)</option>
+                  <option value="sec-1" selected>Grade 1 Secondary (sec-1)</option>
+                  <option value="sec-2">Grade 2 Secondary (sec-2)</option>
+                </select>
+              </div>
+              <div class="col-md-6">
+                <label for="adminGradeFileInput" class="btn btn-outline-info w-100 rounded-3 fw-semibold mb-0">
+                  <i class="bi bi-file-earmark-arrow-up me-1"></i> Choose Exam File (.txt / .json)
+                </label>
+                <input type="file" id="adminGradeFileInput" accept=".txt,.json,text/plain,application/json" class="d-none" />
+              </div>
+            </div>
+
+            <div id="adminInjectStatus" class="small text-secondary mb-3"></div>
+
+            <div class="table-responsive">
+              <table class="table table-dark table-sm table-bordered align-middle small mb-0">
+                <thead>
+                  <tr class="text-info">
+                    <th>Grade</th>
+                    <th>Code</th>
+                    <th>Stored Bank Status</th>
+                    <th class="text-center">Action</th>
+                  </tr>
+                </thead>
+                <tbody id="adminGradeBanksTableBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline-secondary rounded-3" data-bs-dismiss="modal">Close</button>
+          <button type="button" id="saveAdminSettingsBtn" class="btn btn-info fw-bold text-dark rounded-3 px-4">
+            <i class="bi bi-check2-circle me-1"></i> Save Settings
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/prism.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-javascript.min.js"></script>
+
+  <script>
+    $(function () {
+      const ADMIN_PASS = "239198300@Mss";
+      const PASSING_SCORE_PERCENT = 70;
+
+      const GRADE_LABELS = {
+        "pri-1": "Grade 1 Primary",
+        "pri-2": "Grade 2 Primary",
+        "pri-3": "Grade 3 Primary",
+        "pri-4": "Grade 4 Primary",
+        "pri-5": "Grade 5 Primary",
+        "pri-6": "Grade 6 Primary",
+        "prep-1": "Grade 1 Preparatory",
+        "prep-2": "Grade 2 Preparatory",
+        "prep-3": "Grade 3 Preparatory",
+        "sec-1": "Grade 1 Secondary",
+        "sec-2": "Grade 2 Secondary"
+      };
+
+      const studentNameModal = new bootstrap.Modal(document.getElementById("studentNameModal"));
+      const adminAuthModal = new bootstrap.Modal(document.getElementById("adminAuthModal"));
+      const adminSettingsModal = new bootstrap.Modal(document.getElementById("adminSettingsModal"));
+
+      let state = {
+        gradeId: "sec-1",
+        durationMinutes: 30,
+        studentName: "",
+        pendingModelIndex: null,
+        models: [],
+        activeModel: null,
+        currentQuestionIdx: 0,
+        answersMap: {}, // questionIndex -> 'correct' | 'wrong'
+        score: 0,
+        secondsRemaining: 30 * 60,
+        timerInterval: null,
+        autoAdvanceTimeout: null,
+        injectedBanks: {} // gradeId -> models array
+      };
+
+      // Load saved duration & admin-injected grade banks from localStorage
+      const savedDur = parseInt(localStorage.getItem("parmagia_exam_duration_min"), 10);
+      if (!isNaN(savedDur) && savedDur >= 1 && savedDur <= 240) {
+        state.durationMinutes = savedDur;
+      }
+
+      try {
+        const storedBanks = JSON.parse(localStorage.getItem("parmagia_grade_banks") || "{}");
+        if (storedBanks && typeof storedBanks === "object") {
+          state.injectedBanks = storedBanks;
+        }
+      } catch (e) {
+        state.injectedBanks = {};
+      }
+
+      const urlParams = new URLSearchParams(window.location.search);
+      const paramGrade = urlParams.get("grade");
+      if (paramGrade && GRADE_LABELS[paramGrade]) {
+        state.gradeId = paramGrade;
+        $("#gradeSelect").val(paramGrade);
+      }
+
+      function showAlert(msg, type = "warning") {
+        const $box = $("#alertBox");
+        $box.removeClass("d-none alert-warning alert-danger alert-success alert-info").addClass(`d-flex alert-${type}`);
+        $("#alertMessage").text(msg);
+      }
+
+      function hideAlert() {
+        $("#alertBox").addClass("d-none").removeClass("d-flex");
+      }
+
+      function updateDurationUI() {
+        $("#activeDurationLabel").text(`${state.durationMinutes} Minutes`);
+        $("#adminDurationInput").val(state.durationMinutes);
+        if (!state.timerInterval && state.activeModel) {
+          state.secondsRemaining = state.durationMinutes * 60;
+          renderTimer();
+        }
+      }
+
+      function getCurrentPercentage() {
+        if (!state.activeModel || !state.activeModel.questions.length) return 0;
+        return Math.round((state.score / state.activeModel.questions.length) * 100);
+      }
+
+      function updateScoreDisplays() {
+        const pct = getCurrentPercentage();
+        $("#topScorePercentValue").text(`${pct}%`);
+        if (state.activeModel) {
+          const total = state.activeModel.questions.length;
+          $("#quizScoreBadge, #quizPercentBadge").text(`${pct}% (${state.score}/${total})`);
+        }
+      }
+
+      function formatSeconds(totalSec) {
+        const safe = Math.max(0, totalSec);
+        return `${String(Math.floor(safe / 60)).padStart(2, "0")}:${String(safe % 60).padStart(2, "0")}`;
+      }
+
+      function renderTimer() {
+        $("#timerDisplay").text(formatSeconds(state.secondsRemaining));
+        const $badge = $("#quizTimer");
+        $badge.removeClass("warning danger");
+        const total = state.durationMinutes * 60;
+        if (state.secondsRemaining <= 60) $badge.addClass("danger");
+        else if (state.secondsRemaining <= total * 0.2) $badge.addClass("warning");
+      }
+
+      function startTimer() {
+        clearInterval(state.timerInterval);
+        state.secondsRemaining = state.durationMinutes * 60;
+        renderTimer();
+        state.timerInterval = setInterval(() => {
+          state.secondsRemaining -= 1;
+          renderTimer();
+          if (state.secondsRemaining <= 0) {
+            clearInterval(state.timerInterval);
+            finishExam(true);
+          }
+        }, 1000);
+      }
+
+      function stopTimers() {
+        clearInterval(state.timerInterval);
+        clearTimeout(state.autoAdvanceTimeout);
+        state.timerInterval = null;
+        state.autoAdvanceTimeout = null;
+      }
+
+      function safeParseJson(rawText) {
+        const cleaned = rawText.replace(/^﻿/, "").trim();
+        try {
+          return { parsed: JSON.parse(cleaned), error: null };
+        } catch (firstErr) {
+          let repaired = "";
+          let inString = false;
+          let escaped = false;
+          for (let i = 0; i < cleaned.length; i++) {
+            const ch = cleaned[i];
+            if (escaped) {
+              repaired += ch;
+              escaped = false;
+              continue;
+            }
+            if (ch === "\") {
+              repaired += ch;
+              escaped = true;
+              continue;
+            }
+            if (ch === '"') {
+              if (!inString) {
+                inString = true;
+                repaired += ch;
+              } else {
+                let j = i + 1;
+                while (j < cleaned.length && /\s/.test(cleaned[j])) j++;
+                const nextChar = cleaned[j];
+                if (nextChar === ":" || nextChar === "," || nextChar === "}" || nextChar === "]" || j >= cleaned.length) {
+                  inString = false;
+                  repaired += ch;
                 } else {
-                    btn.classList.remove('btn-inactive');
-                    btn.innerHTML = 'انضم للمحاضرة <i class="fas fa-external-link-alt ms-2"></i>';
-                    statusDiv.innerHTML = '';
+                  repaired += '\"';
                 }
-            });
-            localStorage.setItem('ict_lecture_states', JSON.stringify(lectureStates));
-        }
-
-        function askAdminPass() {
-            const pass = prompt("برجاء إدخال كلمة المرور للتحكم:");
-            if (pass === "121212@Ms") {
-                renderAdminPanel();
-                showModal('adminModal');
-            } else if (pass !== null) {
-                alert("كلمة المرور غير صحيحة!");
+              }
+            } else {
+              repaired += ch;
             }
+          }
+          try {
+            return { parsed: JSON.parse(repaired), error: null };
+          } catch (secondErr) {
+            return { parsed: null, error: firstErr.message };
+          }
+        }
+      }
+
+      function parseAndValidateBank(rawText, expectedGradeId, sourceLabel) {
+        const { parsed, error } = safeParseJson(rawText);
+        if (!parsed) {
+          return { ok: false, message: `Invalid format in "${sourceLabel}" (${error}).` };
+        }
+        if (!parsed || typeof parsed !== "object" || !Array.isArray(parsed.models)) {
+          return { ok: false, message: `Missing "models" array in "${sourceLabel}".` };
+        }
+        if (!parsed.gradeId || String(parsed.gradeId).toLowerCase() !== String(expectedGradeId).toLowerCase()) {
+          return {
+            ok: false,
+            message: `File grade mismatch in "${sourceLabel}". Expected "${expectedGradeId}", found "${parsed.gradeId || "none"}".`
+          };
         }
 
-        function renderAdminPanel() {
-            const list = document.getElementById('adminList');
-            list.innerHTML = '';
-            classConfig.forEach(c => {
-                const div = document.createElement('div');
-                div.className = 'admin-item';
-                div.innerHTML = `
-                    <span>${c.name}</span>
-                    <label class="switch">
-                        <input type="checkbox" ${lectureStates[c.id] ? 'checked' : ''} onchange="toggleLecture('${c.id}')">
-                        <span class="slider"></span>
-                    </label>
-                `;
-                list.appendChild(div);
-            });
+        const normalized = parsed.models.slice(0, 6).map((m, idx) => {
+          const qs = Array.isArray(m.questions) ? m.questions.slice(0, 20) : [];
+          return {
+            modelId: m.modelId || idx + 1,
+            title: m.title || `Model Exam ${idx + 1}`,
+            subtitle: m.subtitle || parsed.subject || "ICT, Programming & AI",
+            questions: qs.map((q, qIdx) => ({
+              id: q.id || qIdx + 1,
+              question: String(q.question || "").trim(),
+              code: String(q.code || "").trim(),
+              options: q.options || {},
+              answer: String(q.answer || "").trim().toLowerCase(),
+              explanation: String(q.explanation || "No explanation provided.").trim()
+            }))
+          };
+        }).filter(m => m.questions.length > 0);
+
+        if (!normalized.length) {
+          return { ok: false, message: `No valid questions found in "${sourceLabel}".` };
         }
 
-        function toggleLecture(id) {
-            lectureStates[id] = !lectureStates[id];
-            updateUI();
+        return { ok: true, models: normalized };
+      }
+
+      function renderModelsGrid() {
+        const gradeName = GRADE_LABELS[state.gradeId];
+        $("#activeGradePill").html(`<i class="bi bi-mortarboard-fill text-info me-1"></i> ${gradeName}`);
+        $("#modelsHeadingTitle").text(`${gradeName} — Model Exams`);
+
+        if (!state.models.length) {
+          $("#modelsCountBadge").text("0 Models Ready");
+          $("#modelsContainer").html(`
+            <div class="empty-state-box">
+              <i class="bi bi-folder-x display-4 text-secondary d-block mb-3"></i>
+              <h3 class="h5 fw-bold text-light mb-2">No exam available for this grade yet.</h3>
+              <p class="text-secondary mb-0">Model exams will be uploaded soon.</p>
+            </div>
+          `);
+          return;
         }
 
-        function showModal(id) { document.getElementById(id).style.display = 'flex'; }
-        function hideModal(id) { document.getElementById(id).style.display = 'none'; }
+        $("#modelsCountBadge").text(`${state.models.length} of 6 Models Ready`);
+        let html = '<div class="models-grid">';
+        state.models.forEach((model, idx) => {
+          const isSelected = state.activeModel && state.activeModel.modelId === model.modelId;
+          html += `
+            <article class="model-card-3d ${isSelected ? "active-model" : ""}" data-model-index="${idx}">
+              <div>
+                <div class="d-flex align-items-center justify-content-between">
+                  <div class="model-index-tag font-mono">0${idx + 1}</div>
+                  <span class="badge rounded-pill bg-dark border border-secondary text-info font-mono">${state.durationMinutes} MIN</span>
+                </div>
+                <h3 class="model-title">${escapeHtml(model.title)}</h3>
+                <p class="model-subtitle">${escapeHtml(model.subtitle)}</p>
+                <div class="model-meta">
+                  <span class="meta-chip"><i class="bi bi-list-check text-info"></i> ${model.questions.length} Questions</span>
+                  <span class="meta-chip"><i class="bi bi-award text-warning"></i> Pass &ge; 70%</span>
+                </div>
+              </div>
+              <button type="button" class="btn btn-start-exam launch-model-btn" data-model-index="${idx}">
+                <i class="bi bi-play-fill fs-5"></i> Start ${escapeHtml(model.title)}
+              </button>
+            </article>
+          `;
+        });
+        html += "</div>";
+        $("#modelsContainer").html(html);
+        attach3DTiltEffect();
+      }
 
-        // Background Particles
-        const canvas = document.getElementById('bg-canvas');
-        const ctx = canvas.getContext('2d');
-        let particles = [];
-        function initCanvas() { canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
-        class Particle {
-            constructor() { this.reset(); }
-            reset() {
-                this.x = Math.random() * canvas.width; this.y = Math.random() * canvas.height;
-                this.size = Math.random() * 2 + 1; this.speedX = Math.random() * 0.5 - 0.25;
-                this.speedY = Math.random() * 0.5 - 0.25; this.color = Math.random() > 0.5 ? '#00f2ff' : '#bc13fe';
+      function attach3DTiltEffect() {
+        $(".model-card-3d").on("mousemove", function (e) {
+          const rect = this.getBoundingClientRect();
+          const x = e.clientX - rect.left;
+          const y = e.clientY - rect.top;
+          const rotateX = ((y - rect.height / 2) / (rect.height / 2)) * -8;
+          const rotateY = ((x - rect.width / 2) / (rect.width / 2)) * 8;
+          this.style.setProperty("--mouse-x", `${x}px`);
+          this.style.setProperty("--mouse-y", `${y}px`);
+          this.style.transform = `rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) translateY(-4px)`;
+        });
+
+        $(".model-card-3d").on("mouseleave", function () {
+          this.style.transform = "rotateX(0deg) rotateY(0deg) translateY(0px)";
+        });
+      }
+
+      // Automatic fetch from same directory first, then admin-assigned fallback if available
+      function tryFetchCandidates(candidates, gradeId, idx = 0) {
+        if (idx >= candidates.length) {
+          if (state.injectedBanks[gradeId] && state.injectedBanks[gradeId].length) {
+            state.models = state.injectedBanks[gradeId];
+            $("#sourceStatusText").html(
+              `<i class="bi bi-check-circle-fill text-info me-1"></i> Loaded from Admin Bank for <code class="text-info">${gradeId}</code>`
+            );
+            renderModelsGrid();
+          } else {
+            state.models = [];
+            renderModelsGrid();
+            $("#sourceStatusText").html(
+              `<i class="bi bi-slash-circle text-secondary me-1"></i> No exam file found for <code class="text-secondary">${gradeId}</code>`
+            );
+          }
+          return;
+        }
+
+        const path = candidates[idx];
+        fetch(path, { cache: "no-store" })
+          .then((res) => {
+            if (!res.ok) throw new Error("NOT_FOUND");
+            return res.text();
+          })
+          .then((text) => {
+            const result = parseAndValidateBank(text, gradeId, path.replace("./", ""));
+            if (!result.ok) {
+              state.models = [];
+              renderModelsGrid();
+              showAlert(result.message, "danger");
+              return;
             }
-            update() { this.x += this.speedX; this.y += this.speedY; if (this.x<0 || this.x>canvas.width || this.y<0 || this.y>canvas.height) this.reset(); }
-            draw() { ctx.fillStyle = this.color; ctx.globalAlpha = 0.5; ctx.beginPath(); ctx.arc(this.x, this.y, this.size, 0, Math.PI*2); ctx.fill(); }
+            state.models = result.models;
+            $("#sourceStatusText").html(
+              `<i class="bi bi-check-circle-fill text-success me-1"></i> Auto-loaded from <code class="text-success">${path}</code>`
+            );
+            renderModelsGrid();
+          })
+          .catch(() => {
+            tryFetchCandidates(candidates, gradeId, idx + 1);
+          });
+      }
+
+      function autoFetchGradeFile(gradeId) {
+        hideAlert();
+        const lower = gradeId.toLowerCase();
+        const upper = gradeId.toUpperCase();
+        const candidates = [`./${lower}.txt`, `./${upper}.txt`, `./${lower}.json`, `./${upper}.json`];
+        $("#sourceStatusText").html(`<i class="bi bi-arrow-repeat text-info me-1"></i> Checking <code class="text-info">./${lower}.txt</code>...`);
+        tryFetchCandidates(candidates, gradeId, 0);
+      }
+
+      // Prompt for 3-part full name before launching model exam
+      function requestStudentNameAndLaunch(modelIndex) {
+        const model = state.models[modelIndex];
+        if (!model || !model.questions.length) return;
+        state.pendingModelIndex = modelIndex;
+        $("#nameValidationError").addClass("d-none");
+        $("#studentFullNameInput").val(state.studentName || "");
+        studentNameModal.show();
+        setTimeout(() => $("#studentFullNameInput").focus(), 250);
+      }
+
+      function isThreePartName(fullName) {
+        const parts = fullName.trim().split(/\s+/).filter(Boolean);
+        return parts.length >= 3;
+      }
+
+      function startModelExam(modelIndex, studentFullName) {
+        const model = state.models[modelIndex];
+        if (!model || !model.questions.length) return;
+
+        stopTimers();
+        state.studentName = studentFullName.trim();
+        state.activeModel = model;
+        state.currentQuestionIdx = 0;
+        state.answersMap = {};
+        state.score = 0;
+
+        updateScoreDisplays();
+        renderModelsGrid();
+
+        $("#quizStudentNameText").text(state.studentName);
+        $("#resultStage").addClass("d-none");
+        $("#certificateSection").addClass("d-none");
+        $("#downloadCertBtn").addClass("d-none");
+        $("#questionStage").removeClass("d-none");
+        $("#quizArena").removeClass("d-none");
+
+        startTimer();
+        renderQuestion();
+        $("html, body").animate({ scrollTop: $("#quizArena").offset().top - 85 }, 320);
+      }
+
+      function renderQuestionDots() {
+        const totalQ = state.activeModel.questions.length;
+        let dotsHtml = "";
+        for (let i = 0; i < totalQ; i++) {
+          const status = state.answersMap[i]; // 'correct' | 'wrong' | undefined
+          const isCurrent = i === state.currentQuestionIdx;
+          let cls = "q-dot-btn";
+          if (status === "correct") cls += " is-correct";
+          else if (status === "wrong") cls += " is-wrong";
+          if (isCurrent) cls += " is-current";
+
+          dotsHtml += `<button type="button" class="${cls}" data-q-index="${i}" title="Go to Question ${i + 1}">${i + 1}</button>`;
         }
-        function animate() { ctx.clearRect(0,0,canvas.width,canvas.height); particles.forEach(p => { p.update(); p.draw(); }); requestAnimationFrame(animate); }
-        
-        window.onload = () => { 
-            initCanvas(); 
-            for(let i=0; i<80; i++) particles.push(new Particle()); 
-            animate(); 
-            updateUI(); 
-            setInterval(updateUI, 60000); // تحديث الحالة كل دقيقة
+        $("#questionDotsStrip").html(dotsHtml);
+      }
+
+      function renderQuestion() {
+        const model = state.activeModel;
+        const totalQ = model.questions.length;
+        const qIdx = state.currentQuestionIdx;
+        const q = model.questions[qIdx];
+
+        renderQuestionDots();
+        updateScoreDisplays();
+
+        $("#quizModelBadge").text(`${model.title} • ${GRADE_LABELS[state.gradeId]}`);
+        $("#quizQuestionCounter").text(`Question ${qIdx + 1} of ${totalQ}`);
+        $("#questionPrompt").text(`${q.id || qIdx + 1}. ${q.question}`);
+
+        if (q.code && q.code.length > 0) {
+          $("#questionCodeBox").removeClass("d-none");
+          $("#questionCodeContent").text(q.code);
+          Prism.highlightElement(document.getElementById("questionCodeContent"));
+        } else {
+          $("#questionCodeBox").addClass("d-none");
+          $("#questionCodeContent").text("");
+        }
+
+        const keys = ["a", "b", "c", "d"];
+        let optsHtml = "";
+        keys.forEach((k) => {
+          if (Object.prototype.hasOwnProperty.call(q.options, k)) {
+            optsHtml += `
+              <button type="button" class="option-tile" data-option="${k}">
+                <span class="option-key">${k}</span>
+                <span class="option-content">${escapeHtml(String(q.options[k]))}</span>
+              </button>
+            `;
+          }
+        });
+        $("#optionsContainer").html(optsHtml);
+        $("#feedbackBanner").removeClass("correct-mode wrong-mode").hide();
+      }
+
+      $(document).on("click", ".q-dot-btn", function () {
+        if (!state.activeModel) return;
+        clearTimeout(state.autoAdvanceTimeout);
+        const targetIdx = parseInt($(this).data("q-index"), 10);
+        if (!isNaN(targetIdx) && targetIdx >= 0 && targetIdx < state.activeModel.questions.length) {
+          state.currentQuestionIdx = targetIdx;
+          renderQuestion();
+        }
+      });
+
+      // Answer selection logic:
+      // - Correct: turns dot green, shows Correct Answer, advances automatically
+      // - Wrong: turns dot red, highlights right option in green, shows Wrong Answer + explanation, waits for Next
+      $(document).on("click", ".option-tile", function () {
+        const qIdx = state.currentQuestionIdx;
+        if (state.answersMap[qIdx]) return;
+
+        const chosenKey = $(this).data("option");
+        const q = state.activeModel.questions[qIdx];
+        const correctKey = q.answer;
+        const isCorrect = chosenKey === correctKey;
+
+        state.answersMap[qIdx] = isCorrect ? "correct" : "wrong";
+        if (isCorrect) {
+          state.score += 1;
+        }
+
+        updateScoreDisplays();
+        renderQuestionDots();
+        $(".option-tile").prop("disabled", true);
+
+        const $banner = $("#feedbackBanner");
+        const $title = $("#feedbackTitle");
+        const $exp = $("#feedbackExplanation");
+        const $nextBtn = $("#nextQuestionBtn");
+
+        const isLast = qIdx === state.activeModel.questions.length - 1;
+        $nextBtn.html(isLast ? 'Finish Exam <i class="bi bi-check2-circle ms-1"></i>' : 'Next Question <i class="bi bi-arrow-right ms-1"></i>');
+        $exp.text(q.explanation);
+
+        if (isCorrect) {
+          $(this).addClass("is-correct");
+          $banner.removeClass("wrong-mode").addClass("correct-mode");
+          $title.removeClass("wrong-text").addClass("correct-text").html('<i class="bi bi-check-circle-fill"></i> Correct Answer!');
+
+          state.autoAdvanceTimeout = setTimeout(() => {
+            goToNextQuestion();
+          }, 1150);
+        } else {
+          $(this).addClass("is-wrong");
+          $(`.option-tile[data-option="${correctKey}"]`).addClass("is-correct");
+          $banner.removeClass("correct-mode").addClass("wrong-mode");
+          $title.removeClass("correct-text").addClass("wrong-text").html(
+            `<i class="bi bi-x-circle-fill"></i> Wrong Answer! Correct answer is (${correctKey.toUpperCase()})`
+          );
+        }
+      });
+
+      function goToNextQuestion() {
+        clearTimeout(state.autoAdvanceTimeout);
+        if (!state.activeModel) return;
+        if (state.currentQuestionIdx + 1 < state.activeModel.questions.length) {
+          state.currentQuestionIdx += 1;
+          renderQuestion();
+        } else {
+          finishExam(false);
+        }
+      }
+
+      function finishExam(byTimeout = false) {
+        stopTimers();
+        const totalQ = state.activeModel.questions.length;
+        const pct = getCurrentPercentage();
+        const passed = pct >= PASSING_SCORE_PERCENT;
+
+        updateScoreDisplays();
+        $("#questionStage").addClass("d-none");
+        $("#resultStage").removeClass("d-none");
+
+        $("#finalPercent").text(`${pct}%`);
+        $("#resultHeadline").text(byTimeout ? "Time's Up!" : (passed ? "Congratulations — You Passed!" : "Exam Completed!"));
+        $("#resultStudentLabel").text(`Student: ${state.studentName} • ${GRADE_LABELS[state.gradeId]} • ${state.activeModel.title}`);
+        $("#resultSummaryText").text(
+          passed
+            ? `You scored ${pct}% (${state.score}/${totalQ}), meeting the 70% passing requirement. Your official Parmagia A4 certificate is ready!`
+            : `You scored ${pct}% (${state.score}/${totalQ}). A score of 70% or higher is required to unlock the A4 certificate.`
+        );
+
+        if (passed) {
+          $("#downloadCertBtn").removeClass("d-none");
+          $("#certificateSection").removeClass("d-none");
+          drawA4CertificateCanvas(state.studentName, pct, GRADE_LABELS[state.gradeId], state.activeModel.title);
+        } else {
+          $("#downloadCertBtn").addClass("d-none");
+          $("#certificateSection").addClass("d-none");
+        }
+      }
+
+      // Render high-resolution A4 (2480 x 3508 px at 300 DPI) Certificate PNG on Canvas
+      function drawA4CertificateCanvas(studentName, percent, gradeLabel, modelTitle) {
+        const canvas = document.getElementById("certificateCanvas");
+        const ctx = canvas.getContext("2d");
+        const W = canvas.width;  // 2480
+        const H = canvas.height; // 3508
+
+        ctx.clearRect(0, 0, W, H);
+
+        // Rich Royal Navy & Midnight Gradient Background
+        const bgGrad = ctx.createLinearGradient(0, 0, W, H);
+        bgGrad.addColorStop(0, "#050b18");
+        bgGrad.addColorStop(0.5, "#0b1933");
+        bgGrad.addColorStop(1, "#060d1d");
+        ctx.fillStyle = bgGrad;
+        ctx.fillRect(0, 0, W, H);
+
+        // Subtle Geometric Tech Grid & Glow Accents
+        ctx.save();
+        ctx.strokeStyle = "rgba(56, 189, 248, 0.06)";
+        ctx.lineWidth = 2;
+        const step = 90;
+        for (let x = 140; x < W - 140; x += step) {
+          ctx.beginPath();
+          ctx.moveTo(x, 140);
+          ctx.lineTo(x, H - 140);
+          ctx.stroke();
+        }
+        for (let y = 140; y < H - 140; y += step) {
+          ctx.beginPath();
+          ctx.moveTo(140, y);
+          ctx.lineTo(W - 140, y);
+          ctx.stroke();
+        }
+        ctx.restore();
+
+        // Outer Gold & Cyan A4 Frame
+        const goldGrad = ctx.createLinearGradient(120, 120, W - 120, H - 120);
+        goldGrad.addColorStop(0, "#f59e0b");
+        goldGrad.addColorStop(0.5, "#fde68a");
+        goldGrad.addColorStop(1, "#38bdf8");
+
+        ctx.strokeStyle = goldGrad;
+        ctx.lineWidth = 14;
+        ctx.strokeRect(110, 110, W - 220, H - 220);
+
+        ctx.strokeStyle = "rgba(245, 158, 11, 0.45)";
+        ctx.lineWidth = 4;
+        ctx.strokeRect(148, 148, W - 296, H - 296);
+
+        // Corner Ornaments
+        const corners = [
+          [148, 148],
+          [W - 148, 148],
+          [148, H - 148],
+          [W - 148, H - 148]
+        ];
+        ctx.fillStyle = "#f59e0b";
+        corners.forEach(([cx, cy]) => {
+          ctx.beginPath();
+          ctx.arc(cx, cy, 18, 0, Math.PI * 2);
+          ctx.fill();
+        });
+
+        // Draw Parmagia Logo (logopr.png) at Top Center
+        const logoImg = document.getElementById("navbarBrandLogo");
+        if (logoImg && logoImg.complete && logoImg.naturalWidth > 0) {
+          ctx.save();
+          ctx.fillStyle = "#ffffff";
+          roundRectPath(ctx, W / 2 - 190, 250, 380, 260, 32);
+          ctx.fill();
+          ctx.lineWidth = 6;
+          ctx.strokeStyle = "#38bdf8";
+          ctx.stroke();
+
+          const maxW = 330;
+          const maxH = 220;
+          const ratio = Math.min(maxW / logoImg.naturalWidth, maxH / logoImg.naturalHeight);
+          const drawW = logoImg.naturalWidth * ratio;
+          const drawH = logoImg.naturalHeight * ratio;
+          ctx.drawImage(logoImg, W / 2 - drawW / 2, 250 + (260 - drawH) / 2, drawW, drawH);
+          ctx.restore();
+        }
+
+        // Issuer Header: PARMAGIA
+        ctx.textAlign = "center";
+        ctx.fillStyle = "#38bdf8";
+        ctx.font = "800 54px 'Plus Jakarta Sans', sans-serif";
+        ctx.fillText("PARMAGIA SOFTWARE SOLUTIONS", W / 2, 610);
+
+        // Certificate Main Title
+        ctx.fillStyle = "#f8fafc";
+        ctx.font = "800 108px 'Plus Jakarta Sans', sans-serif";
+        ctx.fillText("CERTIFICATE OF ACHIEVEMENT", W / 2, 765);
+
+        // Decorative Gold Divider
+        ctx.strokeStyle = goldGrad;
+        ctx.lineWidth = 6;
+        ctx.beginPath();
+        ctx.moveTo(W / 2 - 420, 825);
+        ctx.lineTo(W / 2 + 420, 825);
+        ctx.stroke();
+
+        ctx.fillStyle = "#cbd5e1";
+        ctx.font = "500 46px 'Plus Jakarta Sans', sans-serif";
+        ctx.fillText("This certificate is proudly presented by Parmagia to", W / 2, 955);
+
+        // 3D Extruded Student Name Typography
+        const nameY = 1175;
+        ctx.save();
+        ctx.font = "800 132px 'Alexandria', 'Plus Jakarta Sans', sans-serif";
+        const depthSteps = 14;
+        for (let d = depthSteps; d >= 1; d--) {
+          ctx.fillStyle = d % 2 === 0 ? "rgba(15, 23, 42, 0.92)" : "rgba(30, 58, 138, 0.75)";
+          ctx.fillText(studentName, W / 2 + d * 2.2, nameY + d * 3.2);
+        }
+        const nameGrad = ctx.createLinearGradient(0, nameY - 110, 0, nameY + 40);
+        nameGrad.addColorStop(0, "#ffffff");
+        nameGrad.addColorStop(0.55, "#7dd3fc");
+        nameGrad.addColorStop(1, "#f59e0b");
+        ctx.fillStyle = nameGrad;
+        ctx.fillText(studentName, W / 2, nameY);
+        ctx.strokeStyle = "rgba(255, 255, 255, 0.35)";
+        ctx.lineWidth = 2;
+        ctx.strokeText(studentName, W / 2, nameY);
+        ctx.restore();
+
+        // Achievement Description
+        ctx.fillStyle = "#e2e8f0";
+        ctx.font = "500 46px 'Plus Jakarta Sans', sans-serif";
+        ctx.fillText("For successfully passing the ICT, Programming & AI Assessment", W / 2, 1345);
+        ctx.fillStyle = "#93c5fd";
+        ctx.font = "700 50px 'Plus Jakarta Sans', sans-serif";
+        ctx.fillText(`${gradeLabel} — ${modelTitle}`, W / 2, 1425);
+
+        // Score Pill Badge on Certificate
+        ctx.save();
+        roundRectPath(ctx, W / 2 - 340, 1525, 680, 160, 80);
+        ctx.fillStyle = "rgba(16, 185, 129, 0.16)";
+        ctx.fill();
+        ctx.lineWidth = 5;
+        ctx.strokeStyle = "#34d399";
+        ctx.stroke();
+
+        ctx.fillStyle = "#34d399";
+        ctx.font = "800 78px 'JetBrains Mono', monospace";
+        ctx.fillText(`SCORE: ${percent}%`, W / 2, 1632);
+        ctx.restore();
+
+        // Current Date & Signature Block at Bottom
+        const todayStr = new Date().toLocaleDateString("en-US", {
+          year: "numeric",
+          month: "long",
+          day: "numeric"
+        });
+
+        const bottomY = 2580;
+
+        // Left: Issue Date
+        ctx.textAlign = "center";
+        ctx.strokeStyle = "rgba(148, 163, 184, 0.45)";
+        ctx.lineWidth = 3;
+        ctx.beginPath();
+        ctx.moveTo(420, bottomY);
+        ctx.lineTo(1060, bottomY);
+        ctx.stroke();
+
+        ctx.fillStyle = "#f8fafc";
+        ctx.font = "700 44px 'JetBrains Mono', monospace";
+        ctx.fillText(todayStr, 740, bottomY - 28);
+
+        ctx.fillStyle = "#94a3b8";
+        ctx.font = "600 34px 'Plus Jakarta Sans', sans-serif";
+        ctx.fillText("DATE OF ISSUE", 740, bottomY + 55);
+
+        // Right: Artistic Signature & Mr. Mahmoud Saeed
+        ctx.save();
+        ctx.strokeStyle = "#38bdf8";
+        ctx.lineWidth = 8;
+        ctx.lineCap = "round";
+        ctx.lineJoin = "round";
+        ctx.beginPath();
+        ctx.moveTo(1430, bottomY - 45);
+        ctx.bezierCurveTo(1520, bottomY - 195, 1620, bottomY + 35, 1730, bottomY - 95);
+        ctx.bezierCurveTo(1820, bottomY - 180, 1910, bottomY - 10, 2055, bottomY - 65);
+        ctx.stroke();
+        ctx.restore();
+
+        ctx.strokeStyle = "rgba(148, 163, 184, 0.45)";
+        ctx.lineWidth = 3;
+        ctx.beginPath();
+        ctx.moveTo(1420, bottomY);
+        ctx.lineTo(2060, bottomY);
+        ctx.stroke();
+
+        ctx.fillStyle = "#fde68a";
+        ctx.font = "800 46px 'Plus Jakarta Sans', sans-serif";
+        ctx.fillText("Mr. Mahmoud Saeed", 1740, bottomY + 58);
+
+        ctx.fillStyle = "#94a3b8";
+        ctx.font = "600 32px 'Plus Jakarta Sans', sans-serif";
+        ctx.fillText("Founder & Lead Instructor — Parmagia", 1740, bottomY + 108);
+
+        // Bottom Seal Note
+        ctx.fillStyle = "rgba(148, 163, 184, 0.65)";
+        ctx.font = "500 30px 'JetBrains Mono', monospace";
+        ctx.fillText("VERIFIED BY PARMAGIA ASSESSMENT ENGINE • A4 FORMAT", W / 2, H - 220);
+      }
+
+      function roundRectPath(ctx, x, y, w, h, r) {
+        ctx.beginPath();
+        ctx.moveTo(x + r, y);
+        ctx.arcTo(x + w, y, x + w, y + h, r);
+        ctx.arcTo(x + w, y + h, x, y + h, r);
+        ctx.arcTo(x, y + h, x, y, r);
+        ctx.arcTo(x, y, x + w, y, r);
+        ctx.closePath();
+      }
+
+      $("#downloadCertBtn").on("click", function () {
+        const canvas = document.getElementById("certificateCanvas");
+        const safeName = (state.studentName || "Student").trim().replace(/\s+/g, "_");
+        const link = document.createElement("a");
+        link.download = `Parmagia_Certificate_${safeName}_A4.png`;
+        link.href = canvas.toDataURL("image/png");
+        link.click();
+      });
+
+      function renderAdminBanksTable() {
+        let rows = "";
+        Object.keys(GRADE_LABELS).forEach((gId) => {
+          const hasBank = Array.isArray(state.injectedBanks[gId]) && state.injectedBanks[gId].length > 0;
+          const count = hasBank ? state.injectedBanks[gId].length : 0;
+          rows += `
+            <tr>
+              <td>${GRADE_LABELS[gId]}</td>
+              <td class="font-mono text-info">${gId}</td>
+              <td>
+                ${hasBank
+                  ? `<span class="badge bg-success bg-opacity-25 text-success">Custom Bank (${count} models)</span>`
+                  : `<span class="text-secondary">Auto-file only</span>`}
+              </td>
+              <td class="text-center">
+                ${hasBank
+                  ? `<button type="button" class="btn btn-sm btn-outline-danger py-0 px-2 clear-bank-btn" data-grade="${gId}">Clear</button>`
+                  : `<span class="text-muted">—</span>`}
+              </td>
+            </tr>
+          `;
+        });
+        $("#adminGradeBanksTableBody").html(rows);
+      }
+
+      function escapeHtml(str) {
+        return str.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#039;");
+      }
+
+      // Event Bindings
+      $("#gradeSelect").on("change", function () {
+        state.gradeId = $(this).val();
+        state.activeModel = null;
+        state.score = 0;
+        updateScoreDisplays();
+        $("#quizArena").addClass("d-none");
+        stopTimers();
+        autoFetchGradeFile(state.gradeId);
+      });
+
+      $(document).on("click", ".launch-model-btn", function () {
+        requestStudentNameAndLaunch(parseInt($(this).data("model-index"), 10));
+      });
+
+      $("#studentNameForm").on("submit", function (e) {
+        e.preventDefault();
+        const entered = $("#studentFullNameInput").val().trim();
+        if (!isThreePartName(entered)) {
+          $("#nameValidationError").removeClass("d-none");
+          return;
+        }
+        $("#nameValidationError").addClass("d-none");
+        studentNameModal.hide();
+        startModelExam(state.pendingModelIndex, entered);
+      });
+
+      $("#openAdminGearBtn").on("click", function () {
+        $("#adminPasswordInput").val("");
+        $("#adminAuthError").addClass("d-none");
+        adminAuthModal.show();
+        setTimeout(() => $("#adminPasswordInput").focus(), 200);
+      });
+
+      $("#adminAuthForm").on("submit", function (e) {
+        e.preventDefault();
+        const pass = $("#adminPasswordInput").val();
+        if (pass !== ADMIN_PASS) {
+          $("#adminAuthError").removeClass("d-none");
+          return;
+        }
+        $("#adminAuthError").addClass("d-none");
+        adminAuthModal.hide();
+        $("#adminDurationInput").val(state.durationMinutes);
+        $("#adminInjectStatus").text("");
+        renderAdminBanksTable();
+        adminSettingsModal.show();
+      });
+
+      $("#adminGradeFileInput").on("change", function (e) {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        const targetGrade = $("#adminTargetGradeSelect").val();
+
+        const reader = new FileReader();
+        reader.onload = function (evt) {
+          const res = parseAndValidateBank(evt.target.result, targetGrade, file.name);
+          if (!res.ok) {
+            $("#adminInjectStatus").html(`<span class="text-danger"><i class="bi bi-x-circle me-1"></i>${escapeHtml(res.message)}</span>`);
+            $("#adminGradeFileInput").val("");
+            return;
+          }
+
+          state.injectedBanks[targetGrade] = res.models;
+          try {
+            localStorage.setItem("parmagia_grade_banks", JSON.stringify(state.injectedBanks));
+          } catch (err) {
+            $("#adminInjectStatus").html(`<span class="text-warning">Saved in current session (storage quota reached).</span>`);
+          }
+
+          $("#adminInjectStatus").html(
+            `<span class="text-success"><i class="bi bi-check-circle me-1"></i>Loaded ${res.models.length} model(s) for <strong>${GRADE_LABELS[targetGrade]}</strong>.</span>`
+          );
+          renderAdminBanksTable();
+
+          if (state.gradeId === targetGrade && !state.models.length) {
+            state.models = res.models;
+            renderModelsGrid();
+          }
+          $("#adminGradeFileInput").val("");
         };
-        window.onresize = initCanvas;
-    </script>
+        reader.readAsText(file);
+      });
+
+      $(document).on("click", ".clear-bank-btn", function () {
+        const gId = $(this).data("grade");
+        delete state.injectedBanks[gId];
+        localStorage.setItem("parmagia_grade_banks", JSON.stringify(state.injectedBanks));
+        renderAdminBanksTable();
+        if (state.gradeId === gId) {
+          autoFetchGradeFile(gId);
+        }
+      });
+
+      $("#saveAdminSettingsBtn").on("click", function () {
+        const mins = parseInt($("#adminDurationInput").val(), 10);
+        if (!isNaN(mins) && mins >= 1 && mins <= 240) {
+          state.durationMinutes = mins;
+          localStorage.setItem("parmagia_exam_duration_min", String(mins));
+          updateDurationUI();
+          renderModelsGrid();
+        }
+        adminSettingsModal.hide();
+      });
+
+      $("#nextQuestionBtn").on("click", goToNextQuestion);
+
+      $("#exitExamBtn, #backToModelsBtn").on("click", function () {
+        stopTimers();
+        state.activeModel = null;
+        $("#quizArena").addClass("d-none");
+        renderModelsGrid();
+      });
+
+      $("#retakeExamBtn").on("click", function () {
+        if (!state.activeModel) return;
+        const idx = state.models.findIndex(m => m.modelId === state.activeModel.modelId);
+        startModelExam(idx >= 0 ? idx : 0, state.studentName);
+      });
+
+      $("#closeAlertBtn").on("click", hideAlert);
+
+      // Initial Boot
+      updateDurationUI();
+      updateScoreDisplays();
+      autoFetchGradeFile(state.gradeId);
+    });
+  </script>
 </body>
 </html>
