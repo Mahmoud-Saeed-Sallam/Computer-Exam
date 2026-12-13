@@ -1,11 +1,12 @@
 {
   "gradeId": "prep-3",
-  "gradeName": "Grade 3 Preparatory (Grade 9)",
-  "subject": "ICT - Information and Communication Technology (First Term 2026/2027)",
+  "gradeName": "Grade 3 Preparatory (Grade 9) — الصف الثالث الإعدادي",
+  "subject": "ICT - Information and Communication Technology / تكنولوجيا المعلومات والاتصالات (First Term 2026/2027)",
   "models": [
     {
       "modelId": 1,
-      "title": "Model Exam 1",
+      "language": "en",
+      "title": "Model Exam 1 (English)",
       "subtitle": "Comprehensive ICT, Python & AI — Set A",
       "questions": [
         {
@@ -264,7 +265,8 @@
     },
     {
       "modelId": 2,
-      "title": "Model Exam 2",
+      "language": "en",
+      "title": "Model Exam 2 (English)",
       "subtitle": "Comprehensive ICT, Python & AI — Set B",
       "questions": [
         {
@@ -523,7 +525,8 @@
     },
     {
       "modelId": 3,
-      "title": "Model Exam 3",
+      "language": "en",
+      "title": "Model Exam 3 (English)",
       "subtitle": "Comprehensive ICT, Python & AI — Set C",
       "questions": [
         {
@@ -650,16 +653,14 @@
         },
         {
           "id": 11,
-          "question": "[Complete the Sentence] Complete the sentence: The keyword used to define a new function in Python is ________.",
+          "question": "[True / False] True or False: Parameters are values returned by a function after it is executed.",
           "code": "",
           "options": {
-            "a": "def",
-            "b": "return",
-            "c": "try",
-            "d": "for"
+            "a": "True",
+            "b": "False"
           },
-          "answer": "a",
-          "explanation": "The def keyword defines a function in Python."
+          "answer": "b",
+          "explanation": "False. Parameters are named placeholders inside the function definition; values sent back are return values."
         },
         {
           "id": 12,
@@ -782,503 +783,779 @@
     },
     {
       "modelId": 4,
-      "title": "Model Exam 4",
-      "subtitle": "Comprehensive ICT, Python & AI — Set D",
+      "language": "ar",
+      "title": "النموذج الأول (باللغة العربية)",
+      "subtitle": "مراجعة شاملة لمنهج تكنولوجيا المعلومات والبرمجة والذكاء الاصطناعي — المجموعة (أ)",
       "questions": [
         {
           "id": 1,
-          "question": "[True / False] True or False: Testing the solution is the final step in the problem-solving process.",
+          "question": "[اختر الإجابة الصحيحة] عند وضع خطوات محددة ومرتبة منطقياً للوصول إلى حل لمشكلة ما، فإننا نقوم بعملية:",
           "code": "",
           "options": {
-            "a": "True",
-            "b": "False"
+            "a": "تصميم الخوارزمية (Algorithm Design)",
+            "b": "التجريد (Abstraction)",
+            "c": "تحديد المدخلات",
+            "d": "تحويل الحل إلى كود"
           },
           "answer": "a",
-          "explanation": "True. The five problem-solving steps end with testing the solution."
+          "explanation": "تصميم الخوارزمية يعني وضع خطوات محددة ومرتبة منطقياً لحل المشكلة."
         },
         {
           "id": 2,
-          "question": "[Complete the Sentence] Complete the sentence: Focusing on important information and excluding unnecessary details is called ________.",
+          "question": "[صح أم خطأ] عند تحديد مدخلات ومخرجات المشكلة فإننا نستخدم مهارة التجريد (Abstraction).",
           "code": "",
           "options": {
-            "a": "abstraction",
-            "b": "iteration",
-            "c": "sorting",
-            "d": "debugging"
+            "a": "صح",
+            "b": "خطأ"
           },
-          "answer": "a",
-          "explanation": "Abstraction keeps essential details and ignores irrelevant ones."
+          "answer": "b",
+          "explanation": "خطأ؛ تحديد المدخلات والمخرجات خطوة من خطوات حل المشكلات، أما التجريد فيعني التركيز على المعلومات المهمة وتجاهل التفاصيل غير الضرورية."
         },
         {
           "id": 3,
-          "question": "[Multiple Choice] When solving the problem of determining whether a student passed or not based on three grades, what is the first logical step in designing the algorithm?",
+          "question": "[أكمل الجملة] التفكير الحسابي هو طريقة منظمة لحل المشكلات تحاكي طريقة عمل ________.",
           "code": "",
           "options": {
-            "a": "Calculate the sum immediately.",
-            "b": "Compare with the passing grade.",
-            "c": "Enter the three grades.",
-            "d": "Print the result."
+            "a": "الحاسوب (Computer)",
+            "b": "الآلة الحاسبة",
+            "c": "الطابعة",
+            "d": "المتصفح"
           },
-          "answer": "c",
-          "explanation": "First enter/input the three grades before calculating or comparing."
+          "answer": "a",
+          "explanation": "التفكير الحسابي هو أسلوب منظم لحل المشكلات يحاكي طريقة عمل الحاسوب."
         },
         {
           "id": 4,
-          "question": "[True / False] True or False: In Python, the == operator is used to test equality between two values in conditional statements.",
+          "question": "[المصطلح العلمي] ما المصطلح المناسب للعبارة: «خوارزمية تقوم بترتيب البيانات في تسلسل محدد مثل الترتيب التصاعدي أو التنازلي»؟",
           "code": "",
           "options": {
-            "a": "True",
-            "b": "False"
+            "a": "خوارزمية الترتيب (Sorting Algorithm)",
+            "b": "خوارزمية البحث (Search Algorithm)",
+            "c": "التزييف العميق (Deepfake)",
+            "d": "التحيز (Bias)"
           },
           "answer": "a",
-          "explanation": "True. == compares two values for equality."
+          "explanation": "خوارزميات الترتيب تنظم البيانات تصاعدياً أو تنازلياً، بينما خوارزميات البحث تبحث عن عنصر محدد."
         },
         {
           "id": 5,
-          "question": "[True / False] True or False: Artificial intelligence algorithms depend on fixed, predefined steps.",
-          "code": "",
+          "question": "[تتبع الكود] ما ناتج تنفيذ كود بايثون التالي؟",
+          "code": "num = 4\nif num % 2 == 0:\n    print(\"Even\")\nelse:\n    print(\"Odd\")",
           "options": {
-            "a": "True",
-            "b": "False"
+            "a": "Odd",
+            "b": "Even",
+            "c": "خطأ برمجي",
+            "d": "لا يطبع شيئاً"
           },
           "answer": "b",
-          "explanation": "False. Traditional algorithms follow fixed steps; AI algorithms learn patterns from data."
+          "explanation": "باقي قسمة 4 على 2 يساوي 0، لذا يتحقق الشرط ويطبع البرنامج كلمة Even."
         },
         {
           "id": 6,
-          "question": "[Code Tracing] What is the output of the following Python code?",
-          "code": "print(len([1, 6, 3, 0]))",
+          "question": "[اختر الإجابة الصحيحة] في الجملة البرمجية sum += i، ماذا تعني هذه العملية برمجياً؟",
+          "code": "",
           "options": {
-            "a": "10",
-            "b": "4",
-            "c": "1630",
-            "d": "3"
+            "a": "sum = sum - i",
+            "b": "sum = sum + i",
+            "c": "sum = i + 1",
+            "d": "sum = i"
           },
           "answer": "b",
-          "explanation": "The list contains 4 elements, so len() returns 4."
+          "explanation": "المعامل += يضيف قيمة i إلى القيمة الحالية للمتغير sum أي (sum = sum + i)."
         },
         {
           "id": 7,
-          "question": "[Complete the Sentence] Complete the sentence: The len() function is used to count the number of ________ in a String.",
+          "question": "[صح أم خطأ] يستخدم التعلم العميق (Deep Learning) الشبكات العصبية لمحاكاة طريقة عمل الدماغ البشري.",
           "code": "",
           "options": {
-            "a": "characters",
-            "b": "functions",
-            "c": "loops",
-            "d": "errors"
+            "a": "صح",
+            "b": "خطأ"
           },
           "answer": "a",
-          "explanation": "len() returns the number of characters in a string."
+          "explanation": "صح؛ التعلم العميق هو فرع متقدم من تعلم الآلة يعتمد على شبكات عصبية متعددة الطبقات تحاكي الدماغ البشري."
         },
         {
           "id": 8,
-          "question": "[Scientific Term] Which term matches this description? 'A sequence of characters, numbers, or symbols enclosed in quotation marks in Python.'",
-          "code": "",
+          "question": "[تتبع الكود] ما مخرجات كود بايثون التالي؟",
+          "code": "text = \"Hello\"\nprint(len(text))",
           "options": {
-            "a": "String",
-            "b": "List",
-            "c": "Algorithm",
-            "d": "Parameter"
+            "a": "4",
+            "b": "5",
+            "c": "6",
+            "d": "خطأ برمجي"
           },
-          "answer": "a",
-          "explanation": "A String is a sequence of characters enclosed in single or double quotation marks."
+          "answer": "b",
+          "explanation": "الكلمة \"Hello\" تتكون من 5 أحرف، لذلك تعيد الدالة len(text) القيمة 5."
         },
         {
           "id": 9,
-          "question": "[Complete the Sentence] Complete the sentence: The append() function is used to add a new element to the ________ of a List.",
+          "question": "[صح أم خطأ] السلاسل النصية (Strings) في بايثون قابلة للتعديل (Mutable) بعد إنشائها.",
           "code": "",
           "options": {
-            "a": "end",
-            "b": "beginning",
-            "c": "middle",
-            "d": "index -1"
+            "a": "صح",
+            "b": "خطأ"
           },
-          "answer": "a",
-          "explanation": "append() adds an element to the end of a list."
+          "answer": "b",
+          "explanation": "خطأ؛ السلاسل النصية (Strings) غير قابلة للتعديل (Immutable) بعد إنشائها، أما القوائم (Lists) فهي قابلة للتعديل."
         },
         {
           "id": 10,
-          "question": "[True / False] True or False: Parameters are values returned by a function after it is executed.",
-          "code": "",
+          "question": "[تتبع الكود] ما مخرجات كود بايثون التالي؟",
+          "code": "names = [\"Ahmed\", \"Ali\", \"Sara\"]\nnames.remove(\"Ali\")\nprint(names)",
           "options": {
-            "a": "True",
-            "b": "False"
+            "a": "['Ahmed', 'Ali', 'Sara']",
+            "b": "['Ahmed', 'Sara']",
+            "c": "['Ali', 'Sara']",
+            "d": "Error"
           },
           "answer": "b",
-          "explanation": "False. Parameters are named placeholders inside the function definition."
+          "explanation": "الدالة remove(\"Ali\") تحذف العنصر \"Ali\" من القائمة، فتصبح ['Ahmed', 'Sara']."
         },
         {
           "id": 11,
-          "question": "[True / False] True or False: The keyword return is used to return a value from a function to the place where it was called.",
+          "question": "[اختر الإجابة الصحيحة] أي كلمة مفتاحية تُستخدم لتعريف دالة (Function) في لغة بايثون؟",
           "code": "",
           "options": {
-            "a": "True",
-            "b": "False"
+            "a": "function",
+            "b": "define",
+            "c": "def",
+            "d": "func"
           },
-          "answer": "a",
-          "explanation": "True. return sends a value back to the caller."
+          "answer": "c",
+          "explanation": "في لغة بايثون نستخدم الكلمة المفتاحية def لتعريف أي دالة جديدة."
         },
         {
           "id": 12,
-          "question": "[Multiple Choice] Which two keywords are used for error handling in Python?",
+          "question": "[اختر الإجابة الصحيحة] عند استدعاء الدالة add_numbers(3, 5)، ماذا تُسمى القيمتان 3 و 5؟",
           "code": "",
           "options": {
-            "a": "if and else",
-            "b": "for and while",
-            "c": "try and except",
-            "d": "def and return"
+            "a": "المعاملات (Parameters)",
+            "b": "الوسائط / القيم المُمررة (Arguments)",
+            "c": "المتغيرات (Variables)",
+            "d": "الثوابت (Constants)"
           },
-          "answer": "c",
-          "explanation": "try and except are used in Python to handle errors."
+          "answer": "b",
+          "explanation": "القيم الفعلية التي تُمرر عند استدعاء الدالة تُسمى Arguments، بينما الأسماء داخل تعريف الدالة تُسمى Parameters."
         },
         {
           "id": 13,
-          "question": "[Code Tracing] What is the expected output of the following code?",
-          "code": "try:\n    num1 = int(\"10\")\n    num2 = int(\"2\")\n    print(num1 / num2)\nexcept:\n    print(\"Error\")",
+          "question": "[صح أم خطأ] عند إدخال المستخدم نصاً غير رقمي داخل الدالة int(input())، يحدث خطأ من نوع ValueError.",
+          "code": "",
           "options": {
-            "a": "Error",
-            "b": "5.0",
-            "c": "10/2",
-            "d": "20"
+            "a": "صح",
+            "b": "خطأ"
           },
-          "answer": "b",
-          "explanation": "10 / 2 in Python produces the float 5.0."
+          "answer": "a",
+          "explanation": "صح؛ محاولة تحويل نص مثل \"abc\" إلى عدد صحيح باستخدام int() تؤدي لظهور خطأ ValueError."
         },
         {
           "id": 14,
-          "question": "[Multiple Choice] Which of the following examples represents traditional (Rule-Based) programming?",
-          "code": "",
+          "question": "[تتبع الكود] ما الناتج المتوقع للكود التالي إذا أدخل المستخدم الرقم 0؟",
+          "code": "try:\n    num = int(input(\"Enter: \"))\n    result = 100 / num\n    print(result)\nexcept ValueError:\n    print(\"Enter numbers only!\")\nexcept ZeroDivisionError:\n    print(\"Cannot divide by zero!\")",
           "options": {
-            "a": "A program that learns from pictures of cats and dogs.",
-            "b": "A calculator that adds two numbers according to fixed commands.",
-            "c": "A system that predicts stock prices.",
-            "d": "A program that recognizes handwriting."
+            "a": "100",
+            "b": "Enter numbers only!",
+            "c": "Cannot divide by zero!",
+            "d": "0"
           },
-          "answer": "b",
-          "explanation": "A calculator operating on fixed rules/commands is an example of traditional programming."
+          "answer": "c",
+          "explanation": "القسمة على صفر تسبب خطأ ZeroDivisionError فينتقل التنفيذ إلى جملة except الخاصة به ويطبع \"Cannot divide by zero!\"."
         },
         {
           "id": 15,
-          "question": "[Multiple Choice] In the equation y = 10x + 40, what is the value of w (the weight / the effect)?",
+          "question": "[اختر الإجابة الصحيحة] ما قيمة الثابت / الانحياز b في المعادلة الخطية y = 10x + 40؟",
           "code": "",
           "options": {
-            "a": "40",
-            "b": "10",
-            "c": "x",
+            "a": "10",
+            "b": "x",
+            "c": "40",
             "d": "y"
           },
-          "answer": "b",
-          "explanation": "In y = 10x + 40, the weight w is 10."
+          "answer": "c",
+          "explanation": "في المعادلة y = w*x + b، يمثل b القيمة الثابتة (الدرجة الأساسية عند x = 0) وتساوي 40."
         },
         {
           "id": 16,
-          "question": "[Multiple Choice] What is meant by the right to deletion in the terms of service of artificial intelligence applications?",
+          "question": "[اختر الإجابة الصحيحة] أي مما يلي يُعد مثالاً على بيانات سابقة يمكن استخدامها للتنبؤ بالنتائج المستقبلية؟",
           "code": "",
           "options": {
-            "a": "Deleting the application from the phone.",
-            "b": "Deleting the chat history permanently from the application's servers.",
-            "c": "Deleting your password.",
-            "d": "Deleting the photographs from the phone's gallery."
+            "a": "توقعات الطقس للأسبوع القادم.",
+            "b": "درجات الطالب في الأشهر الماضية.",
+            "c": "أسماء الطلاب الجدد.",
+            "d": "ألوان الأقلام في الفصل."
           },
           "answer": "b",
-          "explanation": "The right to deletion refers to permanently deleting chat history from the application's servers."
+          "explanation": "الدرجات السابقة للطالب تمثل بيانات تاريخية يمكن للذكاء الاصطناعي تعلم النمط منها للتنبؤ بدرجاته."
         },
         {
           "id": 17,
-          "question": "[Multiple Choice] What is the best way to protect a child from the negative impact of video games?",
+          "question": "[اختر الإجابة الصحيحة] أي من المعلومات التالية يجب تجنب مشاركتها مع تطبيقات الذكاء الاصطناعي؟",
           "code": "",
           "options": {
-            "a": "Banning them from playing altogether.",
-            "b": "Family and community awareness, and managing playing time.",
-            "c": "Leaving them to play alone.",
-            "d": "Buying them every new game."
+            "a": "فكرة لمشروع مدرسي.",
+            "b": "اسمك الكامل وعنوان منزلك.",
+            "c": "سؤال عام في مادة الرياضيات.",
+            "d": "قصة قصيرة قمت بكتابتها."
           },
           "answer": "b",
-          "explanation": "Family and community awareness along with managing playing time is the best protection."
+          "explanation": "لحماية خصوصيتك يجب عدم مشاركة البيانات الشخصية الحساسة مثل الاسم الكامل، العنوان، رقم الهاتف، أو كلمات المرور."
         },
         {
           "id": 18,
-          "question": "[True / False] True or False: Loot Boxes in electronic games are educational tools.",
+          "question": "[اختر الإجابة الصحيحة] ما المقصود بالحيل النفسية (Dark Patterns) في ألعاب الفيديو؟",
           "code": "",
           "options": {
-            "a": "True",
-            "b": "False"
+            "a": "أساليب تعليمية مبتكرة.",
+            "b": "تقنيات خفية تُستخدم لإبقاء الطفل مدمناً على اللعب.",
+            "c": "أدوات لتقليل وقت اللعب.",
+            "d": "وسائل لتشجيع التعاون بين اللاعبين."
           },
           "answer": "b",
-          "explanation": "False. Loot boxes are paid, chance-based rewards (similar to gambling) in games."
+          "explanation": "الأنماط المظلمة (Dark Patterns) هي حيل تصميمية خفية تهدف إلى إطالة وقت اللعب وإدمان اللعبة."
         },
         {
           "id": 19,
-          "question": "[True / False] True or False: GANs stands for Generative Adversarial Networks.",
+          "question": "[اختر الإجابة الصحيحة] ما دور المُولِّد (Generator) في شبكات الخصومة التوليدية (GANs)؟",
           "code": "",
           "options": {
-            "a": "True",
-            "b": "False"
+            "a": "اكتشاف البيانات المزيفة.",
+            "b": "إنشاء بيانات مزيفة ومحاولة جعلها تبدو حقيقية.",
+            "c": "تحليل مقاطع الفيديو فقط.",
+            "d": "حذف الملفات المشبوهة."
           },
-          "answer": "a",
-          "explanation": "True. GANs stands for Generative Adversarial Networks."
+          "answer": "b",
+          "explanation": "في شبكات GANs يقوم المُولِّد (Generator) بإنشاء محتوى مزيف ومحاولة جعله يبدو حقيقياً، بينما يقوم المُمَيِّز (Discriminator) بفحصه."
         },
         {
           "id": 20,
-          "question": "[True / False] True or False: Deepfake detection tools do not use artificial intelligence in their work.",
+          "question": "[اختر الإجابة الصحيحة] أي من الأدوات التالية تُستخدم لاكتشاف التزييف العميق (Deepfakes)؟",
           "code": "",
           "options": {
-            "a": "True",
-            "b": "False"
+            "a": "Microsoft Word",
+            "b": "Deepware Scanner",
+            "c": "Google Maps",
+            "d": "الآلة الحاسبة (Calculator)"
           },
           "answer": "b",
-          "explanation": "False. Deepfake detection tools use AI to spot unnatural changes."
+          "explanation": "تُعد أداة Deepware Scanner من أدوات الذكاء الاصطناعي المتخصصة في فحص واكتشاف التزييف العميق."
         }
       ]
     },
     {
       "modelId": 5,
-      "title": "Model Exam 5",
-      "subtitle": "Comprehensive ICT, Python & AI — Set E",
+      "language": "ar",
+      "title": "النموذج الثاني (باللغة العربية)",
+      "subtitle": "مراجعة شاملة لمنهج تكنولوجيا المعلومات والبرمجة والذكاء الاصطناعي — المجموعة (ب)",
       "questions": [
         {
           "id": 1,
-          "question": "[True / False] True or False: Designing an algorithm means creating specific and ordered steps to solve a problem.",
+          "question": "[صح أم خطأ] يساعدنا التعرف على الأنماط (Pattern Recognition) في اكتشاف أوجه التشابه بين المشكلات المختلفة لتسهيل حلها.",
           "code": "",
           "options": {
-            "a": "True",
-            "b": "False"
+            "a": "صح",
+            "b": "خطأ"
           },
           "answer": "a",
-          "explanation": "True. Algorithm design creates ordered steps to solve a problem."
+          "explanation": "صح؛ التعرف على الأنماط يحدد أوجه التشابه والتكرار بين المشكلات لتسريع إيجاد الحلول."
         },
         {
           "id": 2,
-          "question": "[Complete the Sentence] Complete the sentence: A set of logically ordered steps used to solve a specific problem is called an ________.",
+          "question": "[أكمل الجملة] تُسمى عملية تقسيم المشكلة الكبيرة إلى أجزاء صغيرة يسهل حلها بـ ________ المشكلة.",
           "code": "",
           "options": {
-            "a": "algorithm",
-            "b": "array",
-            "c": "attribute",
-            "d": "argument"
+            "a": "تحليل / تجزئة (Decomposition)",
+            "b": "تجريد (Abstraction)",
+            "c": "تنبؤ (Prediction)",
+            "d": "ترجمة (Compilation)"
           },
           "answer": "a",
-          "explanation": "An algorithm is a set of ordered and logical steps to solve a specific problem."
+          "explanation": "تجزئة المشكلة (Decomposition) تعني تقسيم المشكلة المعقدة إلى مشكلات فرعية أصغر وأسهل."
         },
         {
           "id": 3,
-          "question": "[Code Tracing] What is the correct output of the following Python code?",
-          "code": "num = 50\nif num % 2 == 0:\n    print(\"Even\")\nelse:\n    print(\"Odd\")",
+          "question": "[اختر الإجابة الصحيحة] في الجملة البرمجية if num % 2 == 0، ماذا يمثل الرمز % رياضياً؟",
+          "code": "",
           "options": {
-            "a": "Odd",
-            "b": "Even",
-            "c": "Program error",
-            "d": "Prints nothing"
+            "a": "النسبة المئوية",
+            "b": "القسمة المطولة",
+            "c": "باقي القسمة",
+            "d": "الضرب المتكرر"
           },
-          "answer": "b",
-          "explanation": "50 is divisible by 2 with remainder 0, so it prints Even."
+          "answer": "c",
+          "explanation": "المعامل % (Modulo) يعطي باقي عملية القسمة الصحيحة."
         },
         {
           "id": 4,
-          "question": "[True / False] True or False: To repeat the execution of a block of code a specific number of times, the for loop is used.",
+          "question": "[صح أم خطأ] يُستخدم الشكل البيضاوي في خرائط التدفق (Flowcharts) لتمثيل عمليات الإدخال والإخراج.",
           "code": "",
           "options": {
-            "a": "True",
-            "b": "False"
+            "a": "صح",
+            "b": "خطأ"
           },
-          "answer": "a",
-          "explanation": "True. A for loop repeats statements a set number of times or over a sequence."
+          "answer": "b",
+          "explanation": "خطأ؛ الشكل البيضاوي يمثل البداية والنهاية (Start/End)، بينما يمثل متوازي الأضلاع عمليات الإدخال والإخراج."
         },
         {
           "id": 5,
-          "question": "[Scientific Term] Which term matches this description? 'A type of Artificial Intelligence that enables computers to learn from data.'",
+          "question": "[اختر الإجابة الصحيحة] ما الفرق الجوهري بين البرمجة التقليدية وتعلم الآلة (Machine Learning)؟",
           "code": "",
           "options": {
-            "a": "Machine Learning",
-            "b": "Sorting Algorithm",
-            "c": "Index",
-            "d": "List"
+            "a": "البرمجة التقليدية أسرع في التنفيذ دائماً.",
+            "b": "تعلم الآلة يتطلب كتابة أوامر برمجية أكثر.",
+            "c": "البرمجة التقليدية تعتمد على أوامر وقواعد ثابتة، بينما تعلم الآلة يتعلم الأنماط من البيانات.",
+            "d": "تعلم الآلة لا يحتاج إلى بيانات."
           },
-          "answer": "a",
-          "explanation": "Machine Learning enables computers to learn patterns from data."
+          "answer": "c",
+          "explanation": "البرمجة التقليدية تنفذ قواعد ثابتة يكتبها المبرمج، أما تعلم الآلة فيستنتج القواعد والأنماط من البيانات."
         },
         {
           "id": 6,
-          "question": "[Multiple Choice] Which of the following is a String?",
-          "code": "",
+          "question": "[تتبع الكود] ما مخرجات كود بايثون التالي؟",
+          "code": "print(\"h\" in \"hello\")",
           "options": {
-            "a": "[1, 2, 3]",
-            "b": "\"Hello\"",
-            "c": "{1, 2, 3}",
-            "d": "(1, 2, 3)"
+            "a": "True",
+            "b": "False",
+            "c": "h",
+            "d": "خطأ برمجي"
           },
-          "answer": "b",
-          "explanation": "\"Hello\" enclosed in quotation marks is a String."
+          "answer": "a",
+          "explanation": "الحرف \"h\" موجود داخل السلسلة النصية \"hello\"، لذلك تكون نتيجة معامل العضوية in هي True."
         },
         {
           "id": 7,
-          "question": "[True / False] True or False: Negative numbers can be used to access characters from the end of a string.",
+          "question": "[أكمل الجملة] الفهرس الموجب (Positive Index) لأول حرف في السلسلة النصية (String) في بايثون هو ________.",
           "code": "",
           "options": {
-            "a": "True",
-            "b": "False"
+            "a": "0",
+            "b": "1",
+            "c": "-1",
+            "d": "len"
           },
           "answer": "a",
-          "explanation": "True. Negative indexing accesses elements starting from the end (-1 is the last character)."
+          "explanation": "يبدأ الترقيم (الفهرسة) في بايثون دائماً من الرقم 0 لأول عنصر أو حرف."
         },
         {
           "id": 8,
-          "question": "[Code Tracing] What is the output of the following Python code?",
-          "code": "print(len([1, 2, 3, 4]))",
+          "question": "[تتبع الكود] ما مخرجات كود بايثون التالي؟",
+          "code": "numbers = [10, 20, 30, 40]\nprint(numbers[2])",
           "options": {
-            "a": "3",
-            "b": "4",
-            "c": "5",
-            "d": "Error"
+            "a": "10",
+            "b": "20",
+            "c": "30",
+            "d": "40"
           },
-          "answer": "b",
-          "explanation": "The list has 4 elements, so len() returns 4."
+          "answer": "c",
+          "explanation": "الفهرس 0 هو 10، والفهرس 1 هو 20، والفهرس 2 هو 30."
         },
         {
           "id": 9,
-          "question": "[Scientific Term] Which term matches this description? 'A mutable data structure whose elements can be added, removed, or changed.'",
+          "question": "[اختر الإجابة الصحيحة] أي دالة تُستخدم لإضافة عنصر جديد إلى نهاية القائمة (List) في بايثون؟",
           "code": "",
           "options": {
-            "a": "List",
-            "b": "String",
-            "c": "Condition",
-            "d": "Comment"
+            "a": "add()",
+            "b": "append()",
+            "c": "insert()",
+            "d": "push()"
           },
-          "answer": "a",
-          "explanation": "A List in Python is mutable and ordered."
+          "answer": "b",
+          "explanation": "الدالة append() تضيف العنصر الجديد في نهاية القائمة مباشرة."
         },
         {
           "id": 10,
-          "question": "[Complete the Sentence] Complete the sentence: The keywords try and except are used to handle errors and prevent the program from ________ when an error occurs.",
+          "question": "[اختر الإجابة الصحيحة] ما الفرق بين print و return داخل الدالة؟",
           "code": "",
           "options": {
-            "a": "stopping",
-            "b": "printing",
-            "c": "saving",
-            "d": "indexing"
+            "a": "print تعرض القيمة على الشاشة فقط، بينما return تُعيد القيمة بحيث يمكن تخزينها في متغير أو استخدامها لاحقاً.",
+            "b": "print أسرع من return.",
+            "c": "لا يوجد أي فرق بينهما.",
+            "d": "return تعرض القيمة على الشاشة فقط."
           },
           "answer": "a",
-          "explanation": "try and except handle runtime errors so the program does not crash or stop abruptly."
+          "explanation": "الأمر return يُرجع القيمة إلى مكان استدعاء الدالة للاستفادة منها برمجياً، أما print فيطبعها على الشاشة فقط."
         },
         {
           "id": 11,
-          "question": "[True / False] True or False: Division by zero in Python produces a ZeroDivisionError.",
+          "question": "[صح أم خطأ] الدالة التي تستخدم print() فقط لعرض النتيجة تُعيد تلك النتيجة بحيث يمكن تخزينها في متغير.",
           "code": "",
           "options": {
-            "a": "True",
-            "b": "False"
+            "a": "صح",
+            "b": "خطأ"
           },
-          "answer": "a",
-          "explanation": "True. Dividing by zero raises ZeroDivisionError."
+          "answer": "b",
+          "explanation": "خطأ؛ الدالة التي لا تحتوي على return تُعيد القيمة None ولا يمكن تخزين ناتجها الفعلي في متغير."
         },
         {
           "id": 12,
-          "question": "[Code Tracing] In the following code, what message appears if the user enters \"abc\"?",
-          "code": "try:\n    age = int(input(\"Enter age: \"))\n    print(\"Next year: \", age + 1)\nexcept ValueError:\n    print(\"Please enter a valid number!\")\nexcept:\n    print(\"Unknown error!\")",
+          "question": "[اختر الإجابة الصحيحة] ما الهدف الرئيسي من استخدام جملتي try و except في بايثون؟",
+          "code": "",
           "options": {
-            "a": "Next year: abc1",
-            "b": "Unknown error!",
-            "c": "Please enter a valid number!",
-            "d": "The program stops without a message."
+            "a": "تسريع تنفيذ البرنامج.",
+            "b": "منع توقف البرنامج فجأة عند حدوث خطأ وعرض رسالة مناسبة للمستخدم.",
+            "c": "إنشاء متغيرات جديدة.",
+            "d": "تكرار تنفيذ الكود عدة مرات."
           },
-          "answer": "c",
-          "explanation": "int(\"abc\") raises ValueError, which matches except ValueError: and prints \"Please enter a valid number!\"."
+          "answer": "b",
+          "explanation": "تُستخدم try و except لاصطياد الأخطاء أثناء التشغيل ومنع انهيار البرنامج مع عرض رسالة توضيحية."
         },
         {
           "id": 13,
-          "question": "[Multiple Choice] What is the correct definition of an Artificial Intelligence (Machine Learning) model?",
-          "code": "",
+          "question": "[تتبع الكود] ما الناتج المتوقع لتنفيذ الكود التالي؟",
+          "code": "try:\n    num = int(\"50\")\n    print(num * 2)\nexcept ValueError:\n    print(\"Wrong input!\")",
           "options": {
-            "a": "A program that always gives the same result.",
-            "b": "A set of fixed commands.",
-            "c": "A system that learns from data and uses what it has learned to predict new results.",
-            "d": "An electronic calculator."
+            "a": "Wrong input!",
+            "b": "50",
+            "c": "100",
+            "d": "يحدث خطأ ويتوقف البرنامج."
           },
           "answer": "c",
-          "explanation": "An ML/AI model learns from data and uses what it learned to predict new outcomes."
+          "explanation": "تم تحويل النص \"50\" إلى العدد الصحيح 50 بنجاح، ثم طباعة 50 * 2 وهي 100."
         },
         {
           "id": 14,
-          "question": "[Multiple Choice] Which of the following examples represents an Artificial Intelligence model?",
+          "question": "[اختر الإجابة الصحيحة] في معادلة التنبؤ الخطي y = w × x + b، ماذا يمثل الرمز y؟",
           "code": "",
           "options": {
-            "a": "A program that prints Hello World.",
-            "b": "A simple calculator.",
-            "c": "A system that predicts a student's grades based on study hours.",
-            "d": "A program that adds two matrices."
+            "a": "عدد ساعات المذاكرة.",
+            "b": "الدرجة المتوقعة (المخرجات).",
+            "c": "القيمة الثابتة.",
+            "d": "حجم التأثير."
           },
-          "answer": "c",
-          "explanation": "Predicting grades from study hours based on data is an AI prediction example."
+          "answer": "b",
+          "explanation": "يمثل y المخرجات أو القيمة المتوقعة، بينما x المدخلات، و w الوزن، و b الثابت."
         },
         {
           "id": 15,
-          "question": "[Multiple Choice] If we want to modify the model so that every hour of study is worth 8 marks and the base grade is 20, what is the correct equation?",
+          "question": "[اختر الإجابة الصحيحة] ماذا تعني القيمة w = 10 في النموذج الخطي y = 10x + 40؟",
           "code": "",
           "options": {
-            "a": "y = 20x + 8",
-            "b": "y = 8 + 20x",
-            "c": "y = 8x + 20",
-            "d": "y = 28x"
+            "a": "يبدأ الطالب بـ 10 درجات.",
+            "b": "كل ساعة مذاكرة إضافية تزيد الدرجة بمقدار 10 درجات.",
+            "c": "الطالب يذاكر لمدة 10 ساعات.",
+            "d": "الدرجة النهائية هي 10."
           },
-          "answer": "c",
-          "explanation": "With w = 8 and b = 20 in y = w*x + b, the equation is y = 8x + 20."
+          "answer": "b",
+          "explanation": "يمثل الوزن w = 10 مقدار التغير في النتيجة (10 درجات) مقابل كل وحدة زيادة في المدخلات (ساعة مذاكرة)."
         },
         {
           "id": 16,
-          "question": "[Complete the Sentence] Complete the sentence: AI prediction estimates an unknown value using previous data and identifying a ________.",
+          "question": "[اختر الإجابة الصحيحة] ما المقصود بقاعدة «المصادر الثلاثة» عند استخدام الذكاء الاصطناعي؟",
           "code": "",
           "options": {
-            "a": "pattern",
-            "b": "password",
-            "c": "bracket",
-            "d": "syntax"
+            "a": "الاعتماد على الذكاء الاصطناعي وحده كمصدر أساسي.",
+            "b": "التحقق من صحة المعلومة عبر ثلاثة مصادر مختلفة (الذكاء الاصطناعي، محرك بحث، كتاب أو خبير).",
+            "c": "مشاركة البيانات الشخصية مع ثلاثة تطبيقات.",
+            "d": "استخدام ثلاث كلمات مرور لكل تطبيق."
           },
-          "answer": "a",
-          "explanation": "AI prediction estimates an unknown value from past data and a recurring pattern."
+          "answer": "b",
+          "explanation": "قاعدة المصادر الثلاثة تعني عدم الاكتفاء بإجابة الذكاء الاصطناعي ومراجعتها عبر محرك بحث ومصدر موثوق كالكتب أو الخبراء."
         },
         {
           "id": 17,
-          "question": "[True / False] True or False: You can share your full name and home address with artificial intelligence applications without concern.",
+          "question": "[اختر الإجابة الصحيحة] ما الغرض من التصريح باستخدامك للذكاء الاصطناعي في أبحاثك أو كتاباتك المدرسية؟",
           "code": "",
           "options": {
-            "a": "True",
-            "b": "False"
+            "a": "تجنب الانتحال العلمي (Plagiarism) والحفاظ على الأمانة الأكاديمية.",
+            "b": "إظهار أنك تعتمد كلياً على الذكاء الاصطناعي.",
+            "c": "الحصول على درجات إضافية في الامتحان.",
+            "d": "لأن تطبيقات الذكاء الاصطناعي تشترط ذلك دائماً."
           },
-          "answer": "b",
-          "explanation": "False. Personal data such as full name and home address should not be shared with AI apps."
+          "answer": "a",
+          "explanation": "الإشارة إلى الاستعانة بالذكاء الاصطناعي في المراجع أو الهوامش تحمي من السرقة العلمية وتحافظ على الأمانة الأكاديمية."
         },
         {
           "id": 18,
-          "question": "[True / False] True or False: Parental-control tools such as Family Link and Screen Time are used to increase playing time.",
+          "question": "[اختر الإجابة الصحيحة] أي مما يلي يُعد من فوائد الألعاب الاستراتيجية (Strategy Games)؟",
           "code": "",
           "options": {
-            "a": "True",
-            "b": "False"
+            "a": "زيادة العزلة الاجتماعية.",
+            "b": "تعليم الطفل التخطيط والتفكير وابتكار خطط بديلة.",
+            "c": "تضييع الوقت فقط.",
+            "d": "التحريض على العنف."
           },
           "answer": "b",
-          "explanation": "False. Parental-control tools help limit/control playing time, not increase it."
+          "explanation": "الألعاب الاستراتيجية تنمي مهارات التفكير المنطقي والتخطيط ووضع البدائل."
         },
         {
           "id": 19,
-          "question": "[True / False] True or False: GANs consist of only one part: the Generator.",
+          "question": "[صح أم خطأ] يقوم المُمَيِّز (Discriminator) في شبكات GANs بمحاولة اكتشاف ما إذا كانت البيانات حقيقية أم مزيفة.",
           "code": "",
           "options": {
-            "a": "True",
-            "b": "False"
+            "a": "صح",
+            "b": "خطأ"
           },
-          "answer": "b",
-          "explanation": "False. GANs consist of two competing parts: the Generator and the Discriminator."
+          "answer": "a",
+          "explanation": "صح؛ المُمَيِّز يعمل كحكم يفحص العينات لتحديد ما إذا كانت حقيقية أم من صنع المُولِّد."
         },
         {
           "id": 20,
-          "question": "[True / False] True or False: The Generator in GANs tries to detect whether the data is real or fake.",
+          "question": "[اختر الإجابة الصحيحة] أي من العلامات التالية قد تشير إلى أن مقطع الفيديو مزيف (Deepfake)؟",
           "code": "",
           "options": {
-            "a": "True",
-            "b": "False"
+            "a": "حركة العين والرمش بشكل طبيعي.",
+            "b": "تناسق الإضاءة والظلال في كل أجزاء المشهد.",
+            "c": "عدم رمش الأشخاص بشكل طبيعي أو الرمش ببطء شديد.",
+            "d": "وضوح الصوت وتطابقه مع الصورة."
+          },
+          "answer": "c",
+          "explanation": "من أبرز علامات الفيديوهات المزيفة غياب الرمش الطبيعي للعينين أو بطؤه بشكل غير مألوف."
+        }
+      ]
+    },
+    {
+      "modelId": 6,
+      "language": "ar",
+      "title": "النموذج الثالث (باللغة العربية)",
+      "subtitle": "مراجعة شاملة لمنهج تكنولوجيا المعلومات والبرمجة والذكاء الاصطناعي — المجموعة (ج)",
+      "questions": [
+        {
+          "id": 1,
+          "question": "[اختر الإجابة الصحيحة] ما المصطلح العلمي الذي يطلق على التركيز على المعلومات المهمة واستبعاد التفاصيل غير الضرورية؟",
+          "code": "",
+          "options": {
+            "a": "الخوارزمية (Algorithm)",
+            "b": "تحليل المشكلة (Problem Analysis)",
+            "c": "التعرف على الأنماط (Pattern Recognition)",
+            "d": "التجريد (Abstraction)"
+          },
+          "answer": "d",
+          "explanation": "التجريد (Abstraction) هو مهارة استخلاص التفاصيل الجوهرية وتجاهل التفاصيل غير المؤثرة."
+        },
+        {
+          "id": 2,
+          "question": "[صح أم خطأ] التفكير الحسابي مهارة تقتصر على مبرمجي الحاسوب فقط ولا يمكن استخدامها في الحياة اليومية.",
+          "code": "",
+          "options": {
+            "a": "صح",
+            "b": "خطأ"
           },
           "answer": "b",
-          "explanation": "False. The Generator creates fake data, while the Discriminator judges whether it is real or fake."
+          "explanation": "خطأ؛ التفكير الحسابي مهارة حياتية وعلمية مفيدة في تنظيم وحل مشكلات الحياة اليومية والبرمجة معاً."
+        },
+        {
+          "id": 3,
+          "question": "[صح أم خطأ] في خرائط التدفق (Flowcharts)، يمثل المستطيل العمليات الحسابية أو الخطوات التنفيذية الثابتة.",
+          "code": "",
+          "options": {
+            "a": "صح",
+            "b": "خطأ"
+          },
+          "answer": "a",
+          "explanation": "صح؛ المستطيل يُستخدم لتمثيل أي عملية معالجة أو معادلة حسابية."
+        },
+        {
+          "id": 4,
+          "question": "[صح أم خطأ] الخوارزمية التي تعتمد على فحص عناصر القائمة للعثور على عنصر محدد تُسمى خوارزمية الترتيب.",
+          "code": "",
+          "options": {
+            "a": "صح",
+            "b": "خطأ"
+          },
+          "answer": "b",
+          "explanation": "خطأ؛ البحث عن عنصر محدد هو وظيفة خوارزمية البحث (Search Algorithm)، أما الترتيب فينظم العناصر."
+        },
+        {
+          "id": 5,
+          "question": "[صح أم خطأ] يُعد التعلم المعزز (Reinforcement Learning) أحد أنواع التعلم في مجال الذكاء الاصطناعي.",
+          "code": "",
+          "options": {
+            "a": "صح",
+            "b": "خطأ"
+          },
+          "answer": "a",
+          "explanation": "صح؛ التعلم المعزز من أساليب تعلم الآلة حيث يتعلم النموذج عبر التجربة والمكافأة والعقوبة."
+        },
+        {
+          "id": 6,
+          "question": "[تتبع الكود] ما مخرجات كود بايثون التالي؟",
+          "code": "txt = \"Python\"\nprint(txt[1])",
+          "options": {
+            "a": "P",
+            "b": "y",
+            "c": "Python",
+            "d": "N"
+          },
+          "answer": "b",
+          "explanation": "في الكلمة \"Python\"، الحرف ذو الفهرس 0 هو 'P' والحرف ذو الفهرس 1 هو 'y'."
+        },
+        {
+          "id": 7,
+          "question": "[أكمل الجملة] الفهرس السالب (Negative Index) المستخدم للوصول إلى آخر حرف في السلسلة النصية في بايثون هو ________.",
+          "code": "",
+          "options": {
+            "a": "-1",
+            "b": "0",
+            "c": "1",
+            "d": "-2"
+          },
+          "answer": "a",
+          "explanation": "الفهرس -1 يشير دائماً إلى العنصر أو الحرف الأخير في بايثون."
+        },
+        {
+          "id": 8,
+          "question": "[اختر الإجابة الصحيحة] أي من الجمل البرمجية التالية تُنشئ قائمة (List) بشكل صحيح في بايثون؟",
+          "code": "",
+          "options": {
+            "a": "names = (\"Ahmed\", \"Ali\")",
+            "b": "names = [\"Ahmed\", \"Ali\"]",
+            "c": "names = {\"Ahmed\", \"Ali\"}",
+            "d": "names = <\"Ahmed\", \"Ali\">"
+          },
+          "answer": "b",
+          "explanation": "تُنشأ القوائم (Lists) في لغة بايثون باستخدام الأقواس المربعة [ ]."
+        },
+        {
+          "id": 9,
+          "question": "[أكمل الجملة] القائمة (List) في بايثون تُعد ________، مما يعني أنه يمكن إضافة عناصر إليها أو حذفها أو تعديلها.",
+          "code": "",
+          "options": {
+            "a": "قابلة للتعديل (Mutable)",
+            "b": "غير قابلة للتعديل (Immutable)",
+            "c": "ثابتة (Constant)",
+            "d": "مخفية (Hidden)"
+          },
+          "answer": "a",
+          "explanation": "القائمة (List) بنية بيانات قابلة للتعديل (Mutable) بعد إنشائها."
+        },
+        {
+          "id": 10,
+          "question": "[اختر الإجابة الصحيحة] أي من العبارات التالية يمثل الفائدة الرئيسية لاستخدام الدوال ذات المعاملات (Functions with Parameters)؟",
+          "code": "",
+          "options": {
+            "a": "زيادة عدد أسطر الكود في البرنامج.",
+            "b": "إنشاء متغيرات عامة فقط.",
+            "c": "تجنب تكرار الكود وتنظيم البرنامج وإمكانية إعادة استخدامه.",
+            "d": "الاستغناء التام عن استخدام المتغيرات."
+          },
+          "answer": "c",
+          "explanation": "الدوال تساعد على تقسيم البرنامج وتنظيمه ومنع تكرار نفس الكود وإعادة استخدامه بسهولة."
+        },
+        {
+          "id": 11,
+          "question": "[صح أم خطأ] المعاملات (Parameters) هي القيم التي تُعيدها الدالة بعد الانتهاء من تنفيذها.",
+          "code": "",
+          "options": {
+            "a": "صح",
+            "b": "خطأ"
+          },
+          "answer": "b",
+          "explanation": "خطأ؛ المعاملات (Parameters) هي أسماء المتغيرات في تعريف الدالة، أما القيم المُعادة فتُرجعها جملة return."
+        },
+        {
+          "id": 12,
+          "question": "[تتبع الكود] ما الناتج المتوقع لتنفيذ الكود التالي؟",
+          "code": "try:\n    result = 10 / 0\n    print(result)\nexcept:\n    print(\"Cannot divide!\")",
+          "options": {
+            "a": "Cannot divide!",
+            "b": "0",
+            "c": "result = 10",
+            "d": "يحدث خطأ ويتوقف البرنامج."
+          },
+          "answer": "a",
+          "explanation": "قسمة 10 على 0 تسبب استثناءً فينتقل التنفيذ إلى كتلة except ويطبع \"Cannot divide!\"."
+        },
+        {
+          "id": 13,
+          "question": "[اختر الإجابة الصحيحة] ما وظيفة الأمر break في كود يجمع بين حلقة while وجملة try؟",
+          "code": "",
+          "options": {
+            "a": "إيقاف البرنامج بالكامل.",
+            "b": "الانتقال إلى جملة except.",
+            "c": "الخروج من حلقة while بمجرد إدخال بيانات صحيحة بنجاح.",
+            "d": "إعادة تكرار الحلقة من البداية."
+          },
+          "answer": "c",
+          "explanation": "يُنهي الأمر break حلقة التكرار while فور نجاح عملية الإدخال دون أخطاء."
+        },
+        {
+          "id": 14,
+          "question": "[اختر الإجابة الصحيحة] ما المقصود بالنمط (Pattern) في سياق الذكاء الاصطناعي؟",
+          "code": "",
+          "options": {
+            "a": "تصميم جذاب لواجهة البرنامج.",
+            "b": "قاعدة أو علاقة متكررة داخل البيانات.",
+            "c": "لغة برمجة جديدة.",
+            "d": "نوع من أنواع الملفات."
+          },
+          "answer": "b",
+          "explanation": "النمط في الذكاء الاصطناعي هو علاقة أو قاعدة متكررة يكتشفها النموذج داخل البيانات."
+        },
+        {
+          "id": 15,
+          "question": "[اختر الإجابة الصحيحة] في المعادلة y = 10x + 40، ما الدرجة المتوقعة عندما تكون x = 0؟",
+          "code": "",
+          "options": {
+            "a": "0",
+            "b": "10",
+            "c": "40",
+            "d": "50"
+          },
+          "answer": "c",
+          "explanation": "بالتعويض عن x = 0: y = 10(0) + 40 = 40."
+        },
+        {
+          "id": 16,
+          "question": "[اختر الإجابة الصحيحة] ما الخطر الرئيسي لمشاركة الصور الشخصية مع تطبيقات ذكاء اصطناعي غير موثوقة؟",
+          "code": "",
+          "options": {
+            "a": "فقدان جودة الصورة.",
+            "b": "احتمالية إساءة استخدامها أو نشرها دون إذنك.",
+            "c": "عدم القدرة على تعديلها لاحقاً.",
+            "d": "زيادة المساحة التخزينية على الجهاز."
+          },
+          "answer": "b",
+          "explanation": "رفع الصور الشخصية على تطبيقات غير موثوقة يعرضها لخطر الاستغلال أو التزييف أو النشر دون إذن."
+        },
+        {
+          "id": 17,
+          "question": "[اختر الإجابة الصحيحة] ما دور أدوات الرقابة الأبوية مثل Family Link و Screen Time؟",
+          "code": "",
+          "options": {
+            "a": "زيادة وقت اللعب.",
+            "b": "تحديد وقت اللعب وإغلاق اللعبة تلقائياً عند انتهاء الوقت المحدد.",
+            "c": "السماح باللعب دون قيود.",
+            "d": "مشاركة كلمات المرور مع الأصدقاء."
+          },
+          "answer": "b",
+          "explanation": "تساعد أدوات الرقابة الأبوية في تنظيم وقت استخدام الشاشات وإغلاق الألعاب عند انتهاء المدة المحددة."
+        },
+        {
+          "id": 18,
+          "question": "[اختر الإجابة الصحيحة] أي مما يلي يُعد من فوائد الألعاب الجماعية غير العنيفة (Non-violent Multiplayer Games)؟",
+          "code": "",
+          "options": {
+            "a": "تعزيز التعاون والتواصل الإيجابي بين اللاعبين.",
+            "b": "زيادة العزلة الاجتماعية.",
+            "c": "التحريض على العنف.",
+            "d": "تضييع الوقت فقط."
+          },
+          "answer": "a",
+          "explanation": "الألعاب الجماعية التعاونية وغير العنيفة تشجع العمل الجماعي والتواصل الفعال بين اللاعبين."
+        },
+        {
+          "id": 19,
+          "question": "[اختر الإجابة الصحيحة] ما المقصود بالتزييف العميق (Deepfake)؟",
+          "code": "",
+          "options": {
+            "a": "تقنية لتخزين البيانات بشكل آمن.",
+            "b": "استخدام الذكاء الاصطناعي لإنشاء صور أو مقاطع فيديو أو أصوات مزيفة تبدو حقيقية للغاية.",
+            "c": "برنامج لمكافحة الفيروسات.",
+            "d": "تقنية لتسريع الإنترنت."
+          },
+          "answer": "b",
+          "explanation": "التزييف العميق يعتمد على الذكاء الاصطناعي لتوليد وسائط مزيفة (صوت/صورة/فيديو) تحاكي الواقع بدقة عالية."
+        },
+        {
+          "id": 20,
+          "question": "[اختر الإجابة الصحيحة] أي من العلامات التالية قد تدل على أن مقطع الفيديو مزيف؟",
+          "code": "",
+          "options": {
+            "a": "تطابق الصوت مع حركة الشفاه.",
+            "b": "عدم تطابق الصوت مع حركة الشفاه.",
+            "c": "حركة العين الطبيعية.",
+            "d": "تناسق الإضاءة."
+          },
+          "answer": "b",
+          "explanation": "عدم تزامن الصوت مع حركة الشفاه يُعد من المؤشرات الواضحة على تزييف الفيديو."
         }
       ]
     }
