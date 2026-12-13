@@ -1,0 +1,2144 @@
+{
+  "gradeId": "sec-2",
+  "gradeName": "Secondary 2",
+  "subject": "Programming and Artificial Intelligence",
+  "defaultDurationMinutes": 30,
+  "models": [
+    {
+      "modelId": 1,
+      "title": "Model Exam 1 (English) - Unit 1",
+      "subtitle": "IT Development, Social Transformation & AI",
+      "questions": [
+        {
+          "id": 1,
+          "question": "Which option lists the stages of Information Technology (IT) development in the correct chronological order?",
+          "code": "",
+          "options": {
+            "a": "Birth of the computer -> Rise of smartphones -> Commercialization of the Internet -> Spread of cloud computing",
+            "b": "Birth of the computer -> Commercialization of the Internet -> Rise of smartphones -> Spread of cloud computing",
+            "c": "Commercialization of the Internet -> Birth of the computer -> Spread of cloud computing -> Rise of smartphones",
+            "d": "Rise of smartphones -> Birth of the computer -> Commercialization of the Internet -> Spread of cloud computing"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) Computers were invented first, followed by the commercialization of the Internet in the 1990s, the rise of smartphones in the late 2000s, and the widespread adoption of cloud computing."
+        },
+        {
+          "id": 2,
+          "question": "What is the key difference between Edge Computing and Cloud Computing?",
+          "code": "",
+          "options": {
+            "a": "Edge computing uses remote servers in data centers, while cloud computing processes data on the local device",
+            "b": "Edge computing processes data instantly on the device itself, while cloud computing relies on remote servers in a real place",
+            "c": "Edge computing requires high-speed internet at all times, while cloud computing works offline",
+            "d": "There is no difference; both terms refer to local storage on smartphones"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) Edge computing processes data locally on the device itself (crucial for self-driving cars) to reduce latency, whereas cloud computing uses physical machines in remote data centers."
+        },
+        {
+          "id": 3,
+          "question": "Which emerging technology overlays digital elements or information onto real-world scenes without replacing the physical environment?",
+          "code": "",
+          "options": {
+            "a": "Virtual Reality (VR)",
+            "b": "Quantum Computing",
+            "c": "Augmented Reality (AR)",
+            "d": "Cloud Storage"
+          },
+          "answer": "c",
+          "explanation": "Answer: c) Augmented Reality (AR) adds digital layers to the real world, whereas Virtual Reality (VR) completely replaces the real world with a virtual environment."
+        },
+        {
+          "id": 4,
+          "question": "How does Virtual Reality (VR) differ from Augmented Reality (AR)?",
+          "code": "",
+          "options": {
+            "a": "VR immerses users completely inside a computer-generated virtual environment, replacing the real world",
+            "b": "VR only works on smartphones without headsets, while AR requires full-body suits",
+            "c": "VR adds small text labels to real-world camera views, while AR blocks out the real world",
+            "d": "VR is used exclusively for quantum calculations"
+          },
+          "answer": "a",
+          "explanation": "Answer: a) VR places the user inside a completely computer-generated virtual space, replacing the physical environment."
+        },
+        {
+          "id": 5,
+          "question": "What is the fundamental unit of information in Quantum Computing, and what property allows it to represent a combination of 0 and 1 simultaneously?",
+          "code": "",
+          "options": {
+            "a": "Classical bit / Binary logic",
+            "b": "Qubit / Superposition",
+            "c": "Byte / Entanglement",
+            "d": "Pixel / Cloud processing"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) A qubit uses the quantum mechanical principle of superposition to exist in a combination of 0 and 1 at the same time, unlike a classical bit which is strictly 0 or 1."
+        },
+        {
+          "id": 6,
+          "question": "Which statement is TRUE regarding Quantum Computing?",
+          "code": "",
+          "options": {
+            "a": "It will completely replace all traditional computers for everyday tasks like word processing",
+            "b": "It speeds up all types of calculations equally",
+            "c": "It dramatically speeds up specific complex computations using quantum mechanics, but is not a universal replacement for traditional computers",
+            "d": "It operates using classical bits that hold only one definite state at a time"
+          },
+          "answer": "c",
+          "explanation": "Answer: c) Quantum computing provides massive parallel processing for specific hard problems, but it does not speed up every type of calculation and will not universally replace classical computers."
+        },
+        {
+          "id": 7,
+          "question": "Why is Edge Computing critical for autonomous (self-driving) vehicles?",
+          "code": "",
+          "options": {
+            "a": "Because sending sensor data to the cloud and waiting for a response causes latency that could lead to accidents",
+            "b": "Because self-driving cars do not have any onboard processors",
+            "c": "Because cloud servers cannot store map data",
+            "d": "Because edge computing eliminates the need for cameras and sensors"
+          },
+          "answer": "a",
+          "explanation": "Answer: a) Self-driving cars must make split-second decisions on the spot; processing data locally (edge computing) avoids network delays."
+        },
+        {
+          "id": 8,
+          "question": "How does unrepresentative or biased training data affect an Artificial Intelligence (AI) system?",
+          "code": "",
+          "options": {
+            "a": "The AI automatically detects and removes all human prejudices from the data",
+            "b": "The AI learns patterns from the biased data and replicates or amplifies that discrimination in its automated decisions",
+            "c": "The AI refuses to make any predictions until the data is manually balanced",
+            "d": "Biased data only slows down the computer's processing speed without affecting accuracy"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) AI models learn from historical training data; if the data reflects past discriminatory tendencies or lacks diversity, the AI will reproduce those biases in its judgments."
+        },
+        {
+          "id": 9,
+          "question": "What does 'Algorithmic Transparency' or 'Explainable AI' primarily aim to achieve?",
+          "code": "",
+          "options": {
+            "a": "Making AI hardware physically transparent",
+            "b": "Ensuring humans can understand how and why an AI system reached a specific decision",
+            "c": "Hiding the source code of all AI applications from regulators",
+            "d": "Increasing the clock speed of quantum processors"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) Explainable AI addresses the 'black box' problem so that stakeholders can audit, trust, and verify the reasoning behind AI decisions."
+        },
+        {
+          "id": 10,
+          "question": "In the context of digital transformation, what is meant by the 'Digital Divide'?",
+          "code": "",
+          "options": {
+            "a": "The separation between frontend and backend web development",
+            "b": "The gap between individuals and communities who have access to modern IT and the Internet and those who do not",
+            "c": "The difference between AR and VR headsets",
+            "d": "Dividing a hard drive into multiple partitions"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) The digital divide refers to inequalities in access to, use of, or impact of information and communication technologies."
+        },
+        {
+          "id": 11,
+          "question": "Which scenario best illustrates the use of Internet of Things (IoT) combined with Cloud Computing?",
+          "code": "",
+          "options": {
+            "a": "Typing a document offline on a typewriter",
+            "b": "Smart home thermostats sending temperature data over the Internet to cloud servers for remote monitoring and automated control",
+            "c": "Calculating numbers using a pocket solar calculator",
+            "d": "Reading a printed newspaper at a cafe"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) IoT devices collect real-world data via sensors and transmit it over the Internet to cloud platforms for storage, analysis, and remote control."
+        },
+        {
+          "id": 12,
+          "question": "What is a major ethical concern associated with Generative AI technologies?",
+          "code": "",
+          "options": {
+            "a": "They cannot generate text or images",
+            "b": "Creation of deepfakes, misinformation, and potential copyright infringement on training materials",
+            "c": "They require quantum computers to run simple prompts",
+            "d": "They only work in offline environments"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) Generative AI raises ethical challenges including deepfakes, spread of misinformation, privacy concerns, and intellectual property rights."
+        },
+        {
+          "id": 13,
+          "question": "Compare a classical bit and a qubit: If a system has 3 classical bits versus 3 qubits, how do they differ in representing states?",
+          "code": "",
+          "options": {
+            "a": "3 classical bits hold one specific 3-bit state at a time, whereas 3 qubits can represent a superposition of all 8 states simultaneously",
+            "b": "3 classical bits can hold 8 states simultaneously, while 3 qubits hold only 1 state",
+            "c": "Both can hold only 3 states at any given moment",
+            "d": "Classical bits use quantum mechanics, while qubits use electrical voltage only"
+          },
+          "answer": "a",
+          "explanation": "Answer: a) Thanks to superposition, n qubits can represent a superposition of 2^n states simultaneously (2^3 = 8), enabling massive parallel processing."
+        },
+        {
+          "id": 14,
+          "question": "Which of the following is an example of Augmented Reality (AR) in daily life?",
+          "code": "",
+          "options": {
+            "a": "Using a smartphone camera app that displays virtual furniture inside your actual living room",
+            "b": "Wearing a fully enclosed headset to explore a fictional 3D planet",
+            "c": "Storing backup photos on Google Drive",
+            "d": "Sending an encrypted email via VPN"
+          },
+          "answer": "a",
+          "explanation": "Answer: a) Placing virtual furniture onto a live camera feed of your real room overlays digital objects onto the real world, which is AR."
+        },
+        {
+          "id": 15,
+          "question": "What does 'Society 5.0' (a super-smart society) envision regarding technology and humans?",
+          "code": "",
+          "options": {
+            "a": "Replacing all human workers with robots and banning human decision-making",
+            "b": "A human-centered society that balances economic advancement with the resolution of social problems by integrating cyberspace and physical space",
+            "c": "Returning to an agrarian society without computers",
+            "d": "Restricting Internet access exclusively to government institutions"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) Society 5.0 integrates cyber space (AI, IoT, Big Data) and physical space to solve social issues while keeping humans at the center."
+        },
+        {
+          "id": 16,
+          "question": "Why are Big Data and Machine Learning closely connected?",
+          "code": "",
+          "options": {
+            "a": "Machine learning algorithms require large volumes of diverse data to recognize patterns and improve prediction accuracy",
+            "b": "Big Data deletes machine learning models automatically",
+            "c": "Machine learning only works when there are fewer than 10 data records",
+            "d": "Big Data is a type of monitor used to display AI"
+          },
+          "answer": "a",
+          "explanation": "Answer: a) Machine learning models train on vast datasets (Big Data) to identify complex correlations and make accurate predictions."
+        },
+        {
+          "id": 17,
+          "question": "When a company adopts Cloud Computing instead of maintaining local on-premise servers, what is a primary advantage?",
+          "code": "",
+          "options": {
+            "a": "Complete immunity to all cyberattacks without needing passwords",
+            "b": "Scalability, on-demand resource access, and reduced upfront hardware maintenance costs",
+            "c": "Ability to run servers without electricity",
+            "d": "Guaranteed offline access without any network connection"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) Cloud computing allows organizations to scale computing resources up or down on demand and access services over the Internet."
+        },
+        {
+          "id": 18,
+          "question": "Essay-style MCQ: A healthcare startup builds an AI tool to diagnose skin diseases, but 95% of its training images came from light-skinned patients. What is the most likely outcome and how should it be resolved?",
+          "code": "",
+          "options": {
+            "a": "The tool will work equally well for everyone; no changes are needed",
+            "b": "The tool will have high error rates for darker-skinned patients due to training data bias; the dataset must be diversified to represent all skin tones",
+            "c": "The tool will fail only on light-skinned patients; reduce the training data to 10 images",
+            "d": "Switch from cloud computing to edge computing to fix the diagnostic accuracy"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) Unrepresentative training data leads to biased performance on underrepresented groups. Collecting diverse, representative datasets resolves this bias."
+        },
+        {
+          "id": 19,
+          "question": "Essay-style MCQ: Explain how autonomous driving, AR, and quantum computing each contribute differently to modern industry.",
+          "code": "",
+          "options": {
+            "a": "Autonomous driving uses sensors and AI for real-time navigation; AR overlays digital instructions onto physical workspaces; quantum computing solves complex optimization and molecular simulation problems",
+            "b": "All three are solely used for creating video games",
+            "c": "Autonomous driving replaces cloud servers; AR replaces quantum bits; quantum computing replaces web browsers",
+            "d": "Autonomous driving works without AI; AR blocks real vision; quantum computing is slower than calculators"
+          },
+          "answer": "a",
+          "explanation": "Answer: a) Each emerging technology has distinct strengths: real-time perception/control in autonomous vehicles, contextual digital overlays in AR, and high-complexity parallel computation in quantum computing."
+        },
+        {
+          "id": 20,
+          "question": "Essay-style MCQ: Why must human oversight ('human-in-the-loop') be maintained when deploying AI in critical fields like justice, hiring, or medicine?",
+          "code": "",
+          "options": {
+            "a": "Because AI systems run out of battery every 5 minutes",
+            "b": "Because AI can inherit historical biases, make errors in edge cases, and lacks moral accountability, requiring human judgment for fair and ethical outcomes",
+            "c": "Because computers cannot process numbers faster than humans",
+            "d": "Because laws forbid using computers in hospitals"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) AI lacks moral responsibility and can perpetuate data bias or misinterpret unusual cases, making human accountability essential in high-stakes decisions."
+        }
+      ]
+    },
+    {
+      "modelId": 2,
+      "title": "Model Exam 2 (English) - Unit 2",
+      "subtitle": "Information Security & Network Security Design",
+      "questions": [
+        {
+          "id": 1,
+          "question": "What are the three core pillars of Information Security known as the CIA Triad?",
+          "code": "",
+          "options": {
+            "a": "Confidentiality, Integrity, Availability",
+            "b": "Control, Internet, Authentication",
+            "c": "Cloud, Information, Access",
+            "d": "Cryptography, Identity, Authorization"
+          },
+          "answer": "a",
+          "explanation": "Answer: a) The CIA triad stands for Confidentiality (preventing unauthorized disclosure), Integrity (preventing unauthorized tampering), and Availability (ensuring uninterrupted access)."
+        },
+        {
+          "id": 2,
+          "question": "A cyberattack alters student grades inside a school database without authorization. Which pillar of information security is primarily violated?",
+          "code": "",
+          "options": {
+            "a": "Availability",
+            "b": "Integrity",
+            "c": "Confidentiality",
+            "d": "Scalability"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) Data tampering (unauthorized alteration of data) directly violates Integrity."
+        },
+        {
+          "id": 3,
+          "question": "A Distributed Denial of Service (DDoS) attack floods a bank's website with traffic, making it inaccessible to legitimate customers. Which security incident category is this?",
+          "code": "",
+          "options": {
+            "a": "Information Disclosure (Confidentiality breach)",
+            "b": "Data Tampering (Integrity breach)",
+            "c": "Service Disruption (Availability breach)",
+            "d": "Social Engineering"
+          },
+          "answer": "c",
+          "explanation": "Answer: c) Interrupting or making a service unavailable to users is a Service Disruption, impacting Availability."
+        },
+        {
+          "id": 4,
+          "question": "What is the three-letter abbreviation for the technology that creates an encrypted virtual private tunnel over the public Internet for safe communication?",
+          "code": "",
+          "options": {
+            "a": "DMZ",
+            "b": "VPN",
+            "c": "DNS",
+            "d": "URL"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) VPN (Virtual Private Network) establishes an encrypted tunnel over a public network to protect data in transit."
+        },
+        {
+          "id": 5,
+          "question": "What is the three-letter abbreviation for the isolated network area where public-facing servers (such as web and mail servers) are placed separately from the internal private network?",
+          "code": "",
+          "options": {
+            "a": "VPN",
+            "b": "CPU",
+            "c": "DMZ",
+            "d": "LAN"
+          },
+          "answer": "c",
+          "explanation": "Answer: c) DMZ (Demilitarized Zone) acts as a buffer zone separating external-facing servers from the sensitive internal network."
+        },
+        {
+          "id": 6,
+          "question": "What is the term for the security strategy of layering multiple independent security controls so that if one fails, others continue to protect the system?",
+          "code": "",
+          "options": {
+            "a": "Single Point of Failure",
+            "b": "Defense in Depth",
+            "c": "Heuristic Evaluation",
+            "d": "Open Access Policy"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) Defense in Depth uses multiple layers of security controls (e.g., firewalls, IDS, encryption, MFA) to protect assets."
+        },
+        {
+          "id": 7,
+          "question": "According to the Risk Evaluation formula in the curriculum, how is Risk Size determined?",
+          "code": "",
+          "options": {
+            "a": "Risk size = Impact + Likelihood",
+            "b": "Risk size = Impact × Likelihood",
+            "c": "Risk size = Impact ÷ Likelihood",
+            "d": "Risk size = Impact alone"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) Risk size = Impact × Likelihood (how much damage occurs if it happens multiplied by how probable it is)."
+        },
+        {
+          "id": 8,
+          "question": "In a Risk Evaluation Matrix, which risks should an organization prioritize and address FIRST?",
+          "code": "",
+          "options": {
+            "a": "Low impact and low likelihood",
+            "b": "High impact and high likelihood (Critical risks)",
+            "c": "Low impact and high likelihood",
+            "d": "High impact and very low likelihood"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) Risks with both high impact and high likelihood pose the most severe and immediate threat and must be addressed first."
+        },
+        {
+          "id": 9,
+          "question": "During Incident Response, what is the correct sequence of actions after detecting a malware infection?",
+          "code": "",
+          "options": {
+            "a": "Recovery -> Eradication -> Containment",
+            "b": "Containment (prevent spread) -> Eradication (remove root cause) -> Recovery (restore systems)",
+            "c": "Eradication -> Recovery -> Containment",
+            "d": "Ignore the infection and immediately format user devices without isolation"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) First contain the incident to prevent damage from spreading, then eradicate the cause (malware/vulnerability), and finally recover operations."
+        },
+        {
+          "id": 10,
+          "question": "What happens if an organization jumps straight to 'Recovery' before 'Eradication' during a security incident?",
+          "code": "",
+          "options": {
+            "a": "The system becomes permanently immune to future attacks",
+            "b": "The malware or exploited vulnerability remains in the system, and the same incident can happen again",
+            "c": "All lost files are automatically decrypted",
+            "d": "The firewall blocks all internal employees"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) If you recover before eradicating the root cause, the threat is still present and will re-infect or re-compromise the network."
+        },
+        {
+          "id": 11,
+          "question": "Which security principle operates on the motto 'Never trust, always verify', requiring strict identity verification for every user and device regardless of whether they are inside or outside the network?",
+          "code": "",
+          "options": {
+            "a": "Perimeter Trust",
+            "b": "Zero Trust",
+            "c": "Implicit Trust",
+            "d": "Anonymous Access"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) Zero Trust assumes no user or device is trustworthy by default and continuously verifies identity, device health, and least-privilege access."
+        },
+        {
+          "id": 12,
+          "question": "Which of the following is an example of Multi-Factor Authentication (MFA)?",
+          "code": "",
+          "options": {
+            "a": "Entering a password and then typing the same password again",
+            "b": "Entering a password (something you know) plus a one-time code sent to your phone (something you have)",
+            "c": "Using a username without any password",
+            "d": "Writing your PIN on a sticky note attached to your monitor"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) MFA combines two or more independent authentication factors: knowledge (password), possession (phone/token), or inherence (biometrics)."
+        },
+        {
+          "id": 13,
+          "question": "What is 'Phishing'?",
+          "code": "",
+          "options": {
+            "a": "Encrypting hard drives for backup",
+            "b": "Tricking users via fraudulent emails or messages into revealing sensitive credentials or installing malware",
+            "c": "Testing network bandwidth speed",
+            "d": "Placing public servers inside a DMZ"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) Phishing is a social engineering attack that deceives victims into divulging passwords, credit card numbers, or clicking malicious links."
+        },
+        {
+          "id": 14,
+          "question": "How does a Firewall protect a network?",
+          "code": "",
+          "options": {
+            "a": "It cools down overheated server hardware",
+            "b": "It monitors and filters incoming and outgoing network traffic based on predetermined security rules",
+            "c": "It increases the visual contrast of web pages",
+            "d": "It automatically writes software code"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) A firewall acts as a barrier between trusted and untrusted networks, permitting or blocking traffic according to security rules."
+        },
+        {
+          "id": 15,
+          "question": "Which defense layer is often considered the easiest for an attacker to bypass if employees are not properly trained?",
+          "code": "",
+          "options": {
+            "a": "256-bit AES encryption",
+            "b": "The human layer (via social engineering and phishing)",
+            "c": "Hardware security modules",
+            "d": "Biometric iris scanners"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) Attackers frequently target humans through phishing and social engineering because tricking a person is often easier than breaking strong encryption."
+        },
+        {
+          "id": 16,
+          "question": "What is the main purpose of placing a web server in a DMZ rather than inside the internal LAN?",
+          "code": "",
+          "options": {
+            "a": "To give external visitors direct access to internal payroll databases",
+            "b": "So that even if the public web server is compromised by an attacker, the internal network remains isolated and protected",
+            "c": "To disable encryption on the web server",
+            "d": "To eliminate the need for firewalls"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) A DMZ contains potential breaches of public-facing servers so attackers cannot easily pivot into the internal corporate network."
+        },
+        {
+          "id": 17,
+          "question": "Which statement correctly distinguishes a 'Vulnerability' from a 'Threat'?",
+          "code": "",
+          "options": {
+            "a": "A vulnerability is a weakness in a system, whereas a threat is a potential danger or actor that can exploit that weakness",
+            "b": "A threat is a software patch, whereas a vulnerability is an antivirus program",
+            "c": "They have the exact same meaning",
+            "d": "A vulnerability only exists in hardware, while a threat only exists in paper files"
+          },
+          "answer": "a",
+          "explanation": "Answer: a) A vulnerability is a flaw or gap in security; a threat is anything capable of exploiting a vulnerability to cause harm."
+        },
+        {
+          "id": 18,
+          "question": "Essay-style MCQ: Explain why layering several security measures (Defense in Depth) protects an organization better than relying on a firewall alone.",
+          "code": "",
+          "options": {
+            "a": "Because firewalls are useless against all network traffic",
+            "b": "Because no single control is 100% foolproof; if an attacker breaches the firewall (e.g., via phishing), additional layers like MFA, encryption, and endpoint detection still stop or limit the damage",
+            "c": "Because having multiple firewalls slows down the Internet so attackers get bored",
+            "d": "Because Defense in Depth removes the need for user passwords"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) Defense in Depth eliminates single points of failure; if one layer is bypassed, inner controls detect, delay, or block the attacker."
+        },
+        {
+          "id": 19,
+          "question": "Essay-style MCQ: A hospital moves patient records to the cloud and allows doctors to access them from home. Applying Zero Trust and Defense in Depth, which combination of measures and remaining risk is most accurate?",
+          "code": "",
+          "options": {
+            "a": "Use VPN + MFA for encrypted access and identity verification, and Role-Based Access Control (least privilege) on records; a remaining risk is a doctor's unlocked home device or phishing",
+            "b": "Remove all passwords so doctors can log in faster; zero risks remain",
+            "c": "Store all records on a public website without encryption; the only risk is slow loading",
+            "d": "Allow any internet user to view records if they promise they are doctors; no risks remain"
+          },
+          "answer": "a",
+          "explanation": "Answer: a) VPN secures data in transit, MFA verifies identity (Zero Trust), and access controls limit exposure, though human error or compromised endpoints remain residual risks."
+        },
+        {
+          "id": 20,
+          "question": "Essay-style MCQ: Evaluate the statement: 'The size of a risk can be determined by impact alone.' Is this statement true or false, and why?",
+          "code": "",
+          "options": {
+            "a": "True, because likelihood never matters in cybersecurity",
+            "b": "False, because Risk size = Impact × Likelihood; a high-impact event that is nearly impossible has a different priority than one that is highly probable",
+            "c": "True, because all risks have a 100% likelihood of occurring",
+            "d": "False, because risk is determined solely by the cost of the monitor"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) Risk evaluation requires multiplying both Impact and Likelihood to accurately prioritize threats."
+        }
+      ]
+    },
+    {
+      "modelId": 3,
+      "title": "Model Exam 3 (English) - Unit 3",
+      "subtitle": "Web Applications & Front-End Technologies",
+      "questions": [
+        {
+          "id": 1,
+          "question": "What are the three tiers (layers) that make up a standard web application architecture?",
+          "code": "",
+          "options": {
+            "a": "Monitor, Keyboard, Mouse",
+            "b": "Frontend, Backend, Database",
+            "c": "HTML, CSS, Router",
+            "d": "Firewall, VPN, DMZ"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) A three-tier web application consists of the Frontend (user interface), Backend (server-side logic), and Database (data storage and management)."
+        },
+        {
+          "id": 2,
+          "question": "Which tier of a web application is the screen component that users see directly in their browser and interact with?",
+          "code": "",
+          "options": {
+            "a": "Database",
+            "b": "Backend",
+            "c": "Frontend",
+            "d": "Kernel"
+          },
+          "answer": "c",
+          "explanation": "Answer: c) The Frontend runs in the user's browser, displays content, and accepts user input (e.g., search bars, forms)."
+        },
+        {
+          "id": 3,
+          "question": "What is the primary role of the Backend tier in a web application?",
+          "code": "",
+          "options": {
+            "a": "Displaying colors and fonts directly on the user's screen",
+            "b": "Hidden server-side processing that receives requests, applies business rules, makes decisions, and communicates with the database",
+            "c": "Permanently storing raw tables on a hard disk without any logic",
+            "d": "Manufacturing physical computer chips"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) The Backend handles hidden server-side logic such as login authentication, search processing, and data validation."
+        },
+        {
+          "id": 4,
+          "question": "Which tier of a web application is responsible for organizing, storing, retrieving, and managing persistent data such as user accounts and order history?",
+          "code": "",
+          "options": {
+            "a": "Frontend",
+            "b": "Database",
+            "c": "CSS Stylesheet",
+            "d": "Browser Cache"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) The Database tier organizes, stores, retrieves, and updates structured data when requested by the backend."
+        },
+        {
+          "id": 5,
+          "question": "In an online shopping site, when a user searches for a product, what is the correct flow of cooperation among the three tiers?",
+          "code": "",
+          "options": {
+            "a": "Frontend sends keyword -> Backend queries Database -> Database returns data to Backend -> Backend sends results to Frontend -> Frontend displays results",
+            "b": "Database displays screen -> User types in Database -> Frontend authenticates password",
+            "c": "Frontend queries Database directly without any Backend -> Backend turns off",
+            "d": "Backend receives keyword from User -> Database sends email -> Frontend deletes data"
+          },
+          "answer": "a",
+          "explanation": "Answer: a) The Frontend captures input and sends it to the Backend, which queries the Database, formats the returned records, and sends them back to the Frontend for display."
+        },
+        {
+          "id": 6,
+          "question": "Which core front-end technology defines the structure and semantic content (headings, paragraphs, links, lists) of a web page?",
+          "code": "",
+          "options": {
+            "a": "CSS",
+            "b": "JavaScript",
+            "c": "HTML",
+            "d": "SQL"
+          },
+          "answer": "c",
+          "explanation": "Answer: c) HTML (HyperText Markup Language) provides the structural skeleton and content of a web page."
+        },
+        {
+          "id": 7,
+          "question": "Which front-end technology controls the visual appearance, layout, colors, spacing, and typography of a web page?",
+          "code": "",
+          "options": {
+            "a": "HTML",
+            "b": "CSS",
+            "c": "JavaScript",
+            "d": "Python"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) CSS (Cascading Style Sheets) controls the presentation, styling, and layout of HTML elements."
+        },
+        {
+          "id": 8,
+          "question": "What is the term for the front-end technology that adds dynamic behavior and interactivity (such as form validation, live filtering, and animations) to a web page?",
+          "code": "",
+          "options": {
+            "a": "HTML",
+            "b": "CSS",
+            "c": "JavaScript",
+            "d": "HTTP"
+          },
+          "answer": "c",
+          "explanation": "Answer: c) JavaScript enables client-side interactivity, event handling, and dynamic updates on web pages."
+        },
+        {
+          "id": 9,
+          "question": "What is the term for the web design approach in which a page's layout automatically adjusts to fit different screen sizes (phones, tablets, desktops)?",
+          "code": "",
+          "options": {
+            "a": "Static Design",
+            "b": "Responsive Web Design",
+            "c": "Database Normalization",
+            "d": "Heuristic Design"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) Responsive Web Design uses flexible grids, images, and CSS media queries so layouts adapt seamlessly across devices."
+        },
+        {
+          "id": 10,
+          "question": "Why is using Semantic HTML tags (such as `<header>`, `<nav>`, `<article>`, `<footer>`) important?",
+          "code": "",
+          "options": {
+            "a": "It automatically connects the site to a SQL database",
+            "b": "It gives clear meaning to content structure, improving Search Engine Optimization (SEO) and accessibility for screen readers",
+            "c": "It replaces the need for CSS and JavaScript",
+            "d": "It encrypts passwords on the server"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) Semantic HTML helps search engines index content accurately and enables assistive technologies (like screen readers) to navigate the page."
+        },
+        {
+          "id": 11,
+          "question": "In a Social Networking Service (SNS), which tier handles 'Notification processing' and 'Determining the audience for a post'?",
+          "code": "",
+          "options": {
+            "a": "Frontend",
+            "b": "Backend",
+            "c": "Database",
+            "d": "CSS"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) Business logic such as calculating who can see a post and triggering notifications is processed on the server by the Backend."
+        },
+        {
+          "id": 12,
+          "question": "In a Social Networking Service (SNS), which tier is responsible for 'Storage of follow relationships' and 'Storage of post data'?",
+          "code": "",
+          "options": {
+            "a": "Frontend",
+            "b": "Backend",
+            "c": "Database",
+            "d": "JavaScript"
+          },
+          "answer": "c",
+          "explanation": "Answer: c) Persistent records like user posts and follow graphs are stored and managed in the Database tier."
+        },
+        {
+          "id": 13,
+          "question": "In a Social Networking Service (SNS), which tier represents the 'Timeline screen' and the 'Post creation screen'?",
+          "code": "",
+          "options": {
+            "a": "Frontend",
+            "b": "Backend",
+            "c": "Database",
+            "d": "DMZ"
+          },
+          "answer": "a",
+          "explanation": "Answer: a) The screens that users view and type into directly belong to the Frontend tier."
+        },
+        {
+          "id": 14,
+          "question": "Look at the snippet below. Which technology is responsible for the `onclick` behavior that shows an alert when the button is clicked?",
+          "code": "<button style=\"color: white; background: blue;\" onclick=\"alert('Submitted!')\">Send</button>",
+          "options": {
+            "a": "HTML (`<button>` tag)",
+            "b": "CSS (`style` attribute)",
+            "c": "JavaScript (`alert('Submitted!')`)",
+            "d": "Database"
+          },
+          "answer": "c",
+          "explanation": "Answer: c) HTML creates the button element, CSS styles its colors, and JavaScript executes the interactive alert behavior."
+        },
+        {
+          "id": 15,
+          "question": "Which of the following is an example of Backend processing rather than Frontend processing?",
+          "code": "",
+          "options": {
+            "a": "Changing a button's hover color with CSS",
+            "b": "Verifying a user's hashed password against stored credentials during login authentication",
+            "c": "Displaying a dropdown menu on click",
+            "d": "Rendering a heading tag in bold font"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) Authentication must be performed securely on the server (Backend) rather than exposed in the user's browser."
+        },
+        {
+          "id": 16,
+          "question": "What is an API (Application Programming Interface) commonly used for in modern web applications?",
+          "code": "",
+          "options": {
+            "a": "Allowing the Frontend and Backend (or external services) to exchange structured data smoothly",
+            "b": "Cleaning dust from computer fans",
+            "c": "Replacing HTML tags with binary code",
+            "d": "Blocking all CSS files from loading"
+          },
+          "answer": "a",
+          "explanation": "Answer: a) APIs define standardized rules and endpoints for communication between software components, such as Frontend and Backend."
+        },
+        {
+          "id": 17,
+          "question": "Which statement most accurately describes the three-tier architecture of a web application?",
+          "code": "",
+          "options": {
+            "a": "The frontend stores and manages all permanent data",
+            "b": "The backend is the screen users interact with directly in the browser",
+            "c": "In response to user actions, the frontend, backend, and database cooperate to perform processing",
+            "d": "The database displays visual screens directly to users"
+          },
+          "answer": "c",
+          "explanation": "Answer: c) Web applications rely on seamless cooperation among Frontend (UI), Backend (logic), and Database (storage)."
+        },
+        {
+          "id": 18,
+          "question": "Essay-style MCQ: Explain how the three tiers of a web application cooperate when a user posts a photo on a social media app.",
+          "code": "",
+          "options": {
+            "a": "The Frontend provides the upload form and sends the photo/caption to the Backend; the Backend validates the user and processes the image, then sends it to the Database to be stored; finally, the Backend confirms success so the Frontend updates the user's feed",
+            "b": "The Database opens the camera on the user's phone, edits the photo with CSS, and sends it to the Frontend without using a server",
+            "c": "The Frontend saves the photo permanently inside HTML tags so no database or backend is needed",
+            "d": "The Backend displays the photo directly on the screen without sending anything to the browser"
+          },
+          "answer": "a",
+          "explanation": "Answer: a) Each tier fulfills its role: Frontend handles user interaction/display, Backend handles validation and logic, and Database persists the post data."
+        },
+        {
+          "id": 19,
+          "question": "Essay-style MCQ: Explain how HTML, CSS, and JavaScript each contribute to a library web page that lists books, is visually styled, and filters results live as the user types.",
+          "code": "",
+          "options": {
+            "a": "HTML structures the search input and book list; CSS styles the layout, colors, and fonts; JavaScript listens to typing events and dynamically filters the displayed books",
+            "b": "CSS creates the book list; JavaScript sets the font colors; HTML runs server-side database queries",
+            "c": "JavaScript defines the static headings; HTML styles the margins; CSS filters the search results",
+            "d": "HTML, CSS, and JavaScript all perform the exact same styling function"
+          },
+          "answer": "a",
+          "explanation": "Answer: a) Separation of concerns: HTML = Structure, CSS = Appearance/Presentation, JavaScript = Behavior/Interactivity."
+        },
+        {
+          "id": 20,
+          "question": "Essay-style MCQ: A news website must look good on smartphones and be easily found by search engines. Which combination of design choices best achieves both goals?",
+          "code": "",
+          "options": {
+            "a": "Use fixed 1200px widths for layout and put all text inside `<div>` tags",
+            "b": "Apply Responsive Web Design (flexible grids/media queries) so layouts adapt to mobile screens, and use Semantic HTML (`<article>`, `<h1>`, `<nav>`) so search engines understand the content hierarchy",
+            "c": "Disable CSS on mobile phones and hide all headings from search engines",
+            "d": "Use only JavaScript alerts to display news articles"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) Responsive design ensures usability across screen sizes, while semantic HTML improves SEO and content discoverability."
+        }
+      ]
+    },
+    {
+      "modelId": 4,
+      "title": "Model Exam 4 (English) - Unit 4",
+      "subtitle": "Media Characteristics, UI/UX Design & Web Improvement",
+      "questions": [
+        {
+          "id": 1,
+          "question": "Which characteristic accurately compares Television (TV) and Social Networking Services (SNS) as communication media?",
+          "code": "",
+          "options": {
+            "a": "TV allows two-way interaction, whereas SNS is strictly one-way",
+            "b": "TV reaches a wide audience at once but is one-way, whereas SNS is two-way and spreads information rapidly through sharing",
+            "c": "Neither TV nor SNS can display video content",
+            "d": "TV requires an active internet browser, while SNS works without electricity"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) TV broadcasts one-way to mass audiences, while SNS enables two-way interaction and viral information sharing."
+        },
+        {
+          "id": 2,
+          "question": "What are a key strength and a key constraint of a Website as a medium?",
+          "code": "",
+          "options": {
+            "a": "Strength: Works without Internet; Constraint: Can only show plain text",
+            "b": "Strength: Combines text, images, and video and can be updated anytime; Constraint: Requires an Internet connection and generally only reaches users who actively visit/search for it",
+            "c": "Strength: Pushes instant alarms to everyone on earth automatically; Constraint: Cannot be updated once published",
+            "d": "Strength: Sound-only medium; Constraint: Cannot include forms"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) Websites offer rich multimedia and easy updates, but rely on Internet access and user pull (visiting the site)."
+        },
+        {
+          "id": 3,
+          "question": "Why do organizations often combine multiple media (e.g., a TV ad directing viewers to a website and SNS) in practice?",
+          "code": "",
+          "options": {
+            "a": "Because laws forbid using a single medium alone",
+            "b": "Because no single medium is best for everything; combining them leverages wide reach (TV) with detailed info (website) and viral sharing/two-way interaction (SNS)",
+            "c": "Because websites cannot display images without a TV commercial",
+            "d": "Because radio and newspapers are identical to SNS"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) Matching media to the target audience and combining them allows each medium to compensate for the constraints of others."
+        },
+        {
+          "id": 4,
+          "question": "What is the term for a blueprint or skeletal layout that shows the placement and priority of information on a web page before choosing colors and fonts?",
+          "code": "",
+          "options": {
+            "a": "Persona",
+            "b": "Wireframe",
+            "c": "Bounce Rate",
+            "d": "Heuristic"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) A wireframe is a low-fidelity visual blueprint outlining page structure, element placement, and information hierarchy."
+        },
+        {
+          "id": 5,
+          "question": "What are the four basic principles of visual design represented by the acronym CRAP?",
+          "code": "",
+          "options": {
+            "a": "Color, Resolution, Animation, Pixels",
+            "b": "Contrast, Repetition, Alignment, Proximity",
+            "c": "Code, Responsive, Accessibility, Performance",
+            "d": "Content, Routing, Architecture, Protocol"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) CRAP stands for Contrast, Repetition, Alignment, and Proximity."
+        },
+        {
+          "id": 6,
+          "question": "Which CRAP design principle states that related items should be grouped close together while unrelated items should be separated by whitespace?",
+          "code": "",
+          "options": {
+            "a": "Contrast",
+            "b": "Repetition",
+            "c": "Alignment",
+            "d": "Proximity"
+          },
+          "answer": "d",
+          "explanation": "Answer: d) Proximity visually organizes information by grouping related elements together."
+        },
+        {
+          "id": 7,
+          "question": "Which CRAP design principle makes important elements (such as a primary 'Submit' button or main heading) stand out clearly from surrounding elements through differences in size, color, or weight?",
+          "code": "",
+          "options": {
+            "a": "Contrast",
+            "b": "Proximity",
+            "c": "Repetition",
+            "d": "Alignment"
+          },
+          "answer": "a",
+          "explanation": "Answer: a) Contrast creates visual hierarchy and readability by making distinct elements noticeably different."
+        },
+        {
+          "id": 8,
+          "question": "What is the term for the design approach that builds websites and services from the perspective of the user, and what is its three-letter abbreviation?",
+          "code": "",
+          "options": {
+            "a": "User-Centered Design (UCD)",
+            "b": "Uniform Resource Locator (URL)",
+            "c": "Universal Serial Bus (USB)",
+            "d": "User Interface Graphics (UIG)"
+          },
+          "answer": "a",
+          "explanation": "Answer: a) User-Centered Design (UCD) focuses on users' needs, abilities, and behaviors at every stage of the design process."
+        },
+        {
+          "id": 9,
+          "question": "What is a 'Persona' in UI/UX design?",
+          "code": "",
+          "options": {
+            "a": "A fictional, realistic profile representing a target user group (including their goals, needs, and environment) created to guide design decisions",
+            "b": "The server administrator's password",
+            "c": "A JavaScript function that calculates page views",
+            "d": "A type of network firewall"
+          },
+          "answer": "a",
+          "explanation": "Answer: a) A persona helps designers empathize with target users and make consistent, user-focused design choices."
+        },
+        {
+          "id": 10,
+          "question": "What is the difference between Qualitative Evaluation and Quantitative Evaluation of a website?",
+          "code": "",
+          "options": {
+            "a": "Qualitative evaluation analyzes numerical metrics (like page views), while quantitative evaluation interviews users",
+            "b": "Qualitative evaluation observes user voices, impressions, and behavior, while quantitative evaluation analyzes numerical usage data",
+            "c": "Both rely exclusively on counting clicks",
+            "d": "Qualitative evaluation is only done by computers, while quantitative is done without data"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) Qualitative evaluation reveals 'why' users behave a certain way (interviews, usability observation), while quantitative evaluation measures 'what' is happening using numbers."
+        },
+        {
+          "id": 11,
+          "question": "What is the two-letter abbreviation for the quantitative indicator showing the total number of times a web page has been viewed?",
+          "code": "",
+          "options": {
+            "a": "UV",
+            "b": "PV",
+            "c": "UX",
+            "d": "UI"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) PV stands for Page Views."
+        },
+        {
+          "id": 12,
+          "question": "In web analytics, what does 'Bounce Rate' measure?",
+          "code": "",
+          "options": {
+            "a": "The percentage of visitors who complete a purchase",
+            "b": "The proportion of visits in which users leave the site after viewing only the first page without interacting further",
+            "c": "The speed at which images load on a phone",
+            "d": "The number of servers in a data center"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) A high bounce rate indicates that visitors left immediately after landing on the entry page."
+        },
+        {
+          "id": 13,
+          "question": "What does 'CVR' (Conversion Rate) indicate in web analytics?",
+          "code": "",
+          "options": {
+            "a": "The proportion of visits that achieved a target action (such as purchasing a product, signing up, or submitting a form)",
+            "b": "The number of broken links on a page",
+            "c": "The ratio of CSS files to HTML files",
+            "d": "The percentage of users with low vision"
+          },
+          "answer": "a",
+          "explanation": "Answer: a) Conversion Rate (CVR) measures how effectively a site turns visits into desired goal completions."
+        },
+        {
+          "id": 14,
+          "question": "Which description accurately defines 'Heuristic Evaluation'?",
+          "code": "",
+          "options": {
+            "a": "A method in which experts inspect and identify UI usability problems based on established rules of thumb (heuristics)",
+            "b": "A method in which numerical server logs are tallied automatically",
+            "c": "Comparing two live versions (A and B) with random visitors",
+            "d": "Asking users to write HTML code from scratch"
+          },
+          "answer": "a",
+          "explanation": "Answer: a) Heuristic evaluation involves usability specialists reviewing an interface against recognized usability principles."
+        },
+        {
+          "id": 15,
+          "question": "What is 'A/B Testing' in website improvement?",
+          "code": "",
+          "options": {
+            "a": "Testing a website only on Apple and Blackberry devices",
+            "b": "Preparing two design variations (Pattern A and Pattern B) and comparing user data to see which performs more effectively",
+            "c": "Checking if the alphabet is spelled correctly",
+            "d": "Deleting the database and rebuilding it"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) A/B testing compares two versions of a page element (like button color or layout) using real user metrics to determine which converts better."
+        },
+        {
+          "id": 16,
+          "question": "What do the four letters in the continuous improvement cycle 'PDCA' stand for?",
+          "code": "",
+          "options": {
+            "a": "Plan, Do, Check, Act",
+            "b": "Prototype, Design, Code, Analyze",
+            "c": "Page, Data, Click, Access",
+            "d": "Prepare, Deploy, Copy, Archive"
+          },
+          "answer": "a",
+          "explanation": "Answer: a) The PDCA cycle consists of Plan -> Do -> Check -> Act (Improve), repeated iteratively."
+        },
+        {
+          "id": 17,
+          "question": "What is the correct sequence of the five phases in Design Thinking?",
+          "code": "",
+          "options": {
+            "a": "Test -> Prototype -> Ideate -> Define -> Empathize",
+            "b": "Empathize -> Define -> Ideate -> Prototype -> Test",
+            "c": "Define -> Empathize -> Test -> Code -> Deploy",
+            "d": "Prototype -> Test -> Empathize -> Ideate -> Define"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) Design Thinking starts with understanding users (Empathize), framing the problem (Define), brainstorming solutions (Ideate), building models (Prototype), and gathering feedback (Test)."
+        },
+        {
+          "id": 18,
+          "question": "Essay-style MCQ: Explain why a designer creates a persona and a wireframe before choosing colors and fonts.",
+          "code": "",
+          "options": {
+            "a": "Because colors and fonts are illegal to use without a wireframe license",
+            "b": "A persona clarifies the target user's needs and goals, while a wireframe establishes layout and information priority; together they help stakeholders agree on structure and usability before spending time on visual decoration",
+            "c": "Because wireframes automatically generate backend SQL databases",
+            "d": "Because personas replace the need for testing the website with real users"
+          },
+          "answer": "b",
+          "explanation": "Answer: b) Defining user needs (persona) and information architecture (wireframe) early ensures stakeholder alignment and prevents costly visual redesigns."
+        },
+        {
+          "id": 19,
+          "question": "Essay-style MCQ: Explain why a website team should combine both qualitative and quantitative evaluation rather than relying on only one.",
+          "code": "",
+          "options": {
+            "a": "Quantitative data (e.g., high bounce rate) shows 'what' is happening and where problems occur at scale, while qualitative evaluation (interviews/observation) reveals 'why' users are confused and how to fix it",
+            "b": "Because quantitative metrics only work on Sundays, and qualitative interviews only work on Mondays",
+            "c": "Because qualitative data gives exact server CPU temperatures, while quantitative data shows user emotions",
+            "d": "Using both slows down development so no changes ever have to be made"
+          },
+          "answer": "a",
+          "explanation": "Answer: a) Numbers identify the scale and location of issues, while user voices explain the root causes behind those numbers."
+        },
+        {
+          "id": 20,
+          "question": "Essay-style MCQ: A school's new website gets many visits, but most people leave right after viewing the home page. Which combination of quantitative indicator, qualitative method, and likely fix best addresses this?",
+          "code": "",
+          "options": {
+            "a": "Indicator: High Bounce Rate; Qualitative method: Usability observation/user interviews; Fix: Simplify navigation and place clear links/contrast for key information on the home page",
+            "b": "Indicator: Low Page Views; Qualitative method: Checking server voltage; Fix: Add more pop-up ads",
+            "c": "Indicator: High Conversion Rate; Qualitative method: A/B testing fonts; Fix: Delete the home page",
+            "d": "Indicator: High CPU usage; Qualitative method: Counting databases; Fix: Remove all text from the site"
+          },
+          "answer": "a",
+          "explanation": "Answer: a) Leaving after the first page is measured by Bounce Rate; observing users reveals why they leave, guiding clearer navigation and visual hierarchy."
+        }
+      ]
+    },
+    {
+      "modelId": 5,
+      "title": "النموذج الأول (عربي) - الوحدة الأولى",
+      "subtitle": "تطور تكنولوجيا المعلومات والتحول الاجتماعي والذكاء الاصطناعي",
+      "questions": [
+        {
+          "id": 1,
+          "question": "أي من الخيارات التالية يرتب مراحل تطور تكنولوجيا المعلومات (IT) بالترتيب الزمني الصحيح؟",
+          "code": "",
+          "options": {
+            "a": "ظهور الحاسوب -> انتشار الهواتف الذكية -> الاستخدام التجاري للإنترنت -> انتشار الحوسبة السحابية",
+            "b": "ظهور الحاسوب -> الاستخدام التجاري للإنترنت -> انتشار الهواتف الذكية -> انتشار الحوسبة السحابية",
+            "c": "الاستخدام التجاري للإنترنت -> ظهور الحاسوب -> انتشار الحوسبة السحابية -> انتشار الهواتف الذكية",
+            "d": "انتشار الهواتف الذكية -> ظهور الحاسوب -> الاستخدام التجاري للإنترنت -> انتشار الحوسبة السحابية"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) ظهر الحاسوب أولاً، ثم بدأ الاستخدام التجاري للإنترنت في التسعينيات، تلاه انتشار الهواتف الذكية، ثم توسع الحوسبة السحابية."
+        },
+        {
+          "id": 2,
+          "question": "ما الفرق الجوهري بين الحوسبة الطرفية (Edge Computing) والحوسبة السحابية (Cloud Computing)؟",
+          "code": "",
+          "options": {
+            "a": "الحوسبة الطرفية تعالج البيانات على خوادم بعيدة، بينما السحابية تعالجها على الجهاز نفسه",
+            "b": "الحوسبة الطرفية تعالج البيانات على الجهاز نفسه فوراً بدلاً من إرسالها للسحابة، بينما السحابية هي أجهزة وخوادم حقيقية في مكان بعيد",
+            "c": "الحوسبة الطرفية تتطلب إنترنت فائق السرعة دائماً، بينما السحابية تعمل بدون إنترنت",
+            "d": "لا يوجد فرق بينهما؛ كلاهما يشير إلى التخزين المحلي فقط"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) الحوسبة الطرفية تعالج البيانات محلياً على الجهاز نفسه لتقليل زمن الاستجابة (كما في السيارات ذاتية القيادة)، بينما تعتمد السحابة على خوادم بعيدة."
+        },
+        {
+          "id": 3,
+          "question": "ما التقنية التي تضيف عناصر أو معلومات رقمية إلى مشهد من العالم الحقيقي دون استبدال البيئة الواقعية؟",
+          "code": "",
+          "options": {
+            "a": "الواقع الافتراضي (VR)",
+            "b": "الحوسبة الكمومية (Quantum Computing)",
+            "c": "الواقع المعزز (AR)",
+            "d": "التخزين السحابي"
+          },
+          "answer": "c",
+          "explanation": "الإجابة: ج) الواقع المعزز (AR) يضيف طبقات رقمية إلى العالم الحقيقي، بينما الواقع الافتراضي (VR) يستبدله ببيئة رقمية كاملة."
+        },
+        {
+          "id": 4,
+          "question": "كيف يختلف الواقع الافتراضي (VR) عن الواقع المعزز (AR)؟",
+          "code": "",
+          "options": {
+            "a": "الواقع الافتراضي يضع المستخدم داخل بيئة افتراضية مولدة حاسوبياً بالكامل ويستبدل العالم الحقيقي",
+            "b": "الواقع الافتراضي يعمل بدون نظارات أو شاشات، بينما المعزز يتطلب بدلة كاملة",
+            "c": "الواقع الافتراضي يضيف ملصقات نصية صغيرة للكاميرا فقط",
+            "d": "الواقع الافتراضي يُستخدم حصرياً في الحسابات الكمومية"
+          },
+          "answer": "a",
+          "explanation": "الإجابة: أ) يغمر الواقع الافتراضي (VR) المستخدم في بيئة رقمية كاملة مولدة بالحاسوب."
+        },
+        {
+          "id": 5,
+          "question": "ما وحدة المعلومات الأساسية في الحوسبة الكمومية، وما الخاصية التي تسمح لها بتمثيل مزيج من 0 و 1 في نفس الوقت؟",
+          "code": "",
+          "options": {
+            "a": "البت الكلاسيكي / المنطق الثنائي",
+            "b": "الكيوبت (Qubit) / التراكب الكمي (Superposition)",
+            "c": "البايت / التشابك",
+            "d": "البكسل / المعالجة السحابية"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) يستخدم الكيوبت مبدأ التراكب الكمي لتمثيل حالة تجمع بين 0 و 1 في نفس اللحظة، بعكس البت التقليدي الذي يحمل 0 أو 1 فقط."
+        },
+        {
+          "id": 6,
+          "question": "أي من العبارات التالية صحيحة حول الحوسبة الكمومية (Quantum Computing)؟",
+          "code": "",
+          "options": {
+            "a": "ستكون بديلاً عاماً وشاملاً لجميع الحواسيب التقليدية في المهام اليومية",
+            "b": "تُسرّع جميع أنواع الحسابات بنفس الدرجة",
+            "c": "تُسرّع بشكل هائل فئات محددة من المسائل المعقدة باستخدام ميكانيكا الكم، وليست بديلاً عاماً لكل الحواسيب التقليدية",
+            "d": "تعتمد على البت التقليدي الذي يحمل حالة واحدة فقط"
+          },
+          "answer": "c",
+          "explanation": "الإجابة: ج) توفر الحوسبة الكمومية معالجة متوازية ضخمة لمسائل محددة، لكنها لا تُسرّع كل أنواع الحسابات وليست بديلاً شاملاً للحواسيب التقليدية."
+        },
+        {
+          "id": 7,
+          "question": "لماذا تُعد الحوسبة الطرفية (Edge Computing) ضرورية في السيارات ذاتية القيادة؟",
+          "code": "",
+          "options": {
+            "a": "لأن إرسال بيانات المستشعرات إلى السحابة وانتظار الرد يسبب تأخيراً زمنياً قد يؤدي إلى حوادث",
+            "b": "لأن السيارات ذاتية القيادة لا تحتوي على أي معالجات داخلية",
+            "c": "لأن الخوادم السحابية لا تستطيع تخزين الخرائط",
+            "d": "لأن الحوسبة الطرفية تلغي الحاجة للكاميرات والمستشعرات"
+          },
+          "answer": "a",
+          "explanation": "الإجابة: أ) اتخاذ القرار اللحظي في القيادة الذاتية يتطلب معالجة فورية على الجهاز نفسه دون انتظار زمن انتقال البيانات عبر الإنترنت."
+        },
+        {
+          "id": 8,
+          "question": "كيف تؤثر بيانات التدريب غير الممثلة أو المتحيزة على نظام الذكاء الاصطناعي (AI)؟",
+          "code": "",
+          "options": {
+            "a": "يكتشف الذكاء الاصطناعي التحيز تلقائياً ويزيله من البيانات",
+            "b": "يتعلم الذكاء الاصطناعي الأنماط من البيانات المتحيزة ويعيد إنتاج هذا التمييز في قراراته وأحكامه",
+            "c": "يرفض النظام إصدار أي توقعات حتى يتم تعديل البيانات يدوياً",
+            "d": "البيانات المتحيزة تبطئ سرعة المعالج فقط دون التأثير على دقة القرارات"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) نماذج الذكاء الاصطناعي تتعلم من البيانات التاريخية؛ فإذا كانت البيانات تعكس تحيزاً سابقاً فإن النموذج يكرره في أحكامه."
+        },
+        {
+          "id": 9,
+          "question": "إلى ماذا تهدف 'شفافية الخوارزميات' أو 'الذكاء الاصطناعي القابل للتفسير' (Explainable AI)؟",
+          "code": "",
+          "options": {
+            "a": "جعل مكونات الحاسوب المادية شفافة للعين",
+            "b": "تمكين البشر من فهم كيف ولماذا توصل نظام الذكاء الاصطناعي إلى قرار معين",
+            "c": "إخفاء الكود المصدري عن الجهات الرقابية",
+            "d": "زيادة تردد المعالجات الكمومية"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) يساعد الذكاء الاصطناعي القابل للتفسير في معالجة مشكلة 'الصندوق الأسود' وبناء الثقة والمساءلة."
+        },
+        {
+          "id": 10,
+          "question": "في سياق التحول الرقمي، ما المقصود بـ 'الفجوة الرقمية' (Digital Divide)؟",
+          "code": "",
+          "options": {
+            "a": "الفصل بين الواجهة الأمامية والخلفية لمواقع الويب",
+            "b": "التفاوت بين الأفراد والمجتمعات في القدرة على الوصول إلى تكنولوجيا المعلومات والإنترنت والاستفادة منها",
+            "c": "الفرق بين نظارات الواقع المعزز والافتراضي",
+            "d": "تقسيم القرص الصلب إلى عدة أجزاء"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) الفجوة الرقمية تعبر عن عدم المساواة في الوصول إلى التكنولوجيا الرقمية والإنترنت أو امتلاك مهارات استخدامها."
+        },
+        {
+          "id": 11,
+          "question": "أي سيناريو يوضح تكامل إنترنت الأشياء (IoT) مع الحوسبة السحابية؟",
+          "code": "",
+          "options": {
+            "a": "كتابة مستند على آلة كاتبة تقليدية",
+            "b": "إرسال منظمات الحرارة الذكية بيانات الطقس عبر الإنترنت إلى خوادم سحابية للمراقبة والتحكم عن بُعد",
+            "c": "إجراء عمليات حسابية على آلة حاسبة جيب تعمل بالطاقة الشمسية",
+            "d": "قراءة صحيفة ورقية مطبوعة"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) أجهزة إنترنت الأشياء تجمع البيانات عبر المستشعرات وترسلها عبر الإنترنت للسحابة لتحليلها والتحكم بها."
+        },
+        {
+          "id": 12,
+          "question": "ما أحد أبرز التحديات الأخلاقية المرتبطة بتقنيات الذكاء الاصطناعي التوليدي (Generative AI)؟",
+          "code": "",
+          "options": {
+            "a": "عدم قدرته على توليد نصوص أو صور",
+            "b": "إنتاج التزييف العميق (Deepfakes)، ونشر المعلومات المضللة، وانتهاك حقوق الملكية الفكرية للبيانات التدريبية",
+            "c": "أنه يتطلب حاسوباً كمومياً لتشغيل أي سؤال بسيط",
+            "d": "أنه يعمل فقط دون اتصال بالإنترنت"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) يثير الذكاء الاصطناعي التوليدي مخاوف تتعلق بالتزييف العميق، التضليل الإعلامي، الخصوصية، وحقوق الملكية الفكرية."
+        },
+        {
+          "id": 13,
+          "question": "قارن بين البت الكلاسيكي والكيوبت: إذا كان لدينا 3 بتات كلاسيكية مقابل 3 كيوبتات، فكيف يختلفان في تمثيل الحالات؟",
+          "code": "",
+          "options": {
+            "a": "3 بتات كلاسيكية تمثل حالة واحدة محددة في كل وقت، بينما 3 كيوبتات يمكنها تمثيل تراكب لجميع الحالات الثماني في نفس الوقت",
+            "b": "3 بتات كلاسيكية تمثل 8 حالات معاً، بينما 3 كيوبتات تمثل حالة واحدة فقط",
+            "c": "كلاهما يمثل 3 حالات فقط في أي لحظة",
+            "d": "البت الكلاسيكي يعتمد على ميكانيكا الكم، بينما الكيوبت يعتمد على الجهد الكهربائي فقط"
+          },
+          "answer": "a",
+          "explanation": "الإجابة: أ) بفضل خاصية التراكب الكمي، يمكن لـ n من الكيوبتات تمثيل 2^n حالة معاً في نفس الوقت (2^3 = 8 حالات)، مما يتيح معالجة متوازية ضخمة."
+        },
+        {
+          "id": 14,
+          "question": "أي مما يلي يُعد مثالاً على استخدام الواقع المعزز (AR) في الحياة اليومية؟",
+          "code": "",
+          "options": {
+            "a": "استخدام تطبيق كاميرا الهاتف لعرض قطع أثاث افتراضية داخل غرفتك الحقيقية",
+            "b": "ارتداء خوذة مغلقة بالكامل للتجول في كوكب خيالي ثلاثي الأبعاد",
+            "c": "تخزين نسخ احتياطية للصور على Google Drive",
+            "d": "إرسال بريد إلكتروني مشفر عبر VPN"
+          },
+          "answer": "a",
+          "explanation": "الإجابة: أ) دمج عناصر رقمية (الأثاث الافتراضي) مع مشهد من الواقع الحقيقي (الغرفة) هو تطبيق مباشر للواقع المعزز."
+        },
+        {
+          "id": 15,
+          "question": "ماذا يهدف مفهوم 'المجتمع 5.0' (Society 5.0 - المجتمع فائق الذكاء)؟",
+          "code": "",
+          "options": {
+            "a": "استبدال جميع البشر بالروبوتات وإلغاء دور الإنسان",
+            "b": "بناء مجتمع يتمحور حول الإنسان ويوازن بين التقدم الاقتصادي وحل المشكلات الاجتماعية من خلال دمج الفضاء السيبراني بالفضاء المادي",
+            "c": "العودة إلى المجتمع الزراعي دون حواسيب",
+            "d": "قصر استخدام الإنترنت على المؤسسات الحكومية فقط"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) يدمج المجتمع 5.0 التقنيات الرقمية (الذكاء الاصطناعي وإنترنت الأشياء) في الحياة الواقعية لخدمة الإنسان وحل التحديات المجتمعية."
+        },
+        {
+          "id": 16,
+          "question": "لماذا يرتبط مفهوم 'البيانات الضخمة' (Big Data) ارتباطاً وثيقاً بـ 'تعلم الآلة' (Machine Learning)؟",
+          "code": "",
+          "options": {
+            "a": "لأن خوارزميات تعلم الآلة تحتاج إلى كميات كبيرة ومتنوعة من البيانات لاكتشاف الأنماط وتحسين دقة التوقعات",
+            "b": "لأن البيانات الضخمة تقوم بحذف نماذج تعلم الآلة تلقائياً",
+            "c": "لأن تعلم الآلة يعمل فقط عندما يكون عدد السجلات أقل من 10",
+            "d": "لأن البيانات الضخمة هي نوع من الشاشات"
+          },
+          "answer": "a",
+          "explanation": "الإجابة: أ) تعتمد نماذج تعلم الآلة على التدريب باستخدام مجموعات بيانات ضخمة لاستخلاص العلاقات والتنبؤ بدقة."
+        },
+        {
+          "id": 17,
+          "question": "عندما تعتمد شركة على الحوسبة السحابية بدلاً من شراء وصيانة خوادم محلية، ما الميزة الرئيسية لذلك؟",
+          "code": "",
+          "options": {
+            "a": "الحماية الكاملة من جميع الهجمات السيبرانية دون الحاجة لكلمات مرور",
+            "b": "المرونة وقابلية التوسع حسب الطلب وتقليل تكاليف شراء وصيانة الأجهزة المادية",
+            "c": "إمكانية تشغيل الخوادم بدون كهرباء",
+            "d": "الوصول للبيانات دون الحاجة لأي اتصال بالشبكة"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) تتيح الحوسبة السحابية توسيع أو تقليص الموارد الحسابية حسب الحاجة وتقليل التكاليف الرأسمالية للبنية التحتية."
+        },
+        {
+          "id": 18,
+          "question": "سؤال مقالي (اختيار من متعدد): طوّرت شركة ناشئة أداة ذكاء اصطناعي لتشخيص الأمراض الجلدية، ولكن 95% من صور التدريب كانت لأصحاب البشرة الفاتحة. ما النتيجة المتوقعة وكيف يمكن حل المشكلة؟",
+          "code": "",
+          "options": {
+            "a": "ستعمل الأداة بنفس الكفاءة للجميع ولا حاجة لأي تعديل",
+            "b": "سترتفع نسبة الخطأ عند تشخيص أصحاب البشرة الداكنة بسبب تحيز بيانات التدريب؛ ويجب تنويع البيانات لتشمل جميع درجات البشرة بشكل متوازن",
+            "c": "ستفشل الأداة مع أصحاب البشرة الفاتحة فقط؛ لذا يجب تقليل الصور إلى 10 صور",
+            "d": "الانتقال من الحوسبة السحابية إلى الطرفية سيحل مشكلة دقة التشخيص"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) نقص التمثيل في بيانات التدريب يؤدي إلى تحيز النموذج وضعف دقته مع الفئات الأقل تمثيلاً، والحل هو جمع بيانات شاملة ومتنوعة."
+        },
+        {
+          "id": 19,
+          "question": "سؤال مقالي (اختيار من متعدد): صف خصائص واستخدامات التقنيات الناشئة الثلاث: القيادة الذاتية، والواقع المعزز/الافتراضي، والحوسبة الكمومية.",
+          "code": "",
+          "options": {
+            "a": "القيادة الذاتية تستخدم المستشعرات والذكاء الاصطناعي للتنقل الآمن لحظياً؛ الواقع المعزز/الافتراضي يدمج العناصر الرقمية أو يبني بيئات محاكاة للتدريب؛ الحوسبة الكمومية تحل مسائل التحسين والمحاكاة المعقدة بسرعة فائقة",
+            "b": "التقنيات الثلاث تُستخدم فقط في تصميم ألعاب الفيديو",
+            "c": "القيادة الذاتية تستبدل الخوادم السحابية؛ والواقع المعزز يستبدل الكيوبت؛ والحوسبة الكمومية تستبدل المتصفحات",
+            "d": "القيادة الذاتية تعمل بدون ذكاء اصطناعي؛ والواقع المعزز يحجب الرؤية؛ والحوسبة الكمومية أبطأ من الآلة الحاسبة"
+          },
+          "answer": "a",
+          "explanation": "الإجابة: أ) لكل تقنية دور مميز في التحول الصناعي والخدمي بناءً على خصائصها التقنية."
+        },
+        {
+          "id": 20,
+          "question": "سؤال مقالي (اختيار من متعدد): لماذا يجب الإبقاء على الإشراف البشري عند استخدام الذكاء الاصطناعي في مجالات حساسة مثل الطب والقضاء والتوظيف؟",
+          "code": "",
+          "options": {
+            "a": "لأن أنظمة الذكاء الاصطناعي تنفد بطاريتها كل 5 دقائق",
+            "b": "لأن الذكاء الاصطناعي قد يرث تحيزات البيانات التاريخية أو يخطئ في الحالات الاستثنائية ويفتقر للمسؤولية الأخلاقية والقانونية، مما يتطلب حكماً بشرياً لضمان العدالة",
+            "c": "لأن الحواسيب لا تستطيع معالجة الأرقام أسرع من البشر",
+            "d": "لأن القوانين تمنع استخدام الحواسيب في المستشفيات"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) وجود الإنسان في حلقة اتخاذ القرار يضمن المساءلة الأخلاقية وتصحيح أي تحيز أو خطأ خوارزمي."
+        }
+      ]
+    },
+    {
+      "modelId": 6,
+      "title": "النموذج الثاني (عربي) - الوحدة الثانية",
+      "subtitle": "أمن المعلومات وتصميم أمن الشبكات",
+      "questions": [
+        {
+          "id": 1,
+          "question": "ما الركائز الثلاث الأساسية لأمن المعلومات المعروفة بمثلث (CIA Triad)؟",
+          "code": "",
+          "options": {
+            "a": "السرية (Confidentiality)، السلامة (Integrity)، التوافر (Availability)",
+            "b": "التحكم، الإنترنت، المصادقة",
+            "c": "السحابة، المعلومات، الوصول",
+            "d": "التشفير، الهوية، التفويض"
+          },
+          "answer": "a",
+          "explanation": "الإجابة: أ) يرتكز أمن المعلومات على السرية (منع الإفصاح غير المصرح به)، والسلامة (منع التلاعب بالبيانات)، والتوافر (استمرار عمل الخدمة)."
+        },
+        {
+          "id": 2,
+          "question": "قام مخترق بتعديل درجات الطلاب داخل قاعدة بيانات المدرسة دون تصريح. أي ركيزة من ركائز أمن المعلومات تم انتهاكها بشكل أساسي؟",
+          "code": "",
+          "options": {
+            "a": "التوافر (Availability)",
+            "b": "السلامة (Integrity)",
+            "c": "السرية (Confidentiality)",
+            "d": "قابلية التوسع"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) التلاعب بالبيانات وتغييرها دون إذن يمثل انتهاكاً لسلامة البيانات (Integrity)."
+        },
+        {
+          "id": 3,
+          "question": "أدى هجوم حجب الخدمة الموزع (DDoS) إلى إغراق موقع بنك بالطلبات مما جعله غير متاح للعملاء. ما نوع هذا الحادث الأمني؟",
+          "code": "",
+          "options": {
+            "a": "إفصاح عن المعلومات (انتهاك السرية)",
+            "b": "تلاعب بالبيانات (انتهاك السلامة)",
+            "c": "تعطيل الخدمة (انتهاك التوافر)",
+            "d": "هندسة اجتماعية"
+          },
+          "answer": "c",
+          "explanation": "الإجابة: ج) انقطاع الخدمة أو عدم توفرها للمستخدمين يُصنف كتعطيل للخدمة (Service Disruption) ويؤثر على التوافر."
+        },
+        {
+          "id": 4,
+          "question": "ما الاختصار المكون من ثلاثة أحرف للتقنية التي تنشئ خطاً أو نفقاً افتراضياً خاصاً ومشفراً عبر الإنترنت للاتصال الآمن؟",
+          "code": "",
+          "options": {
+            "a": "DMZ",
+            "b": "VPN",
+            "c": "DNS",
+            "d": "URL"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) الشبكة الخاصة الافتراضية (VPN) تشفر البيانات المنقولة عبر الشبكات العامة لحمايتها."
+        },
+        {
+          "id": 5,
+          "question": "ما الاختصار المكون من ثلاثة أحرف للمنطقة المعزولة التي توضع فيها الخوادم المكشوفة للخارج (مثل خوادم الويب) بشكل منفصل عن الشبكة الداخلية؟",
+          "code": "",
+          "options": {
+            "a": "VPN",
+            "b": "CPU",
+            "c": "DMZ",
+            "d": "LAN"
+          },
+          "answer": "c",
+          "explanation": "الإجابة: ج) المنطقة منزوعة السلاح (DMZ) تفصل الخوادم المتصلة بالإنترنت عن الشبكة الداخلية الحساسة."
+        },
+        {
+          "id": 6,
+          "question": "ما المصطلح الذي يطلق على مفهوم وضع طبقات متعددة من الإجراءات الأمنية لحماية النظام؟",
+          "code": "",
+          "options": {
+            "a": "نقطة الفشل الوحيدة",
+            "b": "الدفاع في العمق (Defense in Depth)",
+            "c": "التقييم الإرشادي",
+            "d": "سياسة الوصول المفتوح"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) الدفاع في العمق يعني تطبيق عدة طبقات حماية متتالية بحيث إذا تم اختراق طبقة تتصدى له الطبقات الأخرى."
+        },
+        {
+          "id": 7,
+          "question": "وفقاً لمعادلة تقييم المخاطر في المنهج، كيف يتم حساب درجة (حجم) الخطر؟",
+          "code": "",
+          "options": {
+            "a": "درجة الخطر = درجة التأثير + درجة الاحتمالية",
+            "b": "درجة الخطر = درجة التأثير × درجة الاحتمالية",
+            "c": "درجة الخطر = درجة التأثير ÷ درجة الاحتمالية",
+            "d": "درجة الخطر = درجة التأثير وحدها"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) درجة الخطر = درجة التأثير (حجم الضرر) × درجة الاحتمالية (مدى احتمال وقوع الحدث)."
+        },
+        {
+          "id": 8,
+          "question": "في مصفوفة تقييم المخاطر، ما المخاطر التي يجب معالجتها وإعطاؤها الأولوية القصوى أولاً؟",
+          "code": "",
+          "options": {
+            "a": "المخاطر ذات التأثير المنخفض والاحتمالية المنخفضة",
+            "b": "المخاطر ذات التأثير العالي والاحتمالية العالية (المخاطر الحرجة)",
+            "c": "المخاطر ذات التأثير المنخفض والاحتمالية العالية",
+            "d": "المخاطر ذات التأثير العالي والاحتمالية المنخفضة جداً"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) المخاطر ذات التأثير المرتفع والاحتمالية المرتفعة تمثل أعلى أولوية ويجب التعامل معها أولاً."
+        },
+        {
+          "id": 9,
+          "question": "أثناء الاستجابة للحوادث الأمنية، ما الترتيب الصحيح للخطوات بعد اكتشاف برمجية خبيثة؟",
+          "code": "",
+          "options": {
+            "a": "الاستعادة -> إزالة السبب -> الاحتواء",
+            "b": "الاحتواء (منع انتشار الضرر) -> إزالة السبب (القضاء على البرمجية/الثغرة) -> الاستعادة (إعادة التشغيل الطبيعي)",
+            "c": "إزالة السبب -> الاستعادة -> الاحتواء",
+            "d": "تجاهل الإصابة وإعادة تشغيل الخوادم دون عزلها"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) يجب أولاً منع انتشار الضرر (الاحتواء)، ثم إزالة السبب الجذري، ثم استعادة النظام."
+        },
+        {
+          "id": 10,
+          "question": "ماذا يحدث إذا بدأت المؤسسة مرحلة 'الاستعادة' قبل 'إزالة التهديد والسبب الجذري'؟",
+          "code": "",
+          "options": {
+            "a": "يصبح النظام محصناً تماماً ضد الهجمات المستقبلية",
+            "b": "تبقى البرمجية الخبيثة أو الثغرة المستغلة موجودة في النظام، وقد يتكرر نفس الحادث الأمني مرة أخرى",
+            "c": "تُفك تشفيرات جميع الملفات تلقائياً",
+            "d": "يقوم الجدار الناري بحظر جميع الموظفين"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) الاستعادة قبل إزالة السبب تعني بقاء التهديد نشطاً مما يؤدي إلى تكرار الاختراق."
+        },
+        {
+          "id": 11,
+          "question": "ما مبدأ الأمن السيبراني الذي يقوم على قاعدة 'لا تثق أبداً، وتحقق دائماً' (Never trust, always verify) لجميع المستخدمين والأجهزة داخل الشبكة وخارجها؟",
+          "code": "",
+          "options": {
+            "a": "الثقة المطلقة بالمحيط",
+            "b": "انعدام الثقة (Zero Trust)",
+            "c": "الثقة الضمنية",
+            "d": "الوصول المجهول"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) نموذج انعدام الثقة (Zero Trust) يفترض عدم موثوقية أي طلب تلقائياً ويفرض التحقق المستمر من الهوية والصلاحيات."
+        },
+        {
+          "id": 12,
+          "question": "أي مما يلي يُعد مثالاً على المصادقة متعددة العوامل (MFA)؟",
+          "code": "",
+          "options": {
+            "a": "إدخال كلمة المرور ثم إعادة كتابتها مرة أخرى للتأكيد",
+            "b": "إدخال كلمة المرور (شيء تعرفه) بالإضافة إلى رمز تحقق يُرسل لهاتفك (شيء تملكه)",
+            "c": "الدخول باسم المستخدم فقط دون كلمة مرور",
+            "d": "كتابة الرقم السري على ورقة ملصقة بالشاشة"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) المصادقة متعددة العوامل تجمع بين عاملين مختلفين أو أكثر للتحقق من هوية المستخدم."
+        },
+        {
+          "id": 13,
+          "question": "ما المقصود بهجوم 'التصيد الاحتيالي' (Phishing)؟",
+          "code": "",
+          "options": {
+            "a": "تشفير الأقراص الصلبة للنسخ الاحتياطي",
+            "b": "خداع المستخدمين عبر رسائل بريد إلكتروني أو روابط مزيفة لسرقة بياناتهم السرية أو تثبيت برمجيات خبيثة",
+            "c": "قياس سرعة اتصال الإنترنت",
+            "d": "وضع الخوادم العامة في منطقة DMZ"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) التصيد هو أسلوب هندسة اجتماعية ينتحل صفة جهة موثوقة لخداع الضحية والحصول على معلومات حساسة."
+        },
+        {
+          "id": 14,
+          "question": "كيف يحمي 'الجدار الناري' (Firewall) الشبكة؟",
+          "code": "",
+          "options": {
+            "a": "يقوم بتبريد مكونات الخادم المادية",
+            "b": "يراقب ويتحكم في حركة البيانات الداخلة والخارجة من الشبكة ويسمح بها أو يمنعها وفق قواعد أمنية محددة",
+            "c": "يزيد من تباين الألوان في صفحات الويب",
+            "d": "يكتب الأكواد البرمجية تلقائياً"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) يعمل الجدار الناري كحاجز تفتيش لحركة مرور البيانات بين الشبكة الداخلية والشبكات الخارجية."
+        },
+        {
+          "id": 15,
+          "question": "أي طبقة من طبقات الدفاع غالباً ما تكون الأسهل للمهاجم لتجاوزها إذا لم يتم تدريب الموظفين وتوعيتهم؟",
+          "code": "",
+          "options": {
+            "a": "التشفير القوي AES-256",
+            "b": "العنصر البشري (عبر الهندسة الاجتماعية والتصيد الاحتيالي)",
+            "c": "وحدات أمان الأجهزة",
+            "d": "ماسحات قزحية العين"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) استغلال الخطأ البشري عبر الخداع أسهل على المهاجمين من كسر خوارزميات التشفير القوية."
+        },
+        {
+          "id": 16,
+          "question": "ما الفائدة الرئيسية من وضع خادم الويب العام داخل منطقة (DMZ) بدلاً من وضعه داخل الشبكة الداخلية (LAN)؟",
+          "code": "",
+          "options": {
+            "a": "منح الزوار الخارجيين وصولاً مباشراً لقواعد بيانات الرواتب الداخلية",
+            "b": "أنه حتى لو تم اختراق خادم الويب العام، تظل الشبكة الداخلية معزولة ومحمية من المهاجم",
+            "c": "إلغاء التشفير على خادم الويب",
+            "d": "الاستغناء التام عن الجدران النارية"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) تعمل منطقة DMZ كمنطقة عازلة تمنع المهاجم الذي يخترق خادماً عاماً من الانتقال بسهولة إلى الشبكة الداخلية."
+        },
+        {
+          "id": 17,
+          "question": "ما الفرق الدقيق بين 'الثغرة الأمنية' (Vulnerability) و'التهديد' (Threat)؟",
+          "code": "",
+          "options": {
+            "a": "الثغرة هي نقطة ضعف في النظام، بينما التهديد هو خطر أو مهاجم محتمل قد يستغل تلك الثغرة لإحداث ضرر",
+            "b": "التهديد هو تحديث برمجي، بينما الثغرة هي برنامج مكافحة فيروسات",
+            "c": "كلاهما يحملان نفس المعنى تماماً",
+            "d": "الثغرة توجد في الأجهزة فقط، بينما التهديد يوجد في الملفات الورقية فقط"
+          },
+          "answer": "a",
+          "explanation": "الإجابة: أ) الثغرة هي خلل أو ضعف في التصميم أو الإعدادات، والتهديد هو ما يستغل هذا الضعف."
+        },
+        {
+          "id": 18,
+          "question": "سؤال مقالي (اختيار من متعدد): علل: لماذا يوفر تطبيق طبقات متعددة من الإجراءات الأمنية (الدفاع في العمق) حماية أفضل للمؤسسة من الاعتماد على الجدار الناري وحده؟",
+          "code": "",
+          "options": {
+            "a": "لأن الجدار الناري لا يفيد في فحص أي حركة بيانات",
+            "b": "لأنه لا توجد وسيلة حماية واحدة مثالية بنسبة 100%؛ فإذا تم اختراق الجدار الناري (مثلاً عبر التصيد)، تتصدى الطبقات الأخرى مثل المصادقة متعددة العوامل والتشفير وأنظمة كشف التسلل للهجوم وتحد من الضرر",
+            "c": "لأن وجود عدة جدران يبطئ الإنترنت فيمل المهاجم",
+            "d": "لأن الدفاع في العمق يلغي الحاجة لكلمات المرور"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) تعدد الطبقات يمنع وجود نقطة فشل وحيدة، فإذا سقط خط دفاع توجد خطوط دفاع إضافية."
+        },
+        {
+          "id": 19,
+          "question": "سؤال مقالي (اختيار من متعدد): نقل مستشفى سجلات المرضى إلى خدمة سحابية وسمح للأطباء بالوصول إليها من المنزل. بتطبيق مبدأي 'انعدام الثقة' و'الدفاع في العمق'، ما الإجراءان المناسبان وأين يفيد كل منهما، وما الخطر الذي قد يظل قائماً؟",
+          "code": "",
+          "options": {
+            "a": "استخدام VPN مع المصادقة متعددة العوامل (MFA) لتشفير الاتصال والتحقق من هوية الطبيب، وتطبيق صلاحيات الوصول الأقل (RBAC) لحماية السجلات؛ والخطر المتبقي هو ترك الطبيب جهازه المنزلي مفتوحاً أو تعرضه للتصيد",
+            "b": "إلغاء كلمات المرور لتسريع دخول الأطباء؛ ولا يتبقى أي خطر",
+            "c": "نشر السجلات على موقع عام بدون تشفير؛ والخطر الوحيد هو بطء التحميل",
+            "d": "السماح لأي مستخدم على الإنترنت بالاطلاع على السجلات؛ ولا توجد مخاطر"
+          },
+          "answer": "a",
+          "explanation": "الإجابة: أ) VPN يحمي البيانات أثناء النقل، وMFA وصلاحيات الوصول تطبق Zero Trust، بينما يظل العنصر البشري وأمن الجهاز المنزلي خطراً متبقياً."
+        },
+        {
+          "id": 20,
+          "question": "سؤال مقالي (اختيار من متعدد): قيّم العبارة التالية: 'يمكن تحديد حجم الخطر من خلال درجة التأثير وحدها.' هل العبارة صحيحة أم خاطئة، ولماذا؟",
+          "code": "",
+          "options": {
+            "a": "صحيحة، لأن الاحتمالية لا تؤثر في تقييم المخاطر",
+            "b": "خاطئة، لأن درجة الخطر = درجة التأثير × درجة الاحتمالية؛ فحدث ذو تأثير كبير لكن احتمالية وقوعه شبه معدومة يختلف في أولويته عن حدث عالي التأثير وعالي الاحتمالية",
+            "c": "صحيحة، لأن جميع المخاطر تقع بنسبة 100%",
+            "d": "خاطئة، لأن الخطر يُقاس بتكلفة الشاشة فقط"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) التقييم الدقيق للمخاطر يتطلب دمج عامل التأثير مع عامل الاحتمالية لتحديد الأولويات."
+        }
+      ]
+    },
+    {
+      "modelId": 7,
+      "title": "النموذج الثالث (عربي) - الوحدة الثالثة",
+      "subtitle": "تطبيقات الويب وتقنيات الواجهة الأمامية",
+      "questions": [
+        {
+          "id": 1,
+          "question": "ما الطبقات الثلاث (Three Tiers) التي تتكون منها بنية تطبيقات الويب القياسية؟",
+          "code": "",
+          "options": {
+            "a": "الشاشة، لوحة المفاتيح، الفأرة",
+            "b": "الواجهة الأمامية (Frontend)، الواجهة الخلفية (Backend)، قاعدة البيانات (Database)",
+            "c": "HTML، CSS، جهاز التوجيه",
+            "d": "الجدار الناري، VPN، DMZ"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) يتكون تطبيق الويب من الواجهة الأمامية (التفاعل)، الواجهة الخلفية (المعالجة على الخادم)، وقاعدة البيانات (التخزين)."
+        },
+        {
+          "id": 2,
+          "question": "أي طبقة من طبقات تطبيق الويب تمثل الجزء المرئي على الشاشة الذي يتعامل معه المستخدم مباشرة في المتصفح؟",
+          "code": "",
+          "options": {
+            "a": "قاعدة البيانات (Database)",
+            "b": "الواجهة الخلفية (Backend)",
+            "c": "الواجهة الأمامية (Frontend)",
+            "d": "نواة النظام"
+          },
+          "answer": "c",
+          "explanation": "الإجابة: ج) الواجهة الأمامية هي الشاشة التي يراها المستخدم ويتفاعل معها (مثل شاشة البحث ونماذج الإدخال)."
+        },
+        {
+          "id": 3,
+          "question": "ما الدور الأساسي للواجهة الخلفية (Backend) في تطبيقات الويب؟",
+          "code": "",
+          "options": {
+            "a": "عرض الألوان والخطوط مباشرة على شاشة المستخدم",
+            "b": "المعالجة الخفية من جانب الخادم التي تستقبل الطلبات وتطبق قواعد التطبيق وتتخذ القرارات وتتواصل مع قاعدة البيانات",
+            "c": "تخزين الجداول الخام دون أي منطق برمجي",
+            "d": "تصنيع الرقائق الإلكترونية"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) الواجهة الخلفية تعمل على الخادم وتنفذ عمليات مثل التحقق من تسجيل الدخول والبحث عن المنتجات."
+        },
+        {
+          "id": 4,
+          "question": "أي طبقة في تطبيق الويب مسؤولة عن تنظيم وتخزين واسترجاع وإدارة البيانات مثل معلومات المنتجات وسجل الطلبات؟",
+          "code": "",
+          "options": {
+            "a": "الواجهة الأمامية (Frontend)",
+            "b": "قاعدة البيانات (Database)",
+            "c": "ملف التنسيق CSS",
+            "d": "ذاكرة المتصفح المؤقتة"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) قاعدة البيانات تحفظ السجلات والبيانات وتوفرها عند الحاجة إليها من قبل الواجهة الخلفية."
+        },
+        {
+          "id": 5,
+          "question": "في متجر إلكتروني، عند البحث عن منتج، ما التسلسل الصحيح لتدفق تعاون الطبقات الثلاث؟",
+          "code": "",
+          "options": {
+            "a": "تستقبل الواجهة الأمامية كلمات البحث -> ترسلها للواجهة الخلفية -> تطلب الخلفية من قاعدة البيانات المنتجات المطابقة -> تعيد القاعدة النتائج للخلفية -> ترسلها الخلفية للأمامية -> تعرضها الأمامية للمستخدم",
+            "b": "تعرض قاعدة البيانات الشاشة -> يكتب المستخدم في القاعدة -> تتحقق الأمامية من كلمة المرور",
+            "c": "تتصل الواجهة الأمامية بقاعدة البيانات مباشرة دون خادم -> تتوقف الخلفية",
+            "d": "تستقبل الخلفية الكلمات من المستخدم -> ترسل القاعدة بريداً -> تحذف الأمامية البيانات"
+          },
+          "answer": "a",
+          "explanation": "الإجابة: أ) تتعاون الطبقات الثلاث بالترتيب: Frontend <-> Backend <-> Database لاستقبال الطلب ومعالجته وعرض النتيجة."
+        },
+        {
+          "id": 6,
+          "question": "ما التقنية الأساسية في الواجهة الأمامية المسؤولة عن بناء هيكل الصفحة ومحتواها الدلالي (العناوين، الفقرات، الروابط، القوائم)؟",
+          "code": "",
+          "options": {
+            "a": "CSS",
+            "b": "JavaScript",
+            "c": "HTML",
+            "d": "SQL"
+          },
+          "answer": "c",
+          "explanation": "الإجابة: ج) لغة HTML تحدد البنية الهيكلية ومحتوى صفحة الويب."
+        },
+        {
+          "id": 7,
+          "question": "ما التقنية التي تتحكم في المظهر المرئي وتنسيق الألوان والخطوط وتخطيط العناصر في صفحة الويب؟",
+          "code": "",
+          "options": {
+            "a": "HTML",
+            "b": "CSS",
+            "c": "JavaScript",
+            "d": "Python"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) لغة CSS مسؤولة عن المظهر والتصميم البصري لصفحات الويب."
+        },
+        {
+          "id": 8,
+          "question": "ما المصطلح الذي يطلق على التقنية التي تضيف السلوك والتفاعلية (مثل تصفية نتائج البحث لحظياً والتحقق من النماذج) إلى صفحة الويب؟",
+          "code": "",
+          "options": {
+            "a": "HTML",
+            "b": "CSS",
+            "c": "JavaScript",
+            "d": "HTTP"
+          },
+          "answer": "c",
+          "explanation": "الإجابة: ج) لغة JavaScript تضيف التفاعل والديناميكية لسلوك الصفحة في المتصفح."
+        },
+        {
+          "id": 9,
+          "question": "ما المصطلح الذي يشير إلى مفهوم التصميم الذي يتم فيه ضبط تخطيط الصفحة تلقائياً ليناسب مختلف أحجام الشاشات (الهواتف، الأجهزة اللوحية، الحواسيب)؟",
+          "code": "",
+          "options": {
+            "a": "التصميم الثابت (Static Design)",
+            "b": "تصميم الويب المتجاوب (Responsive Web Design)",
+            "c": "تطبيع قواعد البيانات",
+            "d": "التقييم الإرشادي"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) التصميم المتجاوب يجعل الصفحة تتكيف تلقائياً مع أبعاد شاشة الجهاز المستخدم."
+        },
+        {
+          "id": 10,
+          "question": "لماذا يُعد استخدام وسوم HTML الدلالية (Semantic HTML مثل `<header>` و `<article>` و `<nav>`) مهماً؟",
+          "code": "",
+          "options": {
+            "a": "لأنها تربط الموقع تلقائياً بقاعدة بيانات SQL",
+            "b": "لأنها تعطي معنى واضحاً لبنية المحتوى، مما يحسّن ظهور الموقع في محركات البحث (SEO) ويسهّل قراءته لذوي الإعاقة البصرية",
+            "c": "لأنها تغني عن استخدام CSS و JavaScript",
+            "d": "لأنها تشفر كلمات المرور على الخادم"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) الوسوم الدلالية تساعد محركات البحث وبرامج قراءة الشاشة على فهم أهمية وأقسام المحتوى."
+        },
+        {
+          "id": 11,
+          "question": "في تطبيقات التواصل الاجتماعي (SNS)، أي طبقة تتولى 'معالجة الإشعارات' و'تحديد الجمهور المسموح له برؤية المنشور'؟",
+          "code": "",
+          "options": {
+            "a": "الواجهة الأمامية (Frontend)",
+            "b": "الواجهة الخلفية (Backend)",
+            "c": "قاعدة البيانات (Database)",
+            "d": "CSS"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) العمليات المنطقية مثل تحديد صلاحيات رؤية المنشور وإرسال الإشعارات تتم في الواجهة الخلفية على الخادم."
+        },
+        {
+          "id": 12,
+          "question": "في تطبيقات التواصل الاجتماعي (SNS)، أي طبقة مسؤولة عن 'تخزين بيانات المنشورات' و'تخزين علاقات المتابعة بين المستخدمين'؟",
+          "code": "",
+          "options": {
+            "a": "الواجهة الأمامية (Frontend)",
+            "b": "الواجهة الخلفية (Backend)",
+            "c": "قاعدة البيانات (Database)",
+            "d": "JavaScript"
+          },
+          "answer": "c",
+          "explanation": "الإجابة: ج) حفظ بيانات المنشورات وسجلات المتابعة يتم في قاعدة البيانات."
+        },
+        {
+          "id": 13,
+          "question": "في تطبيقات التواصل الاجتماعي (SNS)، أي طبقة تمثل 'شاشة عرض التايم لاين (Timeline)' و'شاشة كتابة منشور جديد'؟",
+          "code": "",
+          "options": {
+            "a": "الواجهة الأمامية (Frontend)",
+            "b": "الواجهة الخلفية (Backend)",
+            "c": "قاعدة البيانات (Database)",
+            "d": "DMZ"
+          },
+          "answer": "a",
+          "explanation": "الإجابة: أ) الشاشات التي تظهر للمستخدم ويتفاعل معها مباشرة تنتمي للواجهة الأمامية."
+        },
+        {
+          "id": 14,
+          "question": "تأمل الكود التالي: أي تقنية مسؤولة عن السلوك التفاعلي `onclick` الذي يظهر رسالة تنبيه عند النقر على الزر؟",
+          "code": "<button style=\"color: white; background: blue;\" onclick=\"alert('Submitted!')\">Send</button>",
+          "options": {
+            "a": "HTML (وسم `<button>`)",
+            "b": "CSS (خاصية `style`)",
+            "c": "JavaScript (`alert('Submitted!')`)",
+            "d": "قاعدة البيانات"
+          },
+          "answer": "c",
+          "explanation": "الإجابة: ج) HTML أنشأ الزر، وCSS نسّق ألوانه، بينما JavaScript نفذت التفاعل عند النقر."
+        },
+        {
+          "id": 15,
+          "question": "أي مما يلي يُعد مثالاً على معالجة الواجهة الخلفية (Backend) وليس الواجهة الأمامية؟",
+          "code": "",
+          "options": {
+            "a": "تغيير لون الزر عند تمرير الفأرة باستخدام CSS",
+            "b": "التحقق من صحة كلمة مرور المستخدم ومطابقتها مع السجلات المحفوظة عند تسجيل الدخول",
+            "c": "إظهار قائمة منسدلة عند النقر",
+            "d": "عرض عنوان الصفحة بخط عريض"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) التحقق من الهوية والمصادقة يتم بشكل آمن على الخادم (Backend)."
+        },
+        {
+          "id": 16,
+          "question": "ما وظيفة واجهة برمجة التطبيقات (API) في تطبيقات الويب الحديثة؟",
+          "code": "",
+          "options": {
+            "a": "السماح للواجهة الأمامية والخلفية (أو الخدمات الخارجية) بتبادل البيانات بشكل منظم",
+            "b": "تنظيف مراوح الحاسوب من الأتربة",
+            "c": "استبدال وسوم HTML بلغة الآلة",
+            "d": "منع تحميل ملفات CSS"
+          },
+          "answer": "a",
+          "explanation": "الإجابة: أ) تعمل API كوسيط برمجي لتبادل الطلبات والبيانات بين مكونات التطبيق."
+        },
+        {
+          "id": 17,
+          "question": "أي عبارة تصف البنية ثلاثية الطبقات لتطبيقات الويب بأدق صورة؟",
+          "code": "",
+          "options": {
+            "a": "الواجهة الأمامية تتولى تخزين وإدارة البيانات الدائمة",
+            "b": "الواجهة الخلفية هي الجزء الذي يتفاعل معه المستخدم مباشرة في المتصفح",
+            "c": "استجابةً لإجراءات المستخدم، تتعاون الواجهة الأمامية والخلفية وقاعدة البيانات معاً لتنفيذ المعالجة",
+            "d": "قاعدة البيانات تعرض الشاشات للمستخدمين مباشرة"
+          },
+          "answer": "c",
+          "explanation": "الإجابة: ج) جوهر البنية ثلاثية الطبقات هو تكامل الأدوار بين الواجهة الأمامية والخلفية وقاعدة البيانات."
+        },
+        {
+          "id": 18,
+          "question": "سؤال مقالي (اختيار من متعدد): اشرح كيف تتعاون الطبقات الثلاث لتطبيق ويب عندما ينشر مستخدم صورة على تطبيق تواصل اجتماعي.",
+          "code": "",
+          "options": {
+            "a": "تستقبل الواجهة الأمامية الصورة والنص وترسلهما للواجهة الخلفية؛ تتحقق الخلفية من صلاحية المستخدم وتعالج الصورة ثم ترسلها لقاعدة البيانات لحفظها؛ وبعد الحفظ تؤكد الخلفية النجاح فتقوم الأمامية بعرض المنشور",
+            "b": "تفتح قاعدة البيانات الكاميرا وتعدل الألوان بـ CSS وترسل الصورة دون الحاجة لخادم",
+            "c": "تحفظ الواجهة الأمامية الصورة داخل وسوم HTML دائماً دون قاعدة بيانات",
+            "d": "تعرض الواجهة الخلفية الصورة على الشاشة دون إرسال أي بيانات للمتصفح"
+          },
+          "answer": "a",
+          "explanation": "الإجابة: أ) الواجهة الأمامية تستقبل وتعرض، الخلفية تعالج وتتحقق، وقاعدة البيانات تخزن المنشور."
+        },
+        {
+          "id": 19,
+          "question": "سؤال مقالي (اختيار من متعدد): اشرح كيف تساهم كل من HTML و CSS و JavaScript في بناء صفحة مكتبة إلكترونية تعرض قائمة كتب، وتتميز بتنسيق جذاب، وتقوم بتصفية النتائج فور كتابة المستخدم.",
+          "code": "",
+          "options": {
+            "a": "تبني HTML هيكل مربع البحث وقائمة الكتب؛ وتنسق CSS التخطيط والألوان والخطوط؛ وتستجيب JavaScript للكتابة لتصفية الكتب المعروضة تفاعلياً",
+            "b": "تنشئ CSS قائمة الكتب؛ وتحدد JavaScript ألوان الخطوط؛ وتنفذ HTML استعلامات قاعدة البيانات",
+            "c": "تحدد JavaScript العناوين الثابتة؛ وتنسق HTML الهوامش؛ وتصفي CSS نتائج البحث",
+            "d": "جميعها تؤدي نفس وظيفة التنسيق البصري فقط"
+          },
+          "answer": "a",
+          "explanation": "الإجابة: أ) HTML للبنية، CSS للمظهر، وJavaScript للسلوك والتفاعلية."
+        },
+        {
+          "id": 20,
+          "question": "سؤال مقالي (اختيار من متعدد): يجب أن يظهر موقع إخباري بشكل جيد على الهواتف المحمولة وأن يسهل العثور عليه عبر محركات البحث. ما الخيار الأنسب لتحقيق الهدفين معاً؟",
+          "code": "",
+          "options": {
+            "a": "استخدام عرض ثابت 1200 بكسل ووضع كل النصوص داخل وسوم `<div>`",
+            "b": "تطبيق التصميم المتجاوب (Responsive Design) لتكييف التخطيط مع شاشات الهواتف، واستخدام وسوم HTML الدلالية (`<article>` و `<h1>` و `<nav>`) لتحسين أرشفة محركات البحث (SEO)",
+            "c": "تعطيل ملفات CSS على الهواتف وإخفاء العناوين عن محركات البحث",
+            "d": "عرض الأخبار داخل نوافذ تنبيه JavaScript فقط"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) التصميم المتجاوب يحسّن تجربة الهاتف، والوسوم الدلالية تحسّن ظهور الموقع في محركات البحث."
+        }
+      ]
+    },
+    {
+      "modelId": 8,
+      "title": "النموذج الرابع (عربي) - الوحدة الرابعة",
+      "subtitle": "خصائص الوسائط وتصميم واجهة وتجربة المستخدم وتحسين المواقع",
+      "questions": [
+        {
+          "id": 1,
+          "question": "أي عبارة تقارن بدقة بين التلفزيون ووسائل التواصل الاجتماعي (SNS) كوسائط اتصال؟",
+          "code": "",
+          "options": {
+            "a": "التلفزيون يتيح تفاعلاً ثنائي الاتجاه، بينما وسائل التواصل الاجتماعي أحادية الاتجاه",
+            "b": "التلفزيون يصل لجمهور كبير في آنٍ واحد لكنه أحادي الاتجاه، بينما وسائل التواصل الاجتماعي ثنائية الاتجاه وتنشر المعلومات بسرعة فائقة عبر المشاركة",
+            "c": "لا يمكن للتلفزيون أو وسائل التواصل عرض الفيديو",
+            "d": "التلفزيون يتطلب متصفح إنترنت، بينما وسائل التواصل تعمل بدون كهرباء"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) التلفزيون وسيلة بث جماهيري أحادية الاتجاه، بينما تتيح وسائل التواصل الاجتماعي التفاعل ثنائي الاتجاه والانتشار السريع."
+        },
+        {
+          "id": 2,
+          "question": "ما أبرز نقطة قوة وأبرز قيد للموقع الإلكتروني كوسيلة إعلامية؟",
+          "code": "",
+          "options": {
+            "a": "نقطة القوة: يعمل بدون إنترنت؛ القيد: يعرض نصوصاً فقط",
+            "b": "نقطة القوة: يجمع أنواعاً متعددة من المحتوى (نص، صور، فيديو) ويمكن تحديثه في أي وقت؛ القيد: يتطلب اتصالاً بالإنترنت ويصل غالباً لمن يبحث عنه أو يزوره",
+            "c": "نقطة القوة: يرسل تنبيهات تلقائية لكل البشر؛ القيد: لا يمكن تحديثه أبداً",
+            "d": "نقطة القوة: وسيلة صوتية فقط؛ القيد: لا يدعم النماذج"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) الموقع الإلكتروني غني بالوسائط وسهل التحديث، لكنه يحتاج لاتصال بالإنترنت ومبادرة من المستخدم لزيارته."
+        },
+        {
+          "id": 3,
+          "question": "لماذا تلجأ المؤسسات عملياً إلى الجمع بين عدة وسائط إعلامية (مثل إعلان تلفزيوني يوجه الجمهور إلى موقع إلكتروني وحسابات التواصل الاجتماعي)؟",
+          "code": "",
+          "options": {
+            "a": "لأن القوانين تمنع استخدام وسيلة واحدة بمفردها",
+            "b": "لأنه لا توجد وسيلة واحدة مثالية لكل غرض؛ فالجمع بينها يستفيد من الانتشار الواسع للتلفزيون والتفاصيل الكاملة للموقع والتفاعل السريع لوسائل التواصل",
+            "c": "لأن المواقع الإلكترونية لا تعرض الصور بدون إعلان تلفزيوني",
+            "d": "لأن الراديو والصحف الورقية مطابقة تماماً لوسائل التواصل"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) اختيار الوسيلة المناسبة للجمهور والغرض والدمج بينها يحقق أفضل نتيجة حيث تكمل كل وسيلة الأخرى."
+        },
+        {
+          "id": 4,
+          "question": "ما المصطلح الذي يطلق على المخطط الهيكلي الأولي الذي يوضح أماكن وضع المعلومات وأولويتها في صفحة الويب قبل اختيار الألوان والخطوط؟",
+          "code": "",
+          "options": {
+            "a": "الشخصية الافتراضية (Persona)",
+            "b": "الإطار السلكي (Wireframe)",
+            "c": "معدل الارتداد (Bounce Rate)",
+            "d": "التقييم الإرشادي"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) الإطار السلكي (Wireframe) هو مخطط تخطيطي يحدد توزيع العناصر وأولوية المحتوى في الصفحة."
+        },
+        {
+          "id": 5,
+          "question": "ما مبادئ التصميم البصري الأربعة التي يرمز إليها الاختصار الإنجليزي (CRAP)؟",
+          "code": "",
+          "options": {
+            "a": "الألوان، الدقة، الحركة، البكسل",
+            "b": "التباين (Contrast)، التكرار (Repetition)، المحاذاة (Alignment)، التقارب (Proximity)",
+            "c": "الكود، التجاوب، الوصول، الأداء",
+            "d": "المحتوى، التوجيه، البنية، البروتوكول"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) مبادئ CRAP الأربعة هي: التباين، التكرار، المحاذاة، والتقارب."
+        },
+        {
+          "id": 6,
+          "question": "أي مبدأ من مبادئ التصميم (CRAP) ينص على تجميع العناصر المرتبطة ببعضها قريباً من بعضها وفصل العناصر غير المرتبطة بمساحات فارغة؟",
+          "code": "",
+          "options": {
+            "a": "التباين (Contrast)",
+            "b": "التكرار (Repetition)",
+            "c": "المحاذاة (Alignment)",
+            "d": "التقارب (Proximity)"
+          },
+          "answer": "d",
+          "explanation": "الإجابة: د) مبدأ التقارب (Proximity) ينظم العناصر بصرياً في مجموعات منطقية تسهل على العين فهمها."
+        },
+        {
+          "id": 7,
+          "question": "أي مبدأ من مبادئ التصميم (CRAP) يجعل العناصر المهمة (مثل زر الإرسال الرئيسي أو العنوان) تبرز بوضوح عن بقية العناصر عبر الاختلاف في الحجم أو اللون؟",
+          "code": "",
+          "options": {
+            "a": "التباين (Contrast)",
+            "b": "التقارب (Proximity)",
+            "c": "التكرار (Repetition)",
+            "d": "المحاذاة (Alignment)"
+          },
+          "answer": "a",
+          "explanation": "الإجابة: أ) التباين (Contrast) يوجه انتباه المستخدم للعناصر الأساسية ويحسن وضوح القراءة."
+        },
+        {
+          "id": 8,
+          "question": "ما المصطلح الذي يطلق على منهج التصميم الذي يصمم المواقع والخدمات من منظور المستخدم واحتياجاته، وما اختصاره المكون من ثلاثة أحرف؟",
+          "code": "",
+          "options": {
+            "a": "التصميم المتمحور حول المستخدم (User-Centered Design - UCD)",
+            "b": "محدد موقع الموارد الموحد (URL)",
+            "c": "الناقل التسلسلي العام (USB)",
+            "d": "رسومات واجهة المستخدم (UIG)"
+          },
+          "answer": "a",
+          "explanation": "الإجابة: أ) التصميم المتمحور حول المستخدم (UCD) يضع احتياجات المستخدم وتجربته في صميم عملية التصميم."
+        },
+        {
+          "id": 9,
+          "question": "ما المقصود بـ 'الشخصية الافتراضية' (Persona) في تصميم واجهة وتجربة المستخدم (UI/UX)؟",
+          "code": "",
+          "options": {
+            "a": "ملف تعريفي تخيلي واقعي يمثل شريحة من المستخدمين المستهدفين (بما يشمل أهدافهم واحتياجاتهم وبيئة استخدامهم) لتوجيه قرارات التصميم",
+            "b": "كلمة مرور مدير الخادم",
+            "c": "دالة برمجية لحساب عدد المشاهدات",
+            "d": "نوع من الجدران النارية للشبكات"
+          },
+          "answer": "a",
+          "explanation": "الإجابة: أ) تساعد الشخصية الافتراضية فريق التصميم على فهم احتياجات المستخدم الحقيقي واتخاذ قرارات متسقة."
+        },
+        {
+          "id": 10,
+          "question": "ما الفرق بين 'التقييم النوعي' (Qualitative) و'التقييم الكمي' (Quantitative) للموقع الإلكتروني؟",
+          "code": "",
+          "options": {
+            "a": "التقييم النوعي يحلل الأرقام والإحصاءات، بينما الكمي يجري مقابلات مع المستخدمين",
+            "b": "التقييم النوعي يلاحظ آراء المستخدمين وسلوكهم وانطباعاتهم، بينما التقييم الكمي يحلل الاستخدام بالاعتماد على البيانات الرقمية والمؤشرات",
+            "c": "كلاهما يعتمد على عدّ النقرات فقط",
+            "d": "التقييم النوعي يتم آلياً بواسطة الحاسوب، والكمي يتم بدون بيانات"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) التقييم النوعي يفسر 'لماذا' يتصرف المستخدم بطريقة معينة، بينما التقييم الكمي يقيس 'ماذا' يحدث بالأرقام."
+        },
+        {
+          "id": 11,
+          "question": "ما الاختصار المكون من حرفين للمؤشر الكمي الذي يوضح عدد مرات مشاهدة الصفحة (Page Views)؟",
+          "code": "",
+          "options": {
+            "a": "UV",
+            "b": "PV",
+            "c": "UX",
+            "d": "UI"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) PV هو اختصار Page Views (مشاهدات الصفحة)."
+        },
+        {
+          "id": 12,
+          "question": "في تحليلات الويب، ماذا يقيس 'معدل الارتداد' (Bounce Rate)؟",
+          "code": "",
+          "options": {
+            "a": "نسبة الزوار الذين أتموا عملية شراء بنجاح",
+            "b": "نسبة الزيارات التي غادر فيها المستخدمون الموقع بعد مشاهدة الصفحة الأولى فقط دون الانتقال لصفحات أخرى",
+            "c": "سرعة تحميل الصور على الهاتف",
+            "d": "عدد الخوادم في مركز البيانات"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) ارتفاع معدل الارتداد يعني أن الزوار يغادرون الموقع مباشرة من صفحة الدخول دون تفاعل."
+        },
+        {
+          "id": 13,
+          "question": "إلى ماذا يشير مؤشر 'معدل التحويل' (CVR - Conversion Rate) في تحليلات المواقع؟",
+          "code": "",
+          "options": {
+            "a": "نسبة الزيارات التي حققت الإجراء المستهدف (مثل الشراء أو التسجيل في الموقع)",
+            "b": "عدد الروابط المعطلة في الصفحة",
+            "c": "نسبة ملفات CSS إلى ملفات HTML",
+            "d": "نسبة المستخدمين من ضعاف البصر"
+          },
+          "answer": "a",
+          "explanation": "الإجابة: أ) يقيس معدل التحويل (CVR) مدى نجاح الموقع في دفع الزوار لإتمام الهدف المطلوب."
+        },
+        {
+          "id": 14,
+          "question": "أي وصف يعرّف 'التقييم الإرشادي' (Heuristic Evaluation) بدقة؟",
+          "code": "",
+          "options": {
+            "a": "طريقة يقوم فيها خبراء بتحديد مشكلات واجهة المستخدم استناداً إلى قواعد إرشادية ومبادئ عامة لسهولة الاستخدام",
+            "b": "طريقة يتم فيها تجميع البيانات الرقمية وتحليل سجلات الخادم آلياً",
+            "c": "إعداد نمطين مختلفين ومقارنتهما بالبيانات مع الزوار",
+            "d": "الطلب من المستخدمين كتابة كود HTML"
+          },
+          "answer": "a",
+          "explanation": "الإجابة: أ) يعتمد التقييم الإرشادي على فحص الخبراء للواجهة وفق معايير وقواعد قابلة الاستخدام."
+        },
+        {
+          "id": 15,
+          "question": "ما المقصود بـ 'اختبار A/B' (A/B Testing) في تحسين المواقع الإلكترونية؟",
+          "code": "",
+          "options": {
+            "a": "اختبار الموقع على نوعين فقط من الهواتف",
+            "b": "إعداد نسختين أو نمطين للتصميم (أ وب) ومقارنة بيانات تفاعل المستخدمين معهما لمعرفة أيهما أكثر فعالية",
+            "c": "التحقق من الترتيب الأبجدي للنصوص",
+            "d": "حذف قاعدة البيانات وإعادة بنائها"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) اختبار A/B يقارن بين بديلين للتصميم باستخدام البيانات الفعلية لاختيار الأفضل أداءً."
+        },
+        {
+          "id": 16,
+          "question": "إلى ماذا ترمز الحروف الأربعة في دورة التحسين المستمر (PDCA)؟",
+          "code": "",
+          "options": {
+            "a": "خطط (Plan)، نفّذ (Do)، تحقّق (Check)، حسّن/تصرّف (Act)",
+            "b": "صمّم، برمج، احفظ، احذف",
+            "c": "صفحة، بيانات، نقرة، دخول",
+            "d": "تجهيز، نشر، نسخ، أرشفة"
+          },
+          "answer": "a",
+          "explanation": "الإجابة: أ) دورة PDCA هي حلقة مستمرة تتكون من: التخطيط -> التنفيذ -> التحقق (التحليل) -> التحسين والتكرار."
+        },
+        {
+          "id": 17,
+          "question": "ما الترتيب الصحيح لمراحل 'التفكير التصميمي' (Design Thinking) الخمس؟",
+          "code": "",
+          "options": {
+            "a": "الاختبار -> النموذج الأولي -> التفكير -> التعريف -> التعاطف",
+            "b": "التعاطف (Empathize) -> تحديد المشكلة (Define) -> توليد الأفكار (Ideate) -> بناء النموذج الأولي (Prototype) -> الاختبار (Test)",
+            "c": "تحديد المشكلة -> التعاطف -> الاختبار -> البرمجة -> النشر",
+            "d": "النموذج الأولي -> الاختبار -> التعاطف -> توليد الأفكار -> التعريف"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) يبدأ التفكير التصميمي بفهم المستخدم والتعاطف معه، ثم تحديد المشكلة، فابتكار الحلول، وبناء نموذج أولي، ثم اختباره."
+        },
+        {
+          "id": 18,
+          "question": "سؤال مقالي (اختيار من متعدد): علل: لماذا يقوم المصمم بإنشاء الشخصية الافتراضية (Persona) والإطار السلكي (Wireframe) قبل اختيار الألوان والخطوط؟",
+          "code": "",
+          "options": {
+            "a": "لأن استخدام الألوان ممنوع برمجياً قبل رسم الإطار السلكي",
+            "b": "لأن الشخصية الافتراضية تحدد احتياجات المستخدم المستهدف، والإطار السلكي يحدد أماكن العناصر وأولوية المعلومات، مما يساعد على الوصول لاتفاق مع أصحاب المصلحة حول الهيكل وسهولة الاستخدام قبل الانشغال بالتفاصيل الجمالية",
+            "c": "لأن الإطار السلكي يولد قواعد البيانات تلقائياً",
+            "d": "لأن الشخصية الافتراضية تغني عن اختبار الموقع مع المستخدمين"
+          },
+          "answer": "b",
+          "explanation": "الإجابة: ب) تحديد احتياجات المستخدم وهيكل الصفحة أولاً يضمن توافق الفريق ويوفر الوقت والجهد قبل التصميم البصري النهائي."
+        },
+        {
+          "id": 19,
+          "question": "سؤال مقالي (اختيار من متعدد): علل: لماذا ينبغي لفريق الموقع الإلكتروني استخدام كل من التقييم النوعي والتقييم الكمي معاً بدلاً من الاكتفاء بأحدهما فقط؟",
+          "code": "",
+          "options": {
+            "a": "لأن الأرقام في التقييم الكمي تكشف 'ماذا' يحدث وحجم المشكلة وأين تقع، بينما تكشف أصوات المستخدمين وملاحظاتهم في التقييم النوعي 'لماذا' تحدث المشكلة وكيف يمكن إصلاحها",
+            "b": "لأن التقييم الكمي يعمل في أيام محددة فقط من الأسبوع",
+            "c": "لأن التقييم النوعي يقيس درجة حرارة المعالج، والكمي يقيس مشاعر المستخدمين",
+            "d": "لأن الجمع بينهما يمنع إجراء أي تعديلات على الموقع"
+          },
+          "answer": "a",
+          "explanation": "الإجابة: أ) الأرقام تحدد الظاهرة ومكانها، وملاحظات المستخدمين تفسر السبب الجذري وراء هذه الأرقام."
+        },
+        {
+          "id": 20,
+          "question": "سؤال مقالي (اختيار من متعدد): يحصل موقع مدرسة جديد على زيارات كثيرة، لكن معظم الزوار يغادرون بعد مشاهدة الصفحة الأولى فقط. ما المؤشر الكمي الذي يكشف هذه المشكلة، وما الأسلوب النوعي لمعرفة سببها، وما الحل المرجح؟",
+          "code": "",
+          "options": {
+            "a": "المؤشر الكمي: ارتفاع معدل الارتداد (Bounce Rate)؛ الأسلوب النوعي: مراقبة المستخدمين أثناء تصفح الموقع أو مقابلتهم؛ الحل: تبسيط التنقل وإبراز الروابط المهمة بتباين واضح في الصفحة الرئيسية",
+            "b": "المؤشر الكمي: انخفاض مشاهدات الصفحة؛ الأسلوب النوعي: فحص جهد الخادم؛ الحل: إضافة إعلانات منبثقة",
+            "c": "المؤشر الكمي: ارتفاع معدل التحويل؛ الأسلوب النوعي: اختبار الخطوط؛ الحل: حذف الصفحة الرئيسية",
+            "d": "المؤشر الكمي: استهلاك المعالج؛ الأسلوب النوعي: عد قواعد البيانات؛ الحل: حذف النصوص من الموقع"
+          },
+          "answer": "a",
+          "explanation": "الإجابة: أ) مغادرة الزوار من الصفحة الأولى تعني ارتفاع معدل الارتداد، ومراقبة المستخدمين تكشف سبب الارتباك لتسهيل الوصول للمعلومات."
+        }
+      ]
+    }
+  ]
+}
