@@ -502,9 +502,10 @@
       <div class="row g-3 align-items-center">
         <div class="col-lg-5 col-md-6">
           <label for="gradeSelect" class="form-label-custom">
-            <i class="bi bi-collection-fill me-1"></i> Select Grade
+            <!-- <i class="bi bi-collection-fill me-1"></i> Select Grade -->
           </label>
           <select id="gradeSelect" class="form-select form-select-dark">
+            <option value="pri-1" selected >Select Grade</option>
             <option value="pri-1">Primary 1</option>
             <option value="pri-2">Primary 2</option>
             <option value="pri-3">Primary 3</option>
@@ -516,7 +517,7 @@
             <option value="prep-3">Preparatory 3</option>
             <option value="sec-1" >Secondary 1</option>
             <option value="sec-2">Secondary 2</option>
-            <option value="pri-1" selected >Select Grade</option>
+            
           </select>
         </div>
 
@@ -770,7 +771,7 @@
                   <option value="prep-1">Grade 1 Preparatory (prep-1)</option>
                   <option value="prep-2">Grade 2 Preparatory (prep-2)</option>
                   <option value="prep-3">Grade 3 Preparatory (prep-3)</option>
-                  <option value="sec-1" selected>Grade 1 Secondary (sec-1)</option>
+                  <option value="sec-1" >Grade 1 Secondary (sec-1)</option>
                   <option value="sec-2">Grade 2 Secondary (sec-2)</option>
                 </select>
               </div>
@@ -820,17 +821,17 @@
       const PASSING_SCORE_PERCENT = 70;
 
       const GRADE_LABELS = {
-        "pri-1": "Grade 1 Primary",
-        "pri-2": "Grade 2 Primary",
-        "pri-3": "Grade 3 Primary",
-        "pri-4": "Grade 4 Primary",
-        "pri-5": "Grade 5 Primary",
-        "pri-6": "Grade 6 Primary",
-        "prep-1": "Grade 1 Preparatory",
-        "prep-2": "Grade 2 Preparatory",
-        "prep-3": "Grade 3 Preparatory",
-        "sec-1": "Grade 1 Secondary",
-        "sec-2": "Grade 2 Secondary"
+        "pri-1": "Primary 1 ",
+        "pri-2": "Primary 2",
+        "pri-3": "Primary 3",
+        "pri-4": "Primary 4",
+        "pri-5": "Primary 5",
+        "pri-6": "Primary 6",
+        "prep-1": "Preparatory 1",
+        "prep-2": "Preparatory 2",
+        "prep-3": "Preparatory 3",
+        "sec-1": "Secondary 1",
+        "sec-2": "Secondary 2"
       };
 
       const studentNameModal = new bootstrap.Modal(document.getElementById("studentNameModal"));
