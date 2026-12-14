@@ -1,0 +1,1489 @@
+{
+  "gradeId": "prep-2",
+  "gradeName": "Grade 2 Preparatory (Grade 8)",
+  "subject": "ICT - Information and Communication Technology (First Term 2026/2027)",
+  "models": [
+    {
+      "modelId": 1,
+      "title": "Model Exam 1",
+      "subtitle": "Weeks 1 & 2: Intelligent Interconnected Systems & Smart Solutions",
+      "questions": [
+        {
+          "id": 1,
+          "question": "[True / False] AI helps manage energy in smart homes by analyzing usage patterns and saving energy.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. Artificial intelligence analyzes household energy consumption patterns and automatically adjusts appliances to save energy."
+        },
+        {
+          "id": 2,
+          "question": "[True / False] Smart systems help reduce pollution from factories by shutting them down.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. Smart systems reduce factory pollution by monitoring emissions, optimizing processes, and filtering pollutants rather than shutting factories down."
+        },
+        {
+          "id": 3,
+          "question": "[True / False] Robots assist in agriculture by automatically watering plants.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. Agricultural robots and smart irrigation systems automatically water plants based on soil moisture and crop needs."
+        },
+        {
+          "id": 4,
+          "question": "[True / False] The primary function of artificial intelligence is to transmit data only.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. AI's primary role is analyzing data, learning patterns, and making intelligent decisions, whereas networks/IoT transmit data."
+        },
+        {
+          "id": 5,
+          "question": "[True / False] VR technology allows devices to connect to the internet and exchange data.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. It is the Internet of Things (IoT)—not Virtual Reality (VR)—that allows devices to connect to the internet and exchange data."
+        },
+        {
+          "id": 6,
+          "question": "[True / False] AI helps detect air pollution, send warnings to residents, and reduce factory emissions.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. AI analyzes air quality sensor data to detect pollution levels, alert residents, and help control factory emissions."
+        },
+        {
+          "id": 7,
+          "question": "[Multiple Choice] ................ is considered an innovative solution to reduce waste at home.",
+          "code": "",
+          "options": {
+            "a": "Throwing waste in the streets",
+            "b": "Not caring about the matter",
+            "c": "Increasing waste",
+            "d": "Using robots to sort waste"
+          },
+          "answer": "d",
+          "explanation": "Using smart robots to automatically sort recyclable and non-recyclable waste is an innovative smart solution at home."
+        },
+        {
+          "id": 8,
+          "question": "[Multiple Choice] One of the major challenges facing the widespread implementation of smart systems is .........",
+          "code": "",
+          "options": {
+            "a": "High cost and maintenance requirements",
+            "b": "Increased speed",
+            "c": "Reduced efficiency",
+            "d": "No need for them"
+          },
+          "answer": "a",
+          "explanation": "High initial installation costs and ongoing maintenance requirements are key challenges to adopting smart systems widely."
+        },
+        {
+          "id": 9,
+          "question": "[Multiple Choice] Which of the following is an effective smart solution to employ smart systems in addressing climate change?",
+          "code": "",
+          "options": {
+            "a": "Using smart grids to optimize renewable energy, smart irrigation to save water, and AI sensors to monitor emissions",
+            "b": "Permanently closing all factories and stopping all transportation worldwide",
+            "c": "Increasing fossil fuel consumption to run traditional cooling devices",
+            "d": "Disconnecting environmental sensors from the internet to save electricity"
+          },
+          "answer": "a",
+          "explanation": "Smart systems address climate change through smart energy grids, automated precision irrigation, early weather/pollution warning sensors, and waste-sorting robots."
+        },
+        {
+          "id": 10,
+          "question": "[True / False] Intelligent systems are unable to cope with melting ice.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. Intelligent systems monitor polar ice melt via satellites and sensors, predict sea-level rise, and help manage environmental responses."
+        },
+        {
+          "id": 11,
+          "question": "[True / False] AI is used in decision-making for implementation by robotics in intelligent systems.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. In intelligent interconnected systems, AI acts as the brain that makes decisions, while robotics executes physical actions."
+        },
+        {
+          "id": 12,
+          "question": "[True / False] Intelligent systems improve the efficiency of self-driving cars by increasing fuel consumption.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. Intelligent systems improve self-driving car efficiency by reducing fuel/energy consumption and optimizing routes."
+        },
+        {
+          "id": 13,
+          "question": "[True / False] One of the proposed smart solutions to address the drought problem is to rely solely on rain.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. Smart solutions to drought include smart irrigation systems, soil moisture sensors, and water recycling rather than relying solely on rain."
+        },
+        {
+          "id": 14,
+          "question": "[True / False] Intelligent systems enable you to transform a regular hospital into a smart hospital by linking technical devices to IoT and using AI to diagnose diseases and assist patients.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. Combining IoT medical devices with AI diagnostics and assistive robotics transforms a regular hospital into a smart hospital."
+        },
+        {
+          "id": 15,
+          "question": "[True / False] The inability to provide emotional support for elderly care, as humans do, is considered a disadvantage of using robots.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. While robots assist with physical tasks and reminders, they lack genuine human empathy and emotional support."
+        },
+        {
+          "id": 16,
+          "question": "[Multiple Choice] Systems that combine robotics, IoT, and AI are called ..........",
+          "code": "",
+          "options": {
+            "a": "Traditional systems",
+            "b": "Intelligent interconnected systems",
+            "c": "Manual systems",
+            "d": "Mechanical systems"
+          },
+          "answer": "b",
+          "explanation": "Intelligent interconnected systems integrate Robotics, the Internet of Things (IoT), and Artificial Intelligence (AI)."
+        },
+        {
+          "id": 17,
+          "question": "[Multiple Choice] The primary role of sensors in IoT is .........",
+          "code": "",
+          "options": {
+            "a": "Sending text messages",
+            "b": "Repairing networks",
+            "c": "Collecting and linking data",
+            "d": "Manually operating devices"
+          },
+          "answer": "c",
+          "explanation": "Sensors in IoT collect data from the surrounding environment and link/transmit it to connected systems for processing."
+        },
+        {
+          "id": 18,
+          "question": "[Multiple Choice] How can robots be innovatively integrated into education using intelligent systems?",
+          "code": "",
+          "options": {
+            "a": "Serving as interactive teaching assistants that personalize lessons using AI and track progress via IoT",
+            "b": "Replacing school buildings and canceling all student interaction",
+            "c": "Preventing students from using computers or digital tools in class",
+            "d": "Only cleaning the school yard without any educational role"
+          },
+          "answer": "a",
+          "explanation": "Smart educational robots use AI to adapt explanations to each student's level and IoT to track learning progress interactively."
+        },
+        {
+          "id": 19,
+          "question": "[Multiple Choice] In an intelligent interconnected system, which component acts as the 'brain' responsible for analyzing data and making decisions?",
+          "code": "",
+          "options": {
+            "a": "Artificial Intelligence (AI)",
+            "b": "Mechanical gears",
+            "c": "Electrical cables",
+            "d": "Manual switches"
+          },
+          "answer": "a",
+          "explanation": "Artificial Intelligence (AI) processes data gathered by IoT sensors and makes decisions for robots to execute."
+        },
+        {
+          "id": 20,
+          "question": "[Multiple Choice] Which combination accurately describes how a smart hospital operates?",
+          "code": "",
+          "options": {
+            "a": "IoT connects medical devices, AI helps diagnose diseases, and robots assist patients and staff",
+            "b": "VR headsets replace all doctors and medical equipment",
+            "c": "Paper files are manually carried between hospital departments",
+            "d": "Devices are disconnected from the internet to avoid using sensors"
+          },
+          "answer": "a",
+          "explanation": "A smart hospital integrates IoT-connected medical sensors, AI diagnostic tools, and assistive robots."
+        }
+      ]
+    },
+    {
+      "modelId": 2,
+      "title": "Model Exam 2",
+      "subtitle": "Weeks 3 & 4: Cybersecurity, Social Engineering, Ransomware & DDoS",
+      "questions": [
+        {
+          "id": 1,
+          "question": "[True / False] Distributed Denial of Service (DDoS) attacks target only one device.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. DDoS attacks use multiple compromised devices (a botnet) to flood a target server or online service with massive traffic, affecting all users trying to access that service."
+        },
+        {
+          "id": 2,
+          "question": "[True / False] Creating a fake story or deceptive scenario to obtain your personal information online is one of the social engineering techniques.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. Pretexting (creating a fabricated story or deceptive scenario) is a core social engineering technique to trick victims into revealing sensitive data."
+        },
+        {
+          "id": 3,
+          "question": "[True / False] Social engineering relies on exploiting vulnerabilities in traditional systems.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. Social engineering relies on psychological manipulation of human trust and emotions rather than exploiting technical software vulnerabilities."
+        },
+        {
+          "id": 4,
+          "question": "[True / False] Sharing your personal information with anyone you trust online is safe.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. Sharing personal information online is risky because accounts can be hacked, impersonated, or misused for identity theft and fraud."
+        },
+        {
+          "id": 5,
+          "question": "[True / False] Deceiving people to reveal their information is one of the social engineering methods.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. Social engineering manipulates and deceives individuals into disclosing confidential data like passwords or financial details."
+        },
+        {
+          "id": 6,
+          "question": "[True / False] Ransomware permanently damages your device.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. Ransomware does not physically destroy hardware; it encrypts files and locks access until a ransom is paid."
+        },
+        {
+          "id": 7,
+          "question": "[Multiple Choice] Which of the following is an example of ransomware?",
+          "code": "",
+          "options": {
+            "a": "A program that displays annoying ads",
+            "b": "A program that encrypts your files and demands a ransom to decrypt them",
+            "c": "A program that cleans temporary files on your device",
+            "d": "A program that helps you organize your files"
+          },
+          "answer": "b",
+          "explanation": "Ransomware is malicious software that encrypts a user's files or locks their system and demands money (a ransom) to restore access."
+        },
+        {
+          "id": 8,
+          "question": "[Multiple Choice] What is the primary goal of Distributed Denial of Service (DDoS) attacks?",
+          "code": "",
+          "options": {
+            "a": "Stealing user data",
+            "b": "Disabling a website or online service",
+            "c": "Spreading false information",
+            "d": "Spying on user communications"
+          },
+          "answer": "b",
+          "explanation": "The primary goal of a DDoS attack is to overwhelm a server or network with massive fake traffic to disable a website or online service."
+        },
+        {
+          "id": 9,
+          "question": "[Multiple Choice] What is the fundamental difference between social engineering methods and traditional technical attacks in terms of targeting mechanism?",
+          "code": "",
+          "options": {
+            "a": "Social engineering targets human psychology and behavior, whereas traditional attacks target technical vulnerabilities in software and networks",
+            "b": "Social engineering targets hardware cables, whereas traditional attacks target user emotions",
+            "c": "Social engineering only affects offline computers, whereas traditional attacks affect smartphones",
+            "d": "There is no difference between social engineering and traditional technical attacks"
+          },
+          "answer": "a",
+          "explanation": "Social engineering exploits human trust and psychological manipulation, while traditional cyberattacks exploit technical flaws in code, systems, or networks."
+        },
+        {
+          "id": 10,
+          "question": "[Multiple Choice] How does a Distributed Denial of Service (DDoS) attack occur and what does it consist of?",
+          "code": "",
+          "options": {
+            "a": "An attacker controls a network of compromised devices (botnet) to flood a target server with huge amounts of requests simultaneously, disrupting service",
+            "b": "A user accidentally deletes their own files while updating their operating system",
+            "c": "An antivirus program scans all incoming emails and blocks spam messages",
+            "d": "A website owner upgrades their server hardware to increase internet speed"
+          },
+          "answer": "a",
+          "explanation": "A DDoS attack consists of an attacker, a botnet (remotely controlled compromised devices), and a target server overwhelmed by simultaneous fake requests."
+        },
+        {
+          "id": 11,
+          "question": "[True / False] Ransomware encrypts files and demands a ransom to restore them.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. Ransomware locks or encrypts victims' files and demands payment (ransom) for the decryption key."
+        },
+        {
+          "id": 12,
+          "question": "[True / False] Detecting and removing malware from a computer is called identity theft.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. Identity theft is stealing someone's personal information to impersonate them or commit fraud, not removing malware."
+        },
+        {
+          "id": 13,
+          "question": "[True / False] Disabling a website or internet service by sending huge amounts of requests is called Baiting.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. Flooding a website with huge amounts of requests is a DoS/DDoS attack, whereas Baiting lures victims with false promises or free items."
+        },
+        {
+          "id": 14,
+          "question": "[True / False] Spear phishing targets the personal information of specific individuals.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. Spear phishing is a customized phishing attack aimed at specific individuals or organizations using tailored personal details."
+        },
+        {
+          "id": 15,
+          "question": "[True / False] Botnets used in DDoS attacks are compromised devices controlled by the attacker to send huge amounts of fake requests to the targeted server.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. Botnets are networks of malware-infected devices remotely controlled by an attacker to launch DDoS floods."
+        },
+        {
+          "id": 16,
+          "question": "[True / False] Ransomware spreads only via email and not through malicious websites.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. Ransomware spreads through multiple channels including phishing emails, malicious websites, infected downloads, and unpatched software vulnerabilities."
+        },
+        {
+          "id": 17,
+          "question": "[Multiple Choice] The term 'security updates' means .......................",
+          "code": "",
+          "options": {
+            "a": "Changing the appearance of the operating system",
+            "b": "Adding new features to the software",
+            "c": "Fixing security vulnerabilities in software and hardware",
+            "d": "Speeding up application performance"
+          },
+          "answer": "c",
+          "explanation": "Security updates (patches) fix security vulnerabilities and flaws in software and systems to protect them from cyberattacks."
+        },
+        {
+          "id": 18,
+          "question": "[Multiple Choice] The bots used in DDoS attacks are called ......................",
+          "code": "",
+          "options": {
+            "a": "Advanced artificial intelligence programs",
+            "b": "Supercomputers",
+            "c": "A group of secure servers",
+            "d": "A network of compromised devices controlled remotely"
+          },
+          "answer": "d",
+          "explanation": "Bots (forming a botnet) are a network of compromised devices infected with malware and controlled remotely by an attacker."
+        },
+        {
+          "id": 19,
+          "question": "[Multiple Choice] What is the difference between a DoS/DDoS attack and the Baiting technique in cybersecurity?",
+          "code": "",
+          "options": {
+            "a": "DoS/DDoS disrupts services by flooding servers with traffic, while Baiting is a social engineering trick that lures victims with tempting offers or infected media",
+            "b": "DoS/DDoS steals passwords via phone calls, while Baiting repairs damaged servers",
+            "c": "DoS/DDoS encrypts personal photos, while Baiting speeds up internet connections",
+            "d": "Both terms describe installing security updates on smartphones"
+          },
+          "answer": "a",
+          "explanation": "DoS/DDoS attacks overwhelm servers with fake requests to stop service, whereas Baiting uses false temptations (like free downloads or infected USBs) to trick users."
+        },
+        {
+          "id": 20,
+          "question": "[Multiple Choice] Which of the following best defines 'Identity Theft'?",
+          "code": "",
+          "options": {
+            "a": "Stealing a person's personal or financial information to impersonate them and commit fraud",
+            "b": "Scanning a computer hard drive to detect and remove viruses",
+            "c": "Creating a strong backup copy of important files on the cloud",
+            "d": "Updating browser settings to block pop-up advertisements"
+          },
+          "answer": "a",
+          "explanation": "Identity theft occurs when an attacker steals personal data (such as national ID, passwords, or bank details) to impersonate the victim."
+        }
+      ]
+    },
+    {
+      "modelId": 3,
+      "title": "Model Exam 3",
+      "subtitle": "Weeks 5 & 6: Big Data, 5Vs Characteristics & Data Processing Stages",
+      "questions": [
+        {
+          "id": 1,
+          "question": "[True / False] Big data is defined as a large and complex set of data that cannot be efficiently processed using traditional technology such as (Excel) software.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. Big data consists of massive, fast, and complex datasets that exceed the processing capacity of traditional tools like Excel."
+        },
+        {
+          "id": 2,
+          "question": "[True / False] Semi-structured data is a mix of structured and unstructured data, such as emails.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. Emails combine structured fields (sender, recipient, date) with unstructured body text and attachments, making them semi-structured data."
+        },
+        {
+          "id": 3,
+          "question": "[True / False] Digital content (videos – images – audio content) that is uploaded or viewed does not generate big data.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. Uploading, streaming, and viewing videos, images, and audio is one of the largest sources of unstructured big data."
+        },
+        {
+          "id": 4,
+          "question": "[True / False] Internet-connected devices are considered a source of big data.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. Internet of Things (IoT) devices such as smartwatches, smart home appliances, and sensors continuously generate massive data streams."
+        },
+        {
+          "id": 5,
+          "question": "[True / False] The 'Variety' characteristic refers to the vast amount of data that is collected and stored.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. 'Volume' refers to the vast amount of data, whereas 'Variety' refers to the different types and formats of data (structured, semi-structured, unstructured)."
+        },
+        {
+          "id": 6,
+          "question": "[True / False] Financial data resulting from electronic payment operations and banking transactions are considered unreliable data.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. Financial data from electronic payments and banking transactions are highly accurate and reliable, supporting critical decision-making."
+        },
+        {
+          "id": 7,
+          "question": "[Multiple Choice] ....................... is one of the types of big data.",
+          "code": "",
+          "options": {
+            "a": "Engineering data",
+            "b": "Formal data",
+            "c": "Structured data",
+            "d": "Pivot data"
+          },
+          "answer": "c",
+          "explanation": "The three main types of big data are Structured data, Semi-structured data, and Unstructured data."
+        },
+        {
+          "id": 8,
+          "question": "[Multiple Choice] Which of the five (5Vs) characteristics of big data refers to the reliability and quality of data, as data may sometimes contain errors or inaccurate information?",
+          "code": "",
+          "options": {
+            "a": "Volume",
+            "b": "Velocity",
+            "c": "Value",
+            "d": "Veracity"
+          },
+          "answer": "d",
+          "explanation": "Veracity refers to the accuracy, trustworthiness, and quality of big data."
+        },
+        {
+          "id": 9,
+          "question": "[Multiple Choice] Which of the following best describes 'Structured Data' and how it is stored?",
+          "code": "",
+          "options": {
+            "a": "Organized data arranged in rows and columns within tables and relational databases, such as customer records and financial transactions",
+            "b": "Unorganized multimedia files like raw videos and voice recordings stored randomly without tags",
+            "c": "Handwritten notes that cannot be digitized or searched by computers",
+            "d": "Data that only exists temporarily in computer memory and is deleted immediately"
+          },
+          "answer": "a",
+          "explanation": "Structured data follows a fixed format of rows and columns in databases/spreadsheets, making it easy to store, query, and analyze."
+        },
+        {
+          "id": 10,
+          "question": "[Multiple Choice] What are the five (5Vs) characteristics of Big Data?",
+          "code": "",
+          "options": {
+            "a": "Volume, Velocity, Variety, Veracity, and Value",
+            "b": "Virus, Virtual, Visual, Vector, and Version",
+            "c": "Video, Voice, Volume, Voltage, and Validity",
+            "d": "Visibility, Verification, Velocity, Vendor, and Vault"
+          },
+          "answer": "a",
+          "explanation": "The 5Vs of Big Data are Volume (size), Velocity (speed), Variety (types), Veracity (accuracy/reliability), and Value (usefulness)."
+        },
+        {
+          "id": 11,
+          "question": "[True / False] Artificial intelligence technologies help humans process and analyze vast amounts of big data and extract value from it.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. AI algorithms process enormous datasets quickly to uncover patterns and extract actionable value."
+        },
+        {
+          "id": 12,
+          "question": "[True / False] The stages of big data processing begin with data cleaning to ensure it is free of errors before collecting and storing it.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. Big data processing begins with Big Data Collection, followed by Data Storage, Data Cleaning, Data Analysis, and Information Extraction."
+        },
+        {
+          "id": 13,
+          "question": "[True / False] The collected big data can be stored in large databases that may be on servers or cloud systems.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. After collection, big data is stored in massive databases hosted on local servers or cloud computing platforms."
+        },
+        {
+          "id": 14,
+          "question": "[True / False] Big data is used to monitor network traffic and analyze patterns to detect security threats and protect systems.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. Analyzing massive network traffic logs helps cybersecurity systems detect anomalies and prevent attacks."
+        },
+        {
+          "id": 15,
+          "question": "[True / False] After analyzing big data, the process of extracting information that can be used to make strategic decisions takes place.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. Information extraction is the final stage of big data processing, turning analytical insights into strategic decisions."
+        },
+        {
+          "id": 16,
+          "question": "[True / False] The lower the quality, volume, and diversity of the available data, the less the ability of machine learning and deep learning models to learn and provide accurate predictions and decisions.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. Machine learning and deep learning models depend heavily on high-quality, large, and diverse datasets for accurate predictions."
+        },
+        {
+          "id": 17,
+          "question": "[Multiple Choice] What is the first stage of big data processing?",
+          "code": "",
+          "options": {
+            "a": "Data storage",
+            "b": "Data cleaning",
+            "c": "Big data collection",
+            "d": "Data analysis"
+          },
+          "answer": "c",
+          "explanation": "Big data collection from various sources is the very first stage in the big data processing lifecycle."
+        },
+        {
+          "id": 18,
+          "question": "[Multiple Choice] Which of the following uses of big data relies on understanding customer behavior and improving recommendations using advanced analytics?",
+          "code": "",
+          "options": {
+            "a": "Artificial intelligence",
+            "b": "Machine learning and deep learning",
+            "c": "Network monitoring and cybersecurity",
+            "d": "E-commerce"
+          },
+          "answer": "d",
+          "explanation": "E-commerce platforms use big data analytics to understand customer shopping behavior and provide personalized product recommendations."
+        },
+        {
+          "id": 19,
+          "question": "[Multiple Choice] What is the correct sequence of the five stages of big data processing?",
+          "code": "",
+          "options": {
+            "a": "Big data collection -> Data storage -> Data cleaning -> Data analysis -> Information extraction",
+            "b": "Data cleaning -> Data analysis -> Big data collection -> Data storage -> Information extraction",
+            "c": "Information extraction -> Data storage -> Data cleaning -> Big data collection -> Data analysis",
+            "d": "Data storage -> Big data collection -> Information extraction -> Data analysis -> Data cleaning"
+          },
+          "answer": "a",
+          "explanation": "The stages follow a logical pipeline: Collection, Storage, Cleaning, Analysis, and finally Information Extraction."
+        },
+        {
+          "id": 20,
+          "question": "[Multiple Choice] Why is the 'Data Cleaning' stage essential during big data processing?",
+          "code": "",
+          "options": {
+            "a": "To remove errors, duplicates, and incomplete records so analysis produces accurate results",
+            "b": "To permanently delete all collected databases from cloud servers",
+            "c": "To convert structured tables into unorganized video files",
+            "d": "To slow down data transmission across computer networks"
+          },
+          "answer": "a",
+          "explanation": "Data cleaning removes inaccurate, duplicate, or corrupted records, ensuring reliable data for subsequent analysis."
+        }
+      ]
+    },
+    {
+      "modelId": 4,
+      "title": "Model Exam 4",
+      "subtitle": "Weeks 7 & 8: AI with Big Data & User Experience (UX) Principles",
+      "questions": [
+        {
+          "id": 1,
+          "question": "[True / False] Big data increases the accuracy and effectiveness of AI models by training them on a wide range of scenarios and reducing the problem of overfitting.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. Training AI on vast, diverse scenarios improves generalization and prevents overfitting to a small dataset."
+        },
+        {
+          "id": 2,
+          "question": "[True / False] Natural Language Processing (NLP) models like GPT do not require massive text datasets to learn, understand, and generate human language.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. NLP models like GPT require massive text datasets to learn grammar, context, and human language generation."
+        },
+        {
+          "id": 3,
+          "question": "[True / False] Computer vision applications, such as facial recognition, rely on massive datasets of images and videos to train their models.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. Computer vision requires huge collections of labeled images and videos to recognize faces, objects, and patterns accurately."
+        },
+        {
+          "id": 4,
+          "question": "[True / False] Real-time big data streams allow AI models to continuously learn and adapt to new data.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. Real-time data flows enable AI models to update continuously and adapt to changing patterns and events."
+        },
+        {
+          "id": 5,
+          "question": "[True / False] Big data helps enable AI to analyze historical data to identify patterns and trends to make accurate predictions about future events (such as predictive analytics).",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. Predictive analytics relies on AI analyzing large historical datasets to forecast future trends and events."
+        },
+        {
+          "id": 6,
+          "question": "[True / False] AI is just a set of theoretical algorithms incapable of learning or providing real value, even with the availability of big data.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. When fueled by big data, AI algorithms actively learn, automate tasks, and deliver huge practical value across industries."
+        },
+        {
+          "id": 7,
+          "question": "[Multiple Choice] Which of the following is an example of an advanced AI application that relies on massive sets of images and videos to train its models?",
+          "code": "",
+          "options": {
+            "a": "Natural Language Processing (NLP)",
+            "b": "Computer Vision",
+            "c": "Big Data Aggregation",
+            "d": "Task Automation"
+          },
+          "answer": "b",
+          "explanation": "Computer Vision relies on huge datasets of images and videos for tasks like facial recognition and object detection."
+        },
+        {
+          "id": 8,
+          "question": "[Multiple Choice] Big data helps machine learning algorithms automate tasks in fields such as ………",
+          "code": "",
+          "options": {
+            "a": "Customer Service",
+            "b": "Logistics",
+            "c": "Financial Services",
+            "d": "All of the above"
+          },
+          "answer": "d",
+          "explanation": "Big data enables machine learning to automate tasks across customer service, logistics, financial services, and many other sectors."
+        },
+        {
+          "id": 9,
+          "question": "[Multiple Choice] How does big data contribute to helping artificial intelligence carry out predictive analyses of the future?",
+          "code": "",
+          "options": {
+            "a": "By providing vast historical data that AI analyzes to discover hidden patterns and trends for forecasting future events",
+            "b": "By deleting past records so AI only guesses randomly",
+            "c": "By limiting AI to small single-row spreadsheets",
+            "d": "By preventing AI models from updating when new data arrives"
+          },
+          "answer": "a",
+          "explanation": "AI examines massive historical datasets to detect recurring patterns and trends, allowing accurate predictions of future outcomes."
+        },
+        {
+          "id": 10,
+          "question": "[True / False] User Experience (UX) design is thinking about how people use the app or website, and whether they can easily find what they need.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. UX design focuses on the overall interaction, ease of use, and how smoothly users achieve their goals in an app or website."
+        },
+        {
+          "id": 11,
+          "question": "[True / False] The principle of 'Navigation ease' means that the user can reach what they are looking for slowly and carefully to ensure no mistakes occur.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. Ease of navigation means the user can reach what they are looking for easily and quickly—not slowly."
+        },
+        {
+          "id": 12,
+          "question": "[True / False] To design a new educational website or game, one must think about every step the player will take and how they will feel during the gameplay.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. Good UX design requires mapping out the user's journey step by step and considering their feelings and engagement."
+        },
+        {
+          "id": 13,
+          "question": "[True / False] 'Consistency' in interface design means maintaining the same style and appearance of buttons and elements throughout the app or website.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. Consistency ensures buttons, icons, fonts, and layouts follow a uniform style across all pages."
+        },
+        {
+          "id": 14,
+          "question": "[True / False] User Experience (UX) concerns only the quality of services provided by websites and does not include apps.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. UX applies to all digital products and systems, including mobile apps, websites, educational games, and software."
+        },
+        {
+          "id": 15,
+          "question": "[True / False] The principle of 'Clarity' in the interface requires presenting information in an easy-to-understand manner.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. Clarity ensures text, icons, and instructions are clear, organized, and easy for users to understand."
+        },
+        {
+          "id": 16,
+          "question": "[Multiple Choice] What is meant by the principle of 'Ease of Navigation' in user experience design?",
+          "code": "",
+          "options": {
+            "a": "That the colors are bright and cheerful on all pages",
+            "b": "That the user can easily and quickly reach what they are looking for",
+            "c": "That the website contains as many pages as possible",
+            "d": "That the locations of menus differ on each page for a new experience"
+          },
+          "answer": "b",
+          "explanation": "Ease of navigation means clear menus and logical structure help users find what they need quickly and effortlessly."
+        },
+        {
+          "id": 17,
+          "question": "[Multiple Choice] What is meant by the principle of 'Consistency' in interface design?",
+          "code": "",
+          "options": {
+            "a": "That the shapes of buttons and colors change on every page",
+            "b": "That elements are displayed randomly to attract attention",
+            "c": "That there is variation in page design to break boredom",
+            "d": "That the interface maintains the same style and appearance for buttons and elements on all pages"
+          },
+          "answer": "d",
+          "explanation": "Consistency means keeping a unified visual style and behavior for buttons, menus, and elements across all screens."
+        },
+        {
+          "id": 18,
+          "question": "[Multiple Choice] What is the main goal of using the principle of 'Clarity' in interface design?",
+          "code": "",
+          "options": {
+            "a": "Presenting information in an organized, simple, and easy-to-understand way so users are not confused",
+            "b": "Hiding important buttons to make the screen look empty",
+            "c": "Using complex technical jargon and tiny fonts on every page",
+            "d": "Filling the screen with random animations and pop-ups"
+          },
+          "answer": "a",
+          "explanation": "Clarity aims to present content and controls clearly so users immediately understand how to interact with the interface."
+        },
+        {
+          "id": 19,
+          "question": "[Multiple Choice] How does maintaining a consistent style and shape for buttons and elements improve the user experience?",
+          "code": "",
+          "options": {
+            "a": "It builds familiarity, reduces confusion, and helps users learn how to use the app or website faster",
+            "b": "It forces users to re-learn how every single page works from scratch",
+            "c": "It increases page loading time and causes software errors",
+            "d": "It prevents users from navigating between different sections"
+          },
+          "answer": "a",
+          "explanation": "Consistent buttons and elements make the interface predictable and intuitive, improving user comfort and efficiency."
+        },
+        {
+          "id": 20,
+          "question": "[Multiple Choice] What is the primary goal of User Experience (UX) design?",
+          "code": "",
+          "options": {
+            "a": "Making interaction with the app or website easy, enjoyable, and effective so users can achieve their goals smoothly",
+            "b": "Focusing exclusively on server hardware maintenance",
+            "c": "Making websites difficult to navigate so users spend more time searching",
+            "d": "Applying only to desktop websites while ignoring mobile apps"
+          },
+          "answer": "a",
+          "explanation": "UX design aims to ensure a smooth, intuitive, and satisfying experience when interacting with any digital application or website."
+        }
+      ]
+    },
+    {
+      "modelId": 5,
+      "title": "Model Exam 5",
+      "subtitle": "Weeks 9 & 10: UI vs UX Design, HTML & CSS Basics",
+      "questions": [
+        {
+          "id": 1,
+          "question": "[True / False] Planning the design of a website or application interface means organizing the interface elements in a way that makes it easier to use.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. Interface planning organizes menus, buttons, and content logically so users can interact effortlessly."
+        },
+        {
+          "id": 2,
+          "question": "[True / False] When you enter a restaurant to have a meal, the restaurant's decor, colors, and facade represent (UX), while the quality of the food represents (UI).",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. The visual appearance (decor, colors, facade) represents User Interface (UI), whereas the overall service, comfort, and quality of experience represent User Experience (UX)."
+        },
+        {
+          "id": 3,
+          "question": "[True / False] Using decorative fonts excessively improves the clarity of texts in (UI) design.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. Excessive decorative fonts make text hard to read and reduce clarity; simple, readable fonts are preferred in UI design."
+        },
+        {
+          "id": 4,
+          "question": "[True / False] Ease of use does not affect user satisfaction with the digital product.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. Usability (ease of use) directly impacts user satisfaction and whether users continue using the app or website."
+        },
+        {
+          "id": 5,
+          "question": "[True / False] The principle of easy navigation is one of the (UX) design principles that refers to the importance of helping the user find what they are looking for easily within the product.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. Easy navigation is a fundamental UX principle ensuring users can locate content and features smoothly."
+        },
+        {
+          "id": 6,
+          "question": "[True / False] The main menu on the website with clear buttons is an example of good navigation design.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. A well-structured main menu with clear, descriptive buttons is a classic practical example of good navigation."
+        },
+        {
+          "id": 7,
+          "question": "[Multiple Choice] Which of the following examples illustrates the use of incompatible colors in UI design?",
+          "code": "",
+          "options": {
+            "a": "Using simple color gradients",
+            "b": "Using complementary colors from the color wheel",
+            "c": "Using many bright colors randomly",
+            "d": "Using white as the primary color with a calm secondary color"
+          },
+          "answer": "c",
+          "explanation": "Using many bright, clashing colors randomly causes eye strain, visual distraction, and poor readability."
+        },
+        {
+          "id": 8,
+          "question": "[Multiple Choice] Which of the following is considered a basic principle in UI design?",
+          "code": "",
+          "options": {
+            "a": "Making all buttons the same size and shape",
+            "b": "Choosing harmonious colors that are easy on the eyes",
+            "c": "Providing multiple ways to accomplish the same task",
+            "d": "Ensuring that texts are unreadable"
+          },
+          "answer": "b",
+          "explanation": "Choosing harmonious, eye-friendly colors (along with clear fonts and organized visual elements) is a core UI design principle."
+        },
+        {
+          "id": 9,
+          "question": "[Multiple Choice] What are the negative effects of using inconsistent or garish colors in digital interface design?",
+          "code": "",
+          "options": {
+            "a": "It causes eye strain, distracts the user, and reduces text readability",
+            "b": "It makes the website load faster and improves user focus",
+            "c": "It automatically translates the page into multiple languages",
+            "d": "It strengthens cybersecurity against DDoS attacks"
+          },
+          "answer": "a",
+          "explanation": "Garish or incompatible colors strain the user's eyes, create visual clutter, and make content harder to read."
+        },
+        {
+          "id": 10,
+          "question": "[Multiple Choice] Which elements should be considered when designing a User Interface (UI)?",
+          "code": "",
+          "options": {
+            "a": "Harmonious colors, clear readable fonts, well-proportioned buttons/icons, and organized layout",
+            "b": "Server cooling fans, network cables, and hard drive partitions",
+            "c": "Using as many different decorative fonts as possible on one page",
+            "d": "Hiding navigation menus and using bright neon backgrounds"
+          },
+          "answer": "a",
+          "explanation": "UI design focuses on visual elements such as color harmony, typography/fonts, icons, buttons, and visual layout."
+        },
+        {
+          "id": 11,
+          "question": "[True / False] HTML language is used only to describe the appearance of web pages.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. HTML is used to build the structure and content of web pages, while CSS describes their visual appearance and styling."
+        },
+        {
+          "id": 12,
+          "question": "[True / False] One of the benefits of CSS is that it is used to design the structure and content of a web page.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. Structure and content are built with HTML; CSS is used for visual styling, colors, fonts, and layout."
+        },
+        {
+          "id": 13,
+          "question": "[True / False] CSS was created to facilitate the styling of web pages and separate styling from content.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. CSS separates visual formatting from HTML content, making web pages easier to maintain and style consistently."
+        },
+        {
+          "id": 14,
+          "question": "[True / False] The <font> tag is still the preferred method for formatting texts in modern HTML pages.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "b",
+          "explanation": "False. The <font> tag is deprecated in modern HTML; CSS is the standard and preferred method for formatting text."
+        },
+        {
+          "id": 15,
+          "question": "[True / False] An external CSS file is included in HTML using the <link> tag.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. The <link> tag inside the <head> section links an external .css file to an HTML page."
+        },
+        {
+          "id": 16,
+          "question": "[True / False] The browser loads the external CSS file only once and then uses the saved copy.",
+          "code": "",
+          "options": {
+            "a": "True",
+            "b": "False"
+          },
+          "answer": "a",
+          "explanation": "True. Browsers cache the external CSS file after the first load, speeding up navigation across other pages of the site."
+        },
+        {
+          "id": 17,
+          "question": "[Multiple Choice] The ………… language is used to style the appearance of web pages.",
+          "code": "",
+          "options": {
+            "a": "HTTP",
+            "b": "DOC",
+            "c": "XLSX",
+            "d": "CSS"
+          },
+          "answer": "d",
+          "explanation": "CSS (Cascading Style Sheets) is the primary language used to style and format the visual appearance of web pages."
+        },
+        {
+          "id": 18,
+          "question": "[Multiple Choice] One of the benefits of the CSS language is ...............................",
+          "code": "",
+          "options": {
+            "a": "Excessive cost",
+            "b": "Ease of modification and loading",
+            "c": "Inappropriate appearance for the page",
+            "d": "Inability to control colors and fonts"
+          },
+          "answer": "b",
+          "explanation": "CSS allows modifying the style of multiple pages from a single file and speeds up page loading through browser caching."
+        },
+        {
+          "id": 19,
+          "question": "[Multiple Choice] What is the primary role of the <head> tag in the structure of HTML pages?",
+          "code": "",
+          "options": {
+            "a": "It contains metadata, the page title (<title>), and links to external CSS files (<link>) that are not displayed directly as main page body content",
+            "b": "It displays the main visible paragraphs, images, and tables on the web page",
+            "c": "It shuts down the web browser when an error occurs",
+            "d": "It replaces the need for CSS styling completely"
+          },
+          "answer": "a",
+          "explanation": "The <head> section holds page metadata, the <title> tag, and <link> references to external stylesheets."
+        },
+        {
+          "id": 20,
+          "question": "[Multiple Choice] What is the function of the <title> tag in HTML pages, and where does its effect appear?",
+          "code": "",
+          "options": {
+            "a": "It sets the title of the web page, which appears in the browser's title bar or page tab",
+            "b": "It creates a large bold heading inside the middle of the page body",
+            "c": "It changes the background color of the entire website",
+            "d": "It links an external JavaScript file to the footer"
+          },
+          "answer": "a",
+          "explanation": "The <title> tag defines the document's title shown on the browser tab/title bar and in search engine results."
+        }
+      ]
+    },
+    {
+      "modelId": 6,
+      "title": "Model Exam 6",
+      "subtitle": "Comprehensive Term 1 Review (Weeks 1–10): Smart Systems, Cybersecurity, Big Data, UX/UI & Web Design",
+      "questions": [
+        {
+          "id": 1,
+          "question": "[Multiple Choice] What is the fundamental difference between HTML and CSS in web development?",
+          "code": "",
+          "options": {
+            "a": "HTML builds the structure and content of the web page, while CSS controls its visual formatting, colors, and layout",
+            "b": "HTML controls colors and fonts, while CSS builds the text and headings",
+            "c": "HTML is used only for mobile apps, while CSS is used only for databases",
+            "d": "HTML and CSS have the exact same function and cannot be used together"
+          },
+          "answer": "a",
+          "explanation": "HTML defines the structure and elements of a web page, whereas CSS styles its visual presentation."
+        },
+        {
+          "id": 2,
+          "question": "[Multiple Choice] Which tag is used inside the <head> section of an HTML document to link an external CSS file?",
+          "code": "",
+          "options": {
+            "a": "<link>",
+            "b": "<font>",
+            "c": "<body>",
+            "d": "<title>"
+          },
+          "answer": "a",
+          "explanation": "The <link> tag connects an external CSS stylesheet to an HTML document."
+        },
+        {
+          "id": 3,
+          "question": "[Multiple Choice] Comparing UI and UX using a real-life restaurant example: which statement is accurate?",
+          "code": "",
+          "options": {
+            "a": "The restaurant's decor, menu design, and colors represent UI, while the overall service quality, comfort, and food experience represent UX",
+            "b": "The decor and colors represent UX, while the food taste and service speed represent UI",
+            "c": "Both UI and UX refer only to the kitchen stove",
+            "d": "UI applies only to printed menus, while UX applies only to paying the bill"
+          },
+          "answer": "a",
+          "explanation": "UI is the visual interface (decor, colors, layout), while UX is the overall feeling, usability, and satisfaction from the experience."
+        },
+        {
+          "id": 4,
+          "question": "[Multiple Choice] What is the relationship between 'usability' and user satisfaction with a digital product?",
+          "code": "",
+          "options": {
+            "a": "Higher usability makes the product easier and smoother to use, directly increasing user satisfaction and loyalty",
+            "b": "Higher usability decreases user satisfaction and confuses users",
+            "c": "Usability has no relationship with user satisfaction",
+            "d": "Usability only matters when the internet is disconnected"
+          },
+          "answer": "a",
+          "explanation": "When an app or website is easy to navigate and use, users accomplish tasks quickly and feel satisfied with the product."
+        },
+        {
+          "id": 5,
+          "question": "[Multiple Choice] Which of the following is a practical example of good navigation within websites?",
+          "code": "",
+          "options": {
+            "a": "A clear main navigation menu at the top of the page with well-labeled buttons leading to main sections",
+            "b": "Hiding links inside random paragraphs with no menu bar",
+            "c": "Changing the menu position and button names on every single page",
+            "d": "Using excessive decorative fonts that cannot be read"
+          },
+          "answer": "a",
+          "explanation": "A consistent, clearly labeled main menu enables quick and effortless navigation across website sections."
+        },
+        {
+          "id": 6,
+          "question": "[Multiple Choice] What factors should be considered when designing a new educational website or game to ensure a successful UX?",
+          "code": "",
+          "options": {
+            "a": "Thinking about every step the learner/player will take, how they will feel, and ensuring clarity, consistency, and ease of navigation",
+            "b": "Making instructions complicated so players feel frustrated",
+            "c": "Using inconsistent button shapes on every level",
+            "d": "Ignoring user feedback and navigation flow"
+          },
+          "answer": "a",
+          "explanation": "Successful educational UX considers the user's step-by-step journey, emotional engagement, clarity, consistency, and easy navigation."
+        },
+        {
+          "id": 7,
+          "question": "[Multiple Choice] Why do computer vision applications (such as facial recognition) need huge amounts of visual data (images and videos)?",
+          "code": "",
+          "options": {
+            "a": "To train AI models on diverse angles, lighting, and scenarios so they recognize patterns accurately and avoid overfitting",
+            "b": "Because computer vision models cannot process numbers or algorithms",
+            "c": "To slow down the training process intentionally",
+            "d": "Because images and videos are examples of structured database tables"
+          },
+          "answer": "a",
+          "explanation": "Massive visual datasets expose computer vision models to varied real-world conditions, improving accuracy and reducing overfitting."
+        },
+        {
+          "id": 8,
+          "question": "[Multiple Choice] What is the importance of real-time big data flow for AI models?",
+          "code": "",
+          "options": {
+            "a": "It allows AI models to continuously learn, update, and adapt immediately to new data and changing conditions",
+            "b": "It stops AI models from making any decisions",
+            "c": "It converts all AI models into static spreadsheets",
+            "d": "It prevents sensors from collecting new information"
+          },
+          "answer": "a",
+          "explanation": "Real-time data streams keep AI models up to date so they respond accurately to live events."
+        },
+        {
+          "id": 9,
+          "question": "[Multiple Choice] What is the importance of large textual datasets for Natural Language Processing (NLP) models such as GPT?",
+          "code": "",
+          "options": {
+            "a": "They enable NLP models to learn vocabulary, context, grammar, and how to understand and generate human language",
+            "b": "They are used solely to edit video brightness",
+            "c": "They prevent models from answering user questions",
+            "d": "NLP models do not use text datasets at all"
+          },
+          "answer": "a",
+          "explanation": "Large text corpora allow NLP models like GPT to master language structure, meaning, and human-like responses."
+        },
+        {
+          "id": 10,
+          "question": "[Multiple Choice] How do big data help in automating tasks in different fields (such as customer service, logistics, and finance)?",
+          "code": "",
+          "options": {
+            "a": "By training machine learning algorithms on massive operational patterns so systems can handle routine decisions and tasks automatically",
+            "b": "By requiring humans to manually type every single record into Excel",
+            "c": "By disconnecting automated systems from databases",
+            "d": "By reducing data diversity and lowering model accuracy"
+          },
+          "answer": "a",
+          "explanation": "Big data provides the examples machine learning needs to recognize patterns and automate workflows accurately."
+        },
+        {
+          "id": 11,
+          "question": "[Multiple Choice] How do the quality and volume of data affect the accuracy of AI model predictions?",
+          "code": "",
+          "options": {
+            "a": "Higher data quality, volume, and diversity enable ML and deep learning models to learn better and make more accurate predictions",
+            "b": "Lower data quality and smaller volume always produce higher AI accuracy",
+            "c": "Data quality and volume have zero effect on AI predictions",
+            "d": "More data causes AI models to forget everything they learned"
+          },
+          "answer": "a",
+          "explanation": "High-quality, voluminous, and diverse training data directly boosts the predictive accuracy of AI models."
+        },
+        {
+          "id": 12,
+          "question": "[Multiple Choice] Where can big data be stored after it is collected?",
+          "code": "",
+          "options": {
+            "a": "In large databases hosted on dedicated servers or cloud computing systems",
+            "b": "Only on small floppy disks",
+            "c": "Inside a single browser <title> tag",
+            "d": "Big data cannot be stored anywhere after collection"
+          },
+          "answer": "a",
+          "explanation": "Collected big data is stored in scalable large databases on enterprise servers or cloud platforms."
+        },
+        {
+          "id": 13,
+          "question": "[Multiple Choice] What does the 'Variety' characteristic in Big Data mean, and what types of data does it include?",
+          "code": "",
+          "options": {
+            "a": "The diversity of data formats, including structured data (databases), semi-structured data (emails), and unstructured data (videos, images, audio)",
+            "b": "The extreme speed at which data is generated and processed",
+            "c": "The financial cost of buying cloud storage servers",
+            "d": "Only numerical data stored in Excel rows"
+          },
+          "answer": "a",
+          "explanation": "Variety refers to the different forms of big data: structured, semi-structured, and unstructured."
+        },
+        {
+          "id": 14,
+          "question": "[Multiple Choice] How are Internet of Things (IoT) devices a primary source of Big Data?",
+          "code": "",
+          "options": {
+            "a": "Connected devices like smartwatches, smart home sensors, and connected cars continuously collect and transmit huge streams of real-time data",
+            "b": "IoT devices are completely offline and never generate data",
+            "c": "IoT devices only print paper documents",
+            "d": "IoT devices delete internet traffic automatically"
+          },
+          "answer": "a",
+          "explanation": "IoT devices constantly gather environmental, health, and usage readings and send them over the internet, generating massive big data."
+        },
+        {
+          "id": 15,
+          "question": "[Multiple Choice] What is 'Semi-Structured Data'?",
+          "code": "",
+          "options": {
+            "a": "Data that combines features of both structured and unstructured data, such as emails (structured headers + unstructured message body)",
+            "b": "Data strictly arranged in fixed relational database tables only",
+            "c": "Raw video files with no metadata or tags at all",
+            "d": "Data that has been permanently erased by ransomware"
+          },
+          "answer": "a",
+          "explanation": "Semi-structured data does not fit into rigid tables but contains organizational tags/fields alongside free-form content, such as emails."
+        },
+        {
+          "id": 16,
+          "question": "[Multiple Choice] Through which media and methods can ransomware spread to devices?",
+          "code": "",
+          "options": {
+            "a": "Phishing email attachments, malicious websites, untrusted software downloads, and unpatched security vulnerabilities",
+            "b": "Only by cleaning the computer screen with a dry cloth",
+            "c": "Installing official security updates from the operating system vendor",
+            "d": "Using harmonious colors in CSS stylesheets"
+          },
+          "answer": "a",
+          "explanation": "Ransomware spreads via deceptive emails, malicious links/websites, infected downloads, and exploiting unpatched vulnerabilities."
+        },
+        {
+          "id": 17,
+          "question": "[Multiple Choice] What are the major risks of sharing personal data and information online?",
+          "code": "",
+          "options": {
+            "a": "Identity theft, financial fraud, account hacking, and social engineering attacks",
+            "b": "Automatic improvement of computer hardware speed",
+            "c": "Complete protection against all cyber threats",
+            "d": "Free cloud storage upgrades"
+          },
+          "answer": "a",
+          "explanation": "Oversharing personal information exposes users to identity theft, targeted phishing, financial loss, and privacy breaches."
+        },
+        {
+          "id": 18,
+          "question": "[Multiple Choice] How do attackers use psychological manipulation in social engineering practices?",
+          "code": "",
+          "options": {
+            "a": "By exploiting human emotions like fear, urgency, curiosity, or trust through fake stories to trick victims into revealing confidential data",
+            "b": "By physically repairing broken servers in data centers",
+            "c": "By writing clean CSS code to improve website navigation",
+            "d": "By teaching users how to install security patches"
+          },
+          "answer": "a",
+          "explanation": "Social engineers manipulate human psychology (fear, urgency, trust, greed) to bypass technical defenses via human error."
+        },
+        {
+          "id": 19,
+          "question": "[Multiple Choice] Why are traditional software tools such as Excel unable to process Big Data efficiently?",
+          "code": "",
+          "options": {
+            "a": "Because Big Data is too massive, fast-changing, and diverse (including unstructured videos/images) for traditional tools to store or analyze",
+            "b": "Because Excel can only run on smartphones without internet",
+            "c": "Because Big Data contains fewer than 10 rows of text",
+            "d": "Because Excel automatically encrypts all files for ransom"
+          },
+          "answer": "a",
+          "explanation": "Traditional tools like Excel cannot handle the massive Volume, high Velocity, and unstructured Variety of Big Data."
+        },
+        {
+          "id": 20,
+          "question": "[Multiple Choice] What is the main purpose of installing security updates on devices and applications?",
+          "code": "",
+          "options": {
+            "a": "To patch security vulnerabilities and protect systems against malware, ransomware, and cyberattacks",
+            "b": "To change desktop wallpaper colors randomly",
+            "c": "To disable the internet connection permanently",
+            "d": "To convert structured data into unstructured audio"
+          },
+          "answer": "a",
+          "explanation": "Security updates close software vulnerabilities that attackers could otherwise exploit to infect or compromise devices."
+        }
+      ]
+    }
+  ]
+}
