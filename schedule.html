@@ -3,16 +3,47 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>مواعيد حصص  | ICT & Programming</title>
+    <title>مواعيد الحصص أونلاين | ICT & Programming</title>
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
     <style>
         :root {
+            /* الوضع النهاري المبهج */
             --bg-gradient: linear-gradient(135deg, #e0f2fe 0%, #f0fdf4 50%, #fef3c7 100%);
-            --primary: #0284c7;
-            --secondary: #10b981;
-            --accent: #f59e0b;
+            --card-bg: rgba(255, 255, 255, 0.88);
+            --card-border: #ffffff;
+            --card-shadow: #bae6fd;
+            --row-bg: #ffffff;
+            --row-shadow: #cbd5e1;
+            --row-hover-shadow: #38bdf8;
             --text-dark: #0f172a;
             --text-muted: #475569;
+            --input-bg: rgba(255, 255, 255, 0.95);
+            --btn-bg: #ffffff;
+            --btn-border: #e2e8f0;
+            --btn-shadow: #cbd5e1;
+            --primary: #0284c7;
+            --payment-bg: #f1f5f9;
+            --payment-text: #334155;
+        }
+
+        body.dark-mode {
+            /* الوضع الليلي المتناسق مع الهيدر الداكن */
+            --bg-gradient: linear-gradient(135deg, #0b1120 0%, #0f172a 50%, #1e1b4b 100%);
+            --card-bg: rgba(15, 23, 42, 0.85);
+            --card-border: rgba(56, 189, 248, 0.25);
+            --card-shadow: #020617;
+            --row-bg: #1e293b;
+            --row-shadow: #090d16;
+            --row-hover-shadow: #0ea5e9;
+            --text-dark: #f8fafc;
+            --text-muted: #94a3b8;
+            --input-bg: #1e293b;
+            --btn-bg: #1e293b;
+            --btn-border: #334155;
+            --btn-shadow: #090d16;
+            --primary: #38bdf8;
+            --payment-bg: #0f172a;
+            --payment-text: #cbd5e1;
         }
 
         * {
@@ -26,93 +57,133 @@
             background: var(--bg-gradient);
             min-height: 100vh;
             color: var(--text-dark);
-            padding: 30px 15px;
+            padding: 16px 14px;
             overflow-x: hidden;
             position: relative;
+            transition: background 0.3s ease, color 0.3s ease;
         }
 
-        /* أشكال هندسية عائمة مبهجة في الخلفية */
+        /* أشكال هندسية ناعمة في الخلفية */
         .bg-shape {
             position: fixed;
             border-radius: 50%;
-            filter: blur(60px);
+            filter: blur(70px);
             z-index: -1;
-            animation: float 8s ease-in-out infinite alternate;
+            pointer-events: none;
+            opacity: 0.6;
         }
-        .shape-1 { width: 350px; height: 350px; background: rgba(56, 189, 248, 0.35); top: -80px; right: -80px; }
-        .shape-2 { width: 300px; height: 300px; background: rgba(52, 211, 153, 0.3); bottom: -60px; left: -60px; animation-delay: 2s; }
-        .shape-3 { width: 250px; height: 250px; background: rgba(251, 191, 36, 0.25); top: 40%; left: 30%; animation-delay: 4s; }
-
-        @keyframes float {
-            0% { transform: translateY(0px) scale(1); }
-            100% { transform: translateY(-25px) scale(1.05); }
-        }
+        .shape-1 { width: 280px; height: 280px; background: rgba(56, 189, 248, 0.35); top: -60px; right: -60px; }
+        .shape-2 { width: 250px; height: 250px; background: rgba(52, 211, 153, 0.25); bottom: -50px; left: -50px; }
 
         .container {
-            max-width: 1200px;
+            max-width: 1150px;
             margin: 0 auto;
         }
 
-        /* بطاقة العنوان الرئيسية 3D */
+        /* هيدر مدمج وأنيق */
         .hero-header {
-            background: rgba(255, 255, 255, 0.85);
-            backdrop-filter: blur(16px);
-            border: 2px solid #ffffff;
-            border-radius: 28px;
-            padding: 30px;
-            text-align: center;
-            margin-bottom: 30px;
-            box-shadow: 
-                0 20px 35px -10px rgba(14, 165, 233, 0.18),
-                0 8px 0 #bae6fd;
-            position: relative;
+            background: var(--card-bg);
+            backdrop-filter: blur(14px);
+            border: 1.5px solid var(--card-border);
+            border-radius: 20px;
+            padding: 14px 20px;
+            margin-bottom: 16px;
+            box-shadow: 0 10px 25px -8px rgba(14, 165, 233, 0.15), 0 5px 0 var(--card-shadow);
+            transition: all 0.3s ease;
         }
 
         .top-bar {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            margin-bottom: 15px;
-            flex-wrap: wrap;
             gap: 10px;
+            flex-wrap: wrap;
         }
 
-        .back-btn {
-            display: inline-flex;
+        .header-title-group {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .header-title-group h1 {
+            font-size: 1.35rem;
+            font-weight: 900;
+            background: linear-gradient(90deg, #0284c7, #10b981);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            line-height: 1.2;
+        }
+
+        body.dark-mode .header-title-group h1 {
+            background: linear-gradient(90deg, #38bdf8, #4ade80);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .header-title-group p {
+            color: var(--text-muted);
+            font-size: 0.82rem;
+            font-weight: 600;
+        }
+
+        .header-actions {
+            display: flex;
             align-items: center;
             gap: 8px;
-            background: #ffffff;
+        }
+
+        .action-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: var(--btn-bg);
             color: var(--primary);
-            padding: 8px 18px;
+            padding: 6px 14px;
             border-radius: 999px;
             text-decoration: none;
             font-weight: 700;
-            font-size: 0.9rem;
-            box-shadow: 0 4px 0 #cbd5e1;
-            border: 1px solid #e2e8f0;
+            font-size: 0.82rem;
+            box-shadow: 0 3px 0 var(--btn-shadow);
+            border: 1px solid var(--btn-border);
+            cursor: pointer;
             transition: all 0.2s ease;
         }
-        .back-btn:hover {
+
+        .action-pill:hover {
             transform: translateY(-2px);
-            box-shadow: 0 6px 0 #94a3b8;
+        }
+
+        /* شريط الأدوات والبحث المصغر */
+        .sub-toolbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 14px;
+            flex-wrap: wrap;
         }
 
         .live-badge {
-            background: #dcfce7;
-            color: #15803d;
-            padding: 6px 16px;
+            background: rgba(34, 197, 94, 0.14);
+            color: #16a34a;
+            padding: 5px 12px;
             border-radius: 999px;
             font-weight: 700;
-            font-size: 0.85rem;
+            font-size: 0.78rem;
             display: inline-flex;
             align-items: center;
-            gap: 8px;
-            border: 1px solid #86efac;
+            gap: 7px;
+            border: 1px solid rgba(34, 197, 94, 0.35);
+        }
+
+        body.dark-mode .live-badge {
+            color: #4ade80;
         }
 
         .pulse-dot {
-            width: 10px;
-            height: 10px;
+            width: 8px;
+            height: 8px;
             background: #22c55e;
             border-radius: 50%;
             animation: pulse 1.5s infinite;
@@ -120,205 +191,234 @@
 
         @keyframes pulse {
             0% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7); }
-            70% { box-shadow: 0 0 0 10px rgba(34, 197, 94, 0); }
+            70% { box-shadow: 0 0 0 8px rgba(34, 197, 94, 0); }
             100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
         }
 
-        .hero-header h1 {
-            font-size: 2.2rem;
-            font-weight: 900;
-            background: linear-gradient(90deg, #0284c7, #059669);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            margin-bottom: 8px;
-        }
-
-        .hero-header p {
-            color: var(--text-muted);
-            font-size: 1.05rem;
-            font-weight: 600;
-        }
-
-        /* أدوات البحث والفلترة */
-        .controls-bar {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 15px;
-            margin-bottom: 20px;
-            flex-wrap: wrap;
-        }
-
         .search-box {
-            flex: 1;
-            min-width: 260px;
-            position: relative;
+            width: 300px;
+            max-width: 100%;
         }
 
         .search-box input {
             width: 100%;
-            padding: 14px 20px;
-            border-radius: 18px;
-            border: 2px solid #ffffff;
-            background: rgba(255, 255, 255, 0.9);
-            font-size: 1rem;
+            padding: 8px 14px;
+            border-radius: 12px;
+            border: 1.5px solid var(--btn-border);
+            background: var(--input-bg);
+            font-size: 0.85rem;
             font-weight: 600;
             color: var(--text-dark);
-            box-shadow: 0 6px 0 #cbd5e1;
+            box-shadow: 0 3px 0 var(--row-shadow);
             outline: none;
             transition: 0.2s;
         }
 
         .search-box input:focus {
             border-color: #38bdf8;
-            box-shadow: 0 6px 0 #38bdf8;
+            box-shadow: 0 3px 0 #38bdf8;
         }
 
-        /* حاوية الجدول 3D */
+        /* الجدول 3D لشاشات الكمبيوتر */
         .table-wrapper {
-            overflow-x: auto;
-            padding: 10px 5px 25px 5px;
+            padding-bottom: 20px;
         }
 
         table.magic-3d-table {
             width: 100%;
             border-collapse: separate;
-            border-spacing: 0 14px;
-            min-width: 900px;
+            border-spacing: 0 10px;
         }
 
         table.magic-3d-table thead th {
             background: linear-gradient(135deg, #0284c7, #0ea5e9);
             color: #ffffff;
-            padding: 16px 14px;
-            font-size: 1rem;
+            padding: 12px 10px;
+            font-size: 0.9rem;
             font-weight: 800;
             text-align: center;
-            box-shadow: 0 6px 0 #0369a1;
+            box-shadow: 0 4px 0 #0369a1;
         }
 
-        table.magic-3d-table thead th:first-child { border-radius: 0 18px 18px 0; }
-        table.magic-3d-table thead th:last-child { border-radius: 18px 0 0 18px; }
+        table.magic-3d-table thead th:first-child { border-radius: 0 14px 14px 0; }
+        table.magic-3d-table thead th:last-child { border-radius: 14px 0 0 14px; }
 
         table.magic-3d-table tbody tr {
-            background: #ffffff;
-            border-radius: 18px;
-            box-shadow: 
-                0 8px 0 #cbd5e1,
-                0 15px 25px -5px rgba(15, 23, 42, 0.08);
-            transition: all 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
-            animation: slideUp 0.5s ease forwards;
+            background: var(--row-bg);
+            border-radius: 14px;
+            box-shadow: 0 5px 0 var(--row-shadow), 0 10px 20px -5px rgba(0, 0, 0, 0.08);
+            transition: all 0.22s cubic-bezier(0.34, 1.56, 0.64, 1);
+            animation: slideUp 0.4s ease forwards;
             opacity: 0;
         }
 
         @keyframes slideUp {
-            from { opacity: 0; transform: translateY(20px); }
+            from { opacity: 0; transform: translateY(14px); }
             to { opacity: 1; transform: translateY(0); }
         }
 
         table.magic-3d-table tbody tr:hover {
-            transform: translateY(-6px) scale(1.01);
-            box-shadow: 
-                0 14px 0 #38bdf8,
-                0 22px 30px -5px rgba(2, 132, 199, 0.2);
+            transform: translateY(-4px);
+            box-shadow: 0 9px 0 var(--row-hover-shadow), 0 16px 24px -5px rgba(2, 132, 199, 0.2);
         }
 
         table.magic-3d-table tbody td {
-            padding: 16px 14px;
+            padding: 12px 10px;
             text-align: center;
             font-weight: 700;
-            font-size: 0.95rem;
+            font-size: 0.88rem;
             vertical-align: middle;
-            border-top: 1px solid #f1f5f9;
         }
 
-        table.magic-3d-table tbody td:first-child { border-radius: 0 18px 18px 0; }
-        table.magic-3d-table tbody td:last-child { border-radius: 18px 0 0 18px; }
+        table.magic-3d-table tbody td:first-child { border-radius: 0 14px 14px 0; }
+        table.magic-3d-table tbody td:last-child { border-radius: 14px 0 0 14px; }
 
-        /* تنسيق شارات الأعمدة */
+        /* تنسيق الشارات داخل الجدول */
         .id-badge {
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            width: 36px;
-            height: 36px;
+            width: 30px;
+            height: 30px;
             background: linear-gradient(135deg, #f59e0b, #fbbf24);
             color: #ffffff;
-            border-radius: 12px;
+            border-radius: 10px;
             font-weight: 900;
-            box-shadow: 0 4px 0 #d97706;
+            font-size: 0.85rem;
+            box-shadow: 0 3px 0 #d97706;
         }
 
         .grade-tag {
-            color: #0f172a;
+            color: var(--text-dark);
             font-weight: 800;
-            font-size: 1rem;
+            font-size: 0.92rem;
         }
 
         .day-tag {
-            background: #e0f2fe;
-            color: #0369a1;
-            padding: 6px 14px;
-            border-radius: 12px;
+            background: rgba(2, 132, 199, 0.12);
+            color: #0284c7;
+            padding: 4px 10px;
+            border-radius: 10px;
             display: inline-block;
         }
+        body.dark-mode .day-tag { color: #38bdf8; }
 
         .time-tag {
-            background: #fef3c7;
+            background: rgba(245, 158, 11, 0.14);
             color: #b45309;
-            padding: 6px 14px;
-            border-radius: 12px;
+            padding: 4px 10px;
+            border-radius: 10px;
             display: inline-block;
             direction: ltr;
         }
+        body.dark-mode .time-tag { color: #fbbf24; }
 
         .place-tag {
-            background: #f3e8ff;
+            background: rgba(147, 51, 234, 0.12);
             color: #7e22ce;
-            padding: 6px 14px;
-            border-radius: 12px;
+            padding: 4px 10px;
+            border-radius: 10px;
             display: inline-block;
         }
+        body.dark-mode .place-tag { color: #c084fc; }
 
         .wa-action-btn {
             display: inline-flex;
             align-items: center;
-            gap: 6px;
+            gap: 5px;
             background: linear-gradient(135deg, #22c55e, #16a34a);
             color: #ffffff;
-            padding: 8px 14px;
-            border-radius: 14px;
+            padding: 6px 12px;
+            border-radius: 10px;
             text-decoration: none;
             font-weight: 800;
-            font-size: 0.9rem;
-            box-shadow: 0 4px 0 #15803d;
+            font-size: 0.84rem;
+            box-shadow: 0 3px 0 #15803d;
             transition: 0.2s;
         }
 
         .wa-action-btn:hover {
             transform: translateY(-2px);
-            box-shadow: 0 6px 0 #15803d;
-            filter: brightness(1.05);
+            filter: brightness(1.06);
         }
 
         .payment-tag {
-            background: #f1f5f9;
-            color: #334155;
-            padding: 6px 12px;
-            border-radius: 10px;
-            font-size: 0.85rem;
-            border: 1px dashed #94a3b8;
+            background: var(--payment-bg);
+            color: var(--payment-text);
+            padding: 4px 10px;
+            border-radius: 8px;
+            font-size: 0.8rem;
+            border: 1px dashed #64748b;
+            display: inline-block;
         }
 
         .status-box {
             text-align: center;
-            padding: 40px;
-            background: rgba(255, 255, 255, 0.9);
-            border-radius: 24px;
-            box-shadow: 0 8px 0 #cbd5e1;
+            padding: 30px;
+            background: var(--card-bg);
+            border-radius: 20px;
+            box-shadow: 0 6px 0 var(--row-shadow);
             font-weight: 700;
-            font-size: 1.1rem;
+            font-size: 0.95rem;
             color: var(--text-muted);
+        }
+
+        /* =========================================================
+           التجاوب الاحترافي مع الموبايل والتابلت (Responsive Cards)
+           ========================================================= */
+        @media (max-width: 850px) {
+            .top-bar {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .header-actions {
+                width: 100%;
+                justify-content: space-between;
+            }
+            .sub-toolbar {
+                flex-direction: column-reverse;
+                align-items: stretch;
+            }
+            .search-box {
+                width: 100%;
+            }
+
+            /* تحويل الجدول إلى بطاقات 3D مرنة على الهواتف */
+            table.magic-3d-table thead {
+                display: none;
+            }
+            table.magic-3d-table, 
+            table.magic-3d-table tbody, 
+            table.magic-3d-table tr, 
+            table.magic-3d-table td {
+                display: block;
+                width: 100%;
+            }
+            table.magic-3d-table tbody tr {
+                margin-bottom: 16px;
+                padding: 12px 14px;
+                border: 1px solid var(--btn-border);
+            }
+            table.magic-3d-table tbody td {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                text-align: left;
+                padding: 8px 4px;
+                border-bottom: 1px solid rgba(148, 163, 184, 0.15);
+                border-radius: 0 !important;
+            }
+            table.magic-3d-table tbody td:last-child {
+                border-bottom: none;
+                padding-bottom: 2px;
+            }
+            table.magic-3d-table tbody td::before {
+                content: attr(data-label);
+                font-weight: 800;
+                color: var(--text-muted);
+                font-size: 0.82rem;
+                margin-left: 10px;
+            }
         }
     </style>
 </head>
@@ -326,24 +426,40 @@
 
     <div class="bg-shape shape-1"></div>
     <div class="bg-shape shape-2"></div>
-    <div class="bg-shape shape-3"></div>
 
     <div class="container">
-        <div class="hero-header">
+        <!-- هيدر مدمج واحترافي -->
+        <header class="hero-header">
             <div class="top-bar">
-                <a href="javascript:history.back()" class="back-btn">➔ العودة للمنصة</a>
-                            <h1> جدول مواعيد الحصص </h1>
-            <p>مادة ICT &amp; Programming &amp; AI •  م/ محمود سعيد</p>
-                 </div>
+                <div class="header-title-group">
+                    <div>
+                        <h1>🚀 جدول مواعيد الحصص أونلاين</h1>
+                        <p>ICT &amp; Programming &amp; AI • مستر محمود سعيد</p>
+                    </div>
+                </div>
 
-        </div>
+                <div class="header-actions">
+                    <button id="themeToggle" class="action-pill" title="تبديل المظهر">
+                        <span id="themeIcon">🌙</span> <span id="themeText">الوضع الليلي</span>
+                    </button>
+                    <a href="javascript:history.back()" class="action-pill">➔ العودة</a>
+                </div>
+            </div>
+        </header>
 
-        <div class="controls-bar">
+        <!-- شريط الحالة والبحث المصغر -->
+        <div class="sub-toolbar">
+            <div class="live-badge">
+                <span class="pulse-dot"></span>
+                تحديث تلقائي للمواعيد
+            </div>
+
             <div class="search-box">
-                <input type="text" id="searchInput" placeholder="🔍 ابحث بالصف الدراسي أو اليوم (مثال: الثاني الإعدادي، السبت)...">
+                <input type="text" id="searchInput" placeholder="🔍 ابحث بالصف أو اليوم...">
             </div>
         </div>
 
+        <!-- حاوية الجدول -->
         <div class="table-wrapper" id="tableContainer">
             <table class="magic-3d-table" id="scheduleTable">
                 <thead>
@@ -357,9 +473,7 @@
                         <th>طريقة الدفع</th>
                     </tr>
                 </thead>
-                <tbody id="tableBody">
-                    <!-- يتم تعبئة الصفوف تلقائياً من ملف Times.txt -->
-                </tbody>
+                <tbody id="tableBody"></tbody>
             </table>
         </div>
 
@@ -367,20 +481,43 @@
     </div>
 
     <script>
+        // 1. إدارة الوضع الليلي وحفظ اختيار المستخدم
+        const themeToggle = document.getElementById('themeToggle');
+        const themeIcon = document.getElementById('themeIcon');
+        const themeText = document.getElementById('themeText');
+
+        function applyTheme(isDark) {
+            if (isDark) {
+                document.body.classList.add('dark-mode');
+                themeIcon.textContent = '☀️';
+                themeText.textContent = 'الوضع النهاري';
+            } else {
+                document.body.classList.remove('dark-mode');
+                themeIcon.textContent = '🌙';
+                themeText.textContent = 'الوضع الليلي';
+            }
+        }
+
+        // استرجاع الثيم المحفوظ مسبقاً
+        const savedTheme = localStorage.getItem('parmagia_schedule_theme') === 'dark';
+        applyTheme(savedTheme);
+
+        themeToggle.addEventListener('click', () => {
+            const isCurrentlyDark = document.body.classList.toggle('dark-mode');
+            localStorage.setItem('parmagia_schedule_theme', isCurrentlyDark ? 'dark' : 'light');
+            applyTheme(isCurrentlyDark);
+        });
+
+        // 2. جلب البيانات من ملف Times.txt
         let allRowsData = [];
 
         async function loadScheduleFromTxt() {
-            const tableBody = document.getElementById('tableBody');
             const statusBox = document.getElementById('statusMessage');
             const tableContainer = document.getElementById('tableContainer');
 
             try {
-                // إضافة timestamp لمنع الكاش وضمان جلب أحدث تعديل في ملف Times.txt فوراً
                 const response = await fetch('Times.txt?v=' + new Date().getTime());
-                
-                if (!response.ok) {
-                    throw new Error('لم يتم العثور على ملف Times.txt في نفس المسار.');
-                }
+                if (!response.ok) throw new Error('File not found');
 
                 const text = await response.text();
                 const lines = text.split(/\r?\n/).filter(line => line.trim() !== '' && !line.trim().startsWith('#'));
@@ -399,9 +536,9 @@
                 tableContainer.style.display = 'none';
                 statusBox.style.display = 'block';
                 statusBox.innerHTML = `
-                    ⚠️ <b>تنبيه تشغيل الملف:</b> تعذر قراءة ملف <code>Times.txt</code>.<br>
-                    <small style="display:block; margin-top:8px; color:#64748b;">
-                        تأكد من وجود ملف <b>Times.txt</b> في نفس المجلد، وتشغيل الصفحة عبر سيرفر محلي (مثل XAMPP / Live Server) أو الاستضافة لأن المتصفحات تمنع قراءة الملفات النصية عبر بروتوكول file:// المباشر.
+                    ⚠️ تعذر قراءة ملف <code>Times.txt</code>.<br>
+                    <small style="display:block; margin-top:6px;">
+                        تأكد من وجود <b>Times.txt</b> في نفس المسار وتشغيل الصفحة عبر السيرفر المحلي أو الاستضافة.
                     </small>
                 `;
             }
@@ -420,37 +557,34 @@
                 const phone = cols[5] || '01020281736';
                 const payment = cols[6] || '-';
 
-                // تجهيز رقم الواتساب بصيغة دولية
                 let cleanPhone = phone.replace(/\D/g, '');
-                if (cleanPhone.startsWith('01')) {
-                    cleanPhone = '2' + cleanPhone;
-                }
+                if (cleanPhone.startsWith('01')) cleanPhone = '2' + cleanPhone;
 
                 const whatsappMsg = encodeURIComponent(`السلام عليكم مستر محمود، أرغب في حجز حصة أونلاين:\n- الصف: ${grade}\n- الموعد: ${day} الساعة ${time}`);
                 const waLink = `https://wa.me/${cleanPhone}?text=${whatsappMsg}`;
 
                 const tr = document.createElement('tr');
-                tr.style.animationDelay = `${index * 0.08}s`;
+                tr.style.animationDelay = `${index * 0.06}s`;
 
                 tr.innerHTML = `
-                    <td><span class="id-badge">${id}</span></td>
-                    <td><span class="grade-tag">${grade}</span></td>
-                    <td><span class="day-tag">📅 ${day}</span></td>
-                    <td><span class="time-tag">⏰ ${time}</span></td>
-                    <td><span class="place-tag">💻 ${place}</span></td>
-                    <td>
-                        <a href="${waLink}" target="_blank" rel="noopener noreferrer" class="wa-action-btn" title="اضغط للحجز عبر واتساب">
+                    <td data-label="م"><span class="id-badge">${id}</span></td>
+                    <td data-label="الصف"><span class="grade-tag">${grade}</span></td>
+                    <td data-label="اليوم"><span class="day-tag">📅 ${day}</span></td>
+                    <td data-label="الساعة"><span class="time-tag">⏰ ${time}</span></td>
+                    <td data-label="المكان"><span class="place-tag">💻 ${place}</span></td>
+                    <td data-label="رقم التواصل">
+                        <a href="${waLink}" target="_blank" rel="noopener noreferrer" class="wa-action-btn">
                             <span>💬</span> ${phone}
                         </a>
                     </td>
-                    <td><span class="payment-tag">💳 ${payment}</span></td>
+                    <td data-label="طريقة الدفع"><span class="payment-tag">💳 ${payment}</span></td>
                 `;
 
                 tableBody.appendChild(tr);
             });
         }
 
-        // ميزة البحث الفوري داخل الجدول
+        // 3. البحث الفوري
         document.getElementById('searchInput').addEventListener('input', function(e) {
             const term = e.target.value.toLowerCase().trim();
             const filtered = allRowsData.filter(row => 
@@ -459,7 +593,6 @@
             renderTable(filtered);
         });
 
-        // تشغيل الجلب التلقائي فور فتح الصفحة
         window.addEventListener('DOMContentLoaded', loadScheduleFromTxt);
     </script>
 </body>
