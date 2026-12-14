@@ -803,8 +803,9 @@
           "answer": "b",
           "explanation": "Answer: b) temps[0] + temps[2] = 30 + 28 = 58; the array has 4 values.\na) temps[2] is 28 (indexes start at 0), so 30 + 28 = 58.\nc) temps.length is the number of values: 4.\nd) temps[0] + temps[3] would be 63."
         }
-        ,
-        {
+      ]
+    },
+    {
       "modelId": 4,
       "title": "Model Exam 4",
       "subtitle": "TOFAS - JavaScript Programming",
@@ -1607,6 +1608,3 @@
     }
   ]
 }
-      ]
-    }
-  
